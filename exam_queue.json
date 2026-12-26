@@ -1,0 +1,1257 @@
+{
+  "project": "alex-gifted-tutor",
+  "batch_size": 25,
+  "target_per_subject": 100,
+  "tier_targets": {
+    "basic": 20,
+    "medium": 30,
+    "hard": 30,
+    "national": 20
+  },
+  "build_mode": "split",
+  "items": [
+    {
+      "id": "P1-MATH",
+      "grade": 1,
+      "subject": "math",
+      "subject_th": "คณิตศาสตร์",
+      "data_file": "data/p1/math.json",
+      "target_questions": 150,
+      "current_questions": 50,
+      "current_lessons": 5,
+      "status": "in_progress",
+      "source_hints": [
+        "Tiktok_Math ป.1 (54 หัวข้อ) + Asmopss_Asmo Math (130 ข้อ)",
+        "Tiktok_Math (ป.1 curriculum_queue.json)",
+        "Asmopss_Asmo (Math ASMO/ASMOPSS)",
+        "references/curriculum_p1_p3.md"
+      ],
+      "tier_counts": {
+        "basic": 10,
+        "medium": 15,
+        "hard": 15,
+        "national": 10
+      },
+      "last_updated": "2026-12-26 23:28:07",
+      "tier_targets": {
+        "basic": 30,
+        "medium": 45,
+        "hard": 45,
+        "national": 30
+      },
+      "allow_exceed_target": true
+    },
+    {
+      "id": "P1-SCI",
+      "grade": 1,
+      "subject": "sci",
+      "subject_th": "วิทยาศาสตร์",
+      "data_file": "data/p1/sci.json",
+      "target_questions": 125,
+      "current_questions": 25,
+      "current_lessons": 4,
+      "status": "in_progress",
+      "source_hints": [
+        "Tiktok_Alex ป.1 (9 ตอน) + Sciencebysine ป.1 (9 คลิป) + Asmopss_Asmo STEM",
+        "Sciencebysine Google Drive (ป.1)",
+        "Tiktok_Alex (ป.1 วิทย์พลังสิบ)",
+        "Asmopss_Asmo (STEM/Science)"
+      ],
+      "tier_counts": {
+        "basic": 10,
+        "medium": 15
+      },
+      "last_updated": "2026-12-26 23:28:07",
+      "tier_targets": {
+        "basic": 25,
+        "medium": 35,
+        "hard": 40,
+        "national": 25
+      },
+      "allow_exceed_target": true
+    },
+    {
+      "id": "P1-ENG",
+      "grade": 1,
+      "subject": "eng",
+      "subject_th": "ภาษาอังกฤษ",
+      "data_file": "data/p1/eng.json",
+      "target_questions": 100,
+      "current_questions": 2,
+      "current_lessons": 0,
+      "status": "in_progress",
+      "source_hints": [
+        "Asmopss_Asmo (English & ASMOPSS 300 Vocab)",
+        "references/curriculum_p1_p3.md"
+      ],
+      "tier_counts": {
+        "medium": 1,
+        "hard": 1
+      },
+      "last_updated": "2026-12-26 23:28:07",
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P1-THAI",
+      "grade": 1,
+      "subject": "thai",
+      "subject_th": "ภาษาไทย",
+      "data_file": "data/p1/thai.json",
+      "target_questions": 100,
+      "current_questions": 1,
+      "current_lessons": 0,
+      "status": "in_progress",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_counts": {
+        "medium": 1
+      },
+      "last_updated": "2026-12-26 23:28:07",
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P1-SOCIAL",
+      "grade": 1,
+      "subject": "social",
+      "subject_th": "สังคมศึกษา",
+      "data_file": "data/p1/social.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P1-HISTORY",
+      "grade": 1,
+      "subject": "history",
+      "subject_th": "ประวัติศาสตร์",
+      "data_file": "data/p1/history.json",
+      "target_questions": 100,
+      "current_questions": 2,
+      "current_lessons": 1,
+      "status": "in_progress",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_counts": {
+        "medium": 1,
+        "basic": 1
+      },
+      "last_updated": "2026-12-26 23:28:07",
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P1-CAREER",
+      "grade": 1,
+      "subject": "career",
+      "subject_th": "การงานอาชีพ",
+      "data_file": "data/p1/career.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "Bebras Thailand Computational Thinking"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P1-HEALTH",
+      "grade": 1,
+      "subject": "health",
+      "subject_th": "สุขศึกษา",
+      "data_file": "data/p1/health.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P1-CHINESE",
+      "grade": 1,
+      "subject": "chinese",
+      "subject_th": "ภาษาจีน",
+      "data_file": "data/p1/chinese.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "YCT 1-3 / HSK 1-2 Standard"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P2-MATH",
+      "grade": 2,
+      "subject": "math",
+      "subject_th": "คณิตศาสตร์",
+      "data_file": "data/p2/math.json",
+      "target_questions": 150,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "Tiktok_Math ป.2 (60 หัวข้อ) + Asmopss_Asmo",
+        "Tiktok_Math (ป.2 curriculum_queue.json)",
+        "Asmopss_Asmo (Math ASMO/ASMOPSS)",
+        "references/curriculum_p1_p3.md"
+      ],
+      "tier_targets": {
+        "basic": 30,
+        "medium": 45,
+        "hard": 45,
+        "national": 30
+      },
+      "allow_exceed_target": true
+    },
+    {
+      "id": "P2-SCI",
+      "grade": 2,
+      "subject": "sci",
+      "subject_th": "วิทยาศาสตร์",
+      "data_file": "data/p2/sci.json",
+      "target_questions": 125,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "Tiktok_Alex ป.2 (16 ตอน) + Sciencebysine ป.2 (10 คลิป)",
+        "Sciencebysine Google Drive (ป.2)",
+        "Tiktok_Alex (ป.2 วิทย์พลังสิบ)",
+        "Asmopss_Asmo (STEM/Science)"
+      ],
+      "tier_targets": {
+        "basic": 25,
+        "medium": 35,
+        "hard": 40,
+        "national": 25
+      },
+      "allow_exceed_target": true
+    },
+    {
+      "id": "P2-ENG",
+      "grade": 2,
+      "subject": "eng",
+      "subject_th": "ภาษาอังกฤษ",
+      "data_file": "data/p2/eng.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "Asmopss_Asmo (English & ASMOPSS 300 Vocab)",
+        "references/curriculum_p1_p3.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P2-THAI",
+      "grade": 2,
+      "subject": "thai",
+      "subject_th": "ภาษาไทย",
+      "data_file": "data/p2/thai.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P2-SOCIAL",
+      "grade": 2,
+      "subject": "social",
+      "subject_th": "สังคมศึกษา",
+      "data_file": "data/p2/social.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P2-HISTORY",
+      "grade": 2,
+      "subject": "history",
+      "subject_th": "ประวัติศาสตร์",
+      "data_file": "data/p2/history.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P2-CAREER",
+      "grade": 2,
+      "subject": "career",
+      "subject_th": "การงานอาชีพ",
+      "data_file": "data/p2/career.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "Bebras Thailand Computational Thinking"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P2-HEALTH",
+      "grade": 2,
+      "subject": "health",
+      "subject_th": "สุขศึกษา",
+      "data_file": "data/p2/health.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P2-CHINESE",
+      "grade": 2,
+      "subject": "chinese",
+      "subject_th": "ภาษาจีน",
+      "data_file": "data/p2/chinese.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "YCT 1-3 / HSK 1-2 Standard"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P3-MATH",
+      "grade": 3,
+      "subject": "math",
+      "subject_th": "คณิตศาสตร์",
+      "data_file": "data/p3/math.json",
+      "target_questions": 150,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "Tiktok_Math ป.3 (62 หัวข้อ) + TEDET/สสวท.",
+        "Tiktok_Math (ป.3 curriculum_queue.json)",
+        "Asmopss_Asmo (Math ASMO/ASMOPSS)",
+        "references/curriculum_p1_p3.md"
+      ],
+      "tier_targets": {
+        "basic": 30,
+        "medium": 45,
+        "hard": 45,
+        "national": 30
+      },
+      "allow_exceed_target": true
+    },
+    {
+      "id": "P3-SCI",
+      "grade": 3,
+      "subject": "sci",
+      "subject_th": "วิทยาศาสตร์",
+      "data_file": "data/p3/sci.json",
+      "target_questions": 150,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "Tiktok_Alex ป.3 (22 ตอน) + Sciencebysine ป.3 (16 คลิป)",
+        "Sciencebysine Google Drive (ป.3)",
+        "Tiktok_Alex (ป.3 วิทย์พลังสิบ)",
+        "Asmopss_Asmo (STEM/Science)"
+      ],
+      "tier_targets": {
+        "basic": 30,
+        "medium": 45,
+        "hard": 45,
+        "national": 30
+      },
+      "allow_exceed_target": true
+    },
+    {
+      "id": "P3-ENG",
+      "grade": 3,
+      "subject": "eng",
+      "subject_th": "ภาษาอังกฤษ",
+      "data_file": "data/p3/eng.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "Asmopss_Asmo (English & ASMOPSS 300 Vocab)",
+        "references/curriculum_p1_p3.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P3-THAI",
+      "grade": 3,
+      "subject": "thai",
+      "subject_th": "ภาษาไทย",
+      "data_file": "data/p3/thai.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P3-SOCIAL",
+      "grade": 3,
+      "subject": "social",
+      "subject_th": "สังคมศึกษา",
+      "data_file": "data/p3/social.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P3-HISTORY",
+      "grade": 3,
+      "subject": "history",
+      "subject_th": "ประวัติศาสตร์",
+      "data_file": "data/p3/history.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P3-CAREER",
+      "grade": 3,
+      "subject": "career",
+      "subject_th": "การงานอาชีพ",
+      "data_file": "data/p3/career.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "Bebras Thailand Computational Thinking"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P3-HEALTH",
+      "grade": 3,
+      "subject": "health",
+      "subject_th": "สุขศึกษา",
+      "data_file": "data/p3/health.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P3-CHINESE",
+      "grade": 3,
+      "subject": "chinese",
+      "subject_th": "ภาษาจีน",
+      "data_file": "data/p3/chinese.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p1_p3.md",
+        "YCT 1-3 / HSK 1-2 Standard"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P4-MATH",
+      "grade": 4,
+      "subject": "math",
+      "subject_th": "คณิตศาสตร์",
+      "data_file": "data/p4/math.json",
+      "target_questions": 125,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "Tiktok_Math ป.4 (25 หัวข้อเข้มข้น) + สสวท./TEDET/ASMO",
+        "Tiktok_Math (ป.4 curriculum_queue.json)",
+        "Asmopss_Asmo (Math ASMO/ASMOPSS)",
+        "references/curriculum_p4_p6.md"
+      ],
+      "tier_targets": {
+        "basic": 25,
+        "medium": 35,
+        "hard": 40,
+        "national": 25
+      },
+      "allow_exceed_target": true
+    },
+    {
+      "id": "P4-SCI",
+      "grade": 4,
+      "subject": "sci",
+      "subject_th": "วิทยาศาสตร์",
+      "data_file": "data/p4/sci.json",
+      "target_questions": 125,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "Tiktok_Alex ป.4 (10 ตอน) + Sciencebysine ป.4 (19 คลิป)",
+        "Sciencebysine Google Drive (ป.4)",
+        "Tiktok_Alex (ป.4 วิทย์พลังสิบ)",
+        "Asmopss_Asmo (STEM/Science)"
+      ],
+      "tier_targets": {
+        "basic": 25,
+        "medium": 35,
+        "hard": 40,
+        "national": 25
+      },
+      "allow_exceed_target": true
+    },
+    {
+      "id": "P4-ENG",
+      "grade": 4,
+      "subject": "eng",
+      "subject_th": "ภาษาอังกฤษ",
+      "data_file": "data/p4/eng.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "Asmopss_Asmo (English & ASMOPSS 300 Vocab)",
+        "references/curriculum_p4_p6.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P4-THAI",
+      "grade": 4,
+      "subject": "thai",
+      "subject_th": "ภาษาไทย",
+      "data_file": "data/p4/thai.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P4-SOCIAL",
+      "grade": 4,
+      "subject": "social",
+      "subject_th": "สังคมศึกษา",
+      "data_file": "data/p4/social.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P4-HISTORY",
+      "grade": 4,
+      "subject": "history",
+      "subject_th": "ประวัติศาสตร์",
+      "data_file": "data/p4/history.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P4-CAREER",
+      "grade": 4,
+      "subject": "career",
+      "subject_th": "การงานอาชีพ",
+      "data_file": "data/p4/career.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "Bebras Thailand Computational Thinking"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P4-HEALTH",
+      "grade": 4,
+      "subject": "health",
+      "subject_th": "สุขศึกษา",
+      "data_file": "data/p4/health.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P4-CHINESE",
+      "grade": 4,
+      "subject": "chinese",
+      "subject_th": "ภาษาจีน",
+      "data_file": "data/p4/chinese.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "YCT 1-3 / HSK 1-2 Standard"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P5-MATH",
+      "grade": 5,
+      "subject": "math",
+      "subject_th": "คณิตศาสตร์",
+      "data_file": "data/p5/math.json",
+      "target_questions": 125,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "Tiktok_Math ป.5 (25 หัวข้อเข้มข้น) + เตรียมเข้า ม.1 จภ.",
+        "Tiktok_Math (ป.5 curriculum_queue.json)",
+        "Asmopss_Asmo (Math ASMO/ASMOPSS)",
+        "references/curriculum_p4_p6.md"
+      ],
+      "tier_targets": {
+        "basic": 25,
+        "medium": 35,
+        "hard": 40,
+        "national": 25
+      },
+      "allow_exceed_target": true
+    },
+    {
+      "id": "P5-SCI",
+      "grade": 5,
+      "subject": "sci",
+      "subject_th": "วิทยาศาสตร์",
+      "data_file": "data/p5/sci.json",
+      "target_questions": 150,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "Tiktok_Alex ป.5 (10 ตอน) + Sciencebysine ป.5 (23 คลิป)",
+        "Sciencebysine Google Drive (ป.5)",
+        "Tiktok_Alex (ป.5 วิทย์พลังสิบ)",
+        "Asmopss_Asmo (STEM/Science)"
+      ],
+      "tier_targets": {
+        "basic": 30,
+        "medium": 45,
+        "hard": 45,
+        "national": 30
+      },
+      "allow_exceed_target": true
+    },
+    {
+      "id": "P5-ENG",
+      "grade": 5,
+      "subject": "eng",
+      "subject_th": "ภาษาอังกฤษ",
+      "data_file": "data/p5/eng.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "Asmopss_Asmo (English & ASMOPSS 300 Vocab)",
+        "references/curriculum_p4_p6.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P5-THAI",
+      "grade": 5,
+      "subject": "thai",
+      "subject_th": "ภาษาไทย",
+      "data_file": "data/p5/thai.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P5-SOCIAL",
+      "grade": 5,
+      "subject": "social",
+      "subject_th": "สังคมศึกษา",
+      "data_file": "data/p5/social.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P5-HISTORY",
+      "grade": 5,
+      "subject": "history",
+      "subject_th": "ประวัติศาสตร์",
+      "data_file": "data/p5/history.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P5-CAREER",
+      "grade": 5,
+      "subject": "career",
+      "subject_th": "การงานอาชีพ",
+      "data_file": "data/p5/career.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "Bebras Thailand Computational Thinking"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P5-HEALTH",
+      "grade": 5,
+      "subject": "health",
+      "subject_th": "สุขศึกษา",
+      "data_file": "data/p5/health.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P5-CHINESE",
+      "grade": 5,
+      "subject": "chinese",
+      "subject_th": "ภาษาจีน",
+      "data_file": "data/p5/chinese.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "YCT 1-3 / HSK 1-2 Standard"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P6-MATH",
+      "grade": 6,
+      "subject": "math",
+      "subject_th": "คณิตศาสตร์",
+      "data_file": "data/p6/math.json",
+      "target_questions": 150,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "Tiktok_Math ป.6 (25 หัวข้อเข้มข้น) + จภ. ม.1/สสวท. รอบ 2/PMWC",
+        "Tiktok_Math (ป.6 curriculum_queue.json)",
+        "Asmopss_Asmo (Math ASMO/ASMOPSS)",
+        "references/curriculum_p4_p6.md"
+      ],
+      "tier_targets": {
+        "basic": 25,
+        "medium": 40,
+        "hard": 45,
+        "national": 40
+      },
+      "allow_exceed_target": true
+    },
+    {
+      "id": "P6-SCI",
+      "grade": 6,
+      "subject": "sci",
+      "subject_th": "วิทยาศาสตร์",
+      "data_file": "data/p6/sci.json",
+      "target_questions": 150,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "Tiktok_Alex ป.6 (12 ตอน) + Sciencebysine ป.6 (18 คลิป + ต่อยอด ม.1-ม.3 จภ.)",
+        "Sciencebysine Google Drive (ป.6)",
+        "Tiktok_Alex (ป.6 วิทย์พลังสิบ)",
+        "Asmopss_Asmo (STEM/Science)"
+      ],
+      "tier_targets": {
+        "basic": 25,
+        "medium": 40,
+        "hard": 45,
+        "national": 40
+      },
+      "allow_exceed_target": true
+    },
+    {
+      "id": "P6-ENG",
+      "grade": 6,
+      "subject": "eng",
+      "subject_th": "ภาษาอังกฤษ",
+      "data_file": "data/p6/eng.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "Asmopss_Asmo (English & ASMOPSS 300 Vocab)",
+        "references/curriculum_p4_p6.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P6-THAI",
+      "grade": 6,
+      "subject": "thai",
+      "subject_th": "ภาษาไทย",
+      "data_file": "data/p6/thai.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P6-SOCIAL",
+      "grade": 6,
+      "subject": "social",
+      "subject_th": "สังคมศึกษา",
+      "data_file": "data/p6/social.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P6-HISTORY",
+      "grade": 6,
+      "subject": "history",
+      "subject_th": "ประวัติศาสตร์",
+      "data_file": "data/p6/history.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P6-CAREER",
+      "grade": 6,
+      "subject": "career",
+      "subject_th": "การงานอาชีพ",
+      "data_file": "data/p6/career.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "Bebras Thailand Computational Thinking"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P6-HEALTH",
+      "grade": 6,
+      "subject": "health",
+      "subject_th": "สุขศึกษา",
+      "data_file": "data/p6/health.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "references/exam_difficulty_blueprint.md"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    },
+    {
+      "id": "P6-CHINESE",
+      "grade": 6,
+      "subject": "chinese",
+      "subject_th": "ภาษาจีน",
+      "data_file": "data/p6/chinese.json",
+      "target_questions": 100,
+      "current_questions": 0,
+      "current_lessons": 0,
+      "status": "pending",
+      "source_hints": [
+        "references/curriculum_p4_p6.md",
+        "YCT 1-3 / HSK 1-2 Standard"
+      ],
+      "tier_targets": {
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
+      },
+      "allow_exceed_target": false
+    }
+  ],
+  "drive_folder_id": "1ozxWRhPY3mZcpSrUUyPHY0xPJEzAuRmH",
+  "target_policy": {
+    "default_subjects_target": 100,
+    "math_science_target_range": "125-150+ (allow_exceed_target=true based on Tiktok_Math & Tiktok_Alex)"
+  }
+}

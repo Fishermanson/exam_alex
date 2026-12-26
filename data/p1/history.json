@@ -1,0 +1,64 @@
+{
+  "grade": 1,
+  "subject": "history",
+  "version": 1,
+  "lessons": [
+    {
+      "id": 1,
+      "title": "บทที่ 1: ปฏิทินสุริยคติและจันทรคติ",
+      "desc": "เทคนิคการนับวัน เดือน ปี และข้างขึ้น-ข้างแรมแบบไม่สับสน",
+      "tierHint": "พื้นฐาน → ปานกลาง",
+      "svg": "<svg viewBox=\"0 0 360 80\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"90\" cy=\"40\" r=\"24\" fill=\"#FBBF24\"/><text x=\"90\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#92400E\">สุริยคติ (อาทิตย์)</text><circle cx=\"250\" cy=\"40\" r=\"22\" fill=\"#E2E8F0\" stroke=\"#64748B\" stroke-width=\"2\"/><path d=\"M250,18 A22,22 0 0,1 250,62 A12,22 0 0,0 250,18\" fill=\"#475569\"/><text x=\"250\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#334155\">จันทรคติ (จันทร์)</text></svg>",
+      "points": [
+        "ทุก ๆ <strong>7 วัน</strong> จะวนกลับมาเป็นวันเดิมในสัปดาห์เสมอ (เช่น อาทิตย์ที่ 1 → อาทิตย์ที่ 8)",
+        "คืนที่ดวงจันทร์เต็มดวงสว่างที่สุด คือ <strong>ขึ้น 15 ค่ำ</strong> ส่วนคืนเดือนมืดมองไม่เห็นดวงจันทร์ คือ <strong>แรม 15 ค่ำ</strong>"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted History Logic",
+      "lessonId": 1,
+      "topic": "Solar Calendar Logic",
+      "q": "ถ้าเดือนหน้าคือ 'เดือนสิงหาคม' แล้ว 'เดือนที่แล้ว' คือเดือนอะไร?",
+      "svg": "<svg viewBox=\"0 0 360 70\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"15\" y=\"15\" width=\"95\" height=\"40\" rx=\"8\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"62\" y=\"40\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#92400E\">เดือนที่แล้ว (?)</text><text x=\"122\" y=\"41\" font-size=\"18\" font-weight=\"bold\" fill=\"#64748B\">➔</text><rect x=\"135\" y=\"15\" width=\"90\" height=\"40\" rx=\"8\" fill=\"#E0F2FE\" stroke=\"#0284C7\" stroke-width=\"2\"/><text x=\"180\" y=\"40\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#0369A1\">เดือนนี้</text><text x=\"237\" y=\"41\" font-size=\"18\" font-weight=\"bold\" fill=\"#64748B\">➔</text><rect x=\"250\" y=\"15\" width=\"95\" height=\"40\" rx=\"8\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"297\" y=\"40\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#166534\">สิงหาคม</text></svg>",
+      "options": [
+        "พฤษภาคม",
+        "มิถุนายน",
+        "กรกฎาคม",
+        "กันยายน"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. ถ้าเดือนหน้าคือ สิงหาคม แสดงว่า 'เดือนนี้' คือ กรกฎาคม",
+        "2. ถอยหลังไปอีก 1 เดือนจากกรกฎาคม (เดือนที่แล้ว) จะได้ 'มิถุนายน'"
+      ],
+      "trap": "เด็กมักคิดแค่ 1 ขั้นแล้วรีบตอบกรกฎาคม เพราะลืมว่าโจทย์ถาม 'เดือนที่แล้ว' ไม่ใช่ 'เดือนนี้'"
+    },
+    {
+      "id": 2,
+      "tier": "basic",
+      "tierLabel": "พื้นฐาน",
+      "source": "Gifted History",
+      "lessonId": 1,
+      "topic": "Lunar Calendar",
+      "q": "คืนที่ 'ดวงจันทร์เต็มดวงสว่างที่สุด' ในวันลอยกระทง ตรงกับวันใดในปฏิทินจันทรคติ?",
+      "svg": "<svg viewBox=\"0 0 360 70\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"180\" cy=\"35\" r=\"24\" fill=\"#FDE047\" stroke=\"#EAB308\" stroke-width=\"3\"/><text x=\"180\" y=\"39\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#854D0E\">เต็มดวง</text></svg>",
+      "options": [
+        "ขึ้น 15 ค่ำ",
+        "แรม 15 ค่ำ",
+        "ขึ้น 8 ค่ำ",
+        "แรม 8 ค่ำ"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. ข้างขึ้น = ดวงจันทร์ค่อย ๆ สว่างขึ้น จนเต็มดวงในวันที่ 15 (ขึ้น 15 ค่ำ)",
+        "2. ข้างแรม = ดวงจันทร์ค่อย ๆ มืดลง จนมืดสนิทในวันแรม 15 ค่ำ"
+      ],
+      "trap": "อย่าสลับกับ แรม 15 ค่ำ นะครับ เพราะแรม 15 ค่ำคือคืนเดือนมืดที่มองไม่เห็นดวงจันทร์"
+    }
+  ]
+}

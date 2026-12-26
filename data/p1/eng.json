@@ -1,0 +1,52 @@
+{
+  "grade": 1,
+  "subject": "eng",
+  "version": 1,
+  "lessons": [],
+  "questions": [
+    {
+      "id": 1,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Asmopss_Asmo (Alex_English_G1.html)",
+      "lessonId": 1,
+      "topic": "Articles (A / An) Trap",
+      "q": "I have ___ red apple.",
+      "svg": null,
+      "options": [
+        "an",
+        "a",
+        "two",
+        "the"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. ดูคำที่อยู่ 'ติดกับช่องว่าง' คือคำว่า red (ขึ้นต้นด้วยตัว r ซึ่งเป็นพยัญชนะ)",
+        "2. ดังนั้นต้องใช้ 'a red apple'"
+      ],
+      "trap": "เห็นคำว่า apple แล้วอย่ารีบตอบ an ทันทีนะครับ เพราะมีคำว่า red คั่นอยู่!"
+    },
+    {
+      "id": 2,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo",
+      "lessonId": 1,
+      "topic": "Subject-Verb Agreement",
+      "q": "Alex and I ___ studying English.",
+      "svg": null,
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. ประธานคือ 'Alex and I' รวมกันเป็น 2 คน (พหูพจน์)",
+        "2. ประธานพหูพจน์ต้องใช้คู่กับ 'are'"
+      ],
+      "trap": "อย่าเห็นแค่คำว่า I ติดช่องว่างแล้วรีบตอบ am นะครับ!"
+    }
+  ]
+}

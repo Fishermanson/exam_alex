@@ -1,0 +1,7 @@
+# Project Rules: Alex Gifted Tutor Web
+- Always respond in Thai unless code/technical terms require English.
+- Strictly follow `SKILL.md` and the 4 reference guides in `references/` (`curriculum_p1_p3.md`, `curriculum_p4_p6.md`, `source_bank_catalog.md`, `exam_difficulty_blueprint.md`) for all UI/UX, question generation, and architecture decisions.
+- Every exam set must follow the 4-tier difficulty standard: พื้นฐาน (`basic`), ปานกลาง (`medium`), ยากมาก (`hard`), และ ข้อสอบแข่งขันระดับประเทศ (`national`).
+- Never use external image URLs (`<img src="http...">`) or frontend build tools (React/Vite/Webpack). Final output files in `dist/` must always be standalone HTML/CSS/JS that work offline on iPad Safari.
+- All diagrams and visual questions must use crisp, accessible, valid-XML Inline SVG.
+- Always verify JS syntax, SVG XML validity, and mathematical answer accuracy before finalizing any exam HTML file.
