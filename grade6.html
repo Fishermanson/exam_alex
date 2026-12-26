@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Alex Gifted Tutor (ป.1-ป.6) - โรงเรียนอนุบาลระยอง</title>
+    <!-- iPad / Mobile PWA Support -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Alex Tutor">
+    <meta name="theme-color" content="#0284c7">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="icon" type="image/png" href="icon-192.png">
+    <!-- Tailwind CSS (with offline fallback styles below) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        if (window.tailwind) {
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        fontFamily: {
+                            sans: ['Prompt', 'Mali', 'system-ui', '-apple-system', 'sans-serif'],
+                            mali: ['Mali', 'Prompt', 'sans-serif'],
+                        }
+                    }
+                }
+            };
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Prompt', 'Mali', system-ui, -apple-system, sans-serif;
+            background-color: #f0f9ff;
+            background-image: radial-gradient(#bae6fd 1.5px, transparent 1.5px);
+            background-size: 28px 28px;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .card-hover {
+            transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px -6px rgba(0, 0, 0, 0.12);
+        }
+        .card-hover:active {
+            transform: scale(0.98);
+        }
+        .btn-choice {
+            transition: all 0.2s ease;
+            min-height: 60px;
+        }
+        .btn-choice:active:not(:disabled) {
+            transform: scale(0.98);
+        }
+        .btn-choice.correct {
+            background-color: #dcfce7 !important;
+            border-color: #22c55e !important;
+            color: #14532d !important;
+            box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+            animation: pop 0.35s ease;
+        }
+        .btn-choice.wrong {
+            background-color: #fee2e2 !important;
+            border-color: #ef4444 !important;
+            color: #7f1d1d !important;
+            animation: shake 0.4s ease;
+        }
+        @keyframes pop {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20%, 60% { transform: translateX(-6px); }
+            40%, 80% { transform: translateX(6px); }
+        }
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(16px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-slide-up {
+            animation: slideUp 0.35s ease-out forwards;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        #confetti-canvas {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 60;
+        }
+    </style>
+</head>
+<body class="min-h-screen text-slate-800 antialiased flex flex-col">
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Top Navigation Header -->
+    <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-sky-100 shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-3 cursor-pointer" onclick="goHome()">
+                <img src="data:image/jpeg;base64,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" alt="Alex Avatar" class="w-11 h-11 rounded-2xl object-cover shadow-md border-2 border-sky-300" />
+                <div>
+                    <h1 class="text-lg sm:text-xl font-bold text-slate-800 leading-tight">Alex Gifted Tutor</h1>
+                    <p class="text-xs text-slate-500 hidden sm:block">ด.ช. ศุภโมก งามยิ่ง • ห้องเรียนพิเศษวิทย์-คณิต โรงเรียนอนุบาลระยอง</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-2">
+                <button id="sound-toggle-btn" onclick="toggleSound()" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-semibold flex items-center gap-1.5 transition" title="เปิด/ปิดเสียงเอฟเฟกต์">
+                    <span id="sound-icon">🔊</span>
+                    <span class="hidden sm:inline" id="sound-label">เสียง: เปิด</span>
+                </button>
+                <button id="home-btn" onclick="goHome()" class="hidden px-3.5 py-2.5 rounded-xl bg-sky-100 hover:bg-sky-200 text-sky-700 text-sm font-bold transition">
+                    🏠 หน้าแรก
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-6">
+
+        <!-- VIEW 1: DASHBOARD (Home) -->
+        <section id="view-dashboard" class="space-y-6">
+            <!-- Hero Banner & Grade Selector -->
+            <div class="bg-gradient-to-br from-sky-600 via-indigo-600 to-violet-600 rounded-3xl p-5 sm:p-7 text-white shadow-lg relative overflow-hidden">
+                <div class="absolute -right-8 -top-8 w-44 h-44 rounded-full bg-white/10 blur-2xl pointer-events-none"></div>
+                <div class="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                    <div class="flex items-center gap-4">
+                        <img src="data:image/jpeg;base64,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" alt="น้อง Alex" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover border-4 border-white/40 shadow-lg shrink-0" />
+                        <div>
+                            <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full text-xs sm:text-sm font-semibold mb-1.5">
+                                <span>🚀</span>
+                                <span id="grade-badge-text">ระดับชั้น ป.1 • เป้าหมาย: ASMO, ASMOPSS, TEDET, Kangaroo</span>
+                            </div>
+                            <h2 class="text-2xl sm:text-3xl font-bold leading-tight">สวัสดีครับ น้อง Alex! 👋</h2>
+                            <p class="text-sky-100 text-xs sm:text-sm mt-1">ครบ 4 ระดับความยาก: พื้นฐาน • ปานกลาง • ยากมาก (Gifted) • แข่งขันระดับประเทศ</p>
+                        </div>
+                    </div>
+                    <div class="bg-white/15 backdrop-blur-md rounded-2xl p-3.5 text-center min-w-[140px]">
+                        <div class="text-xs text-sky-100 font-medium">ความคืบหน้ารวม</div>
+                        <div id="overall-progress-text" class="text-3xl font-bold mt-0.5">0%</div>
+                    </div>
+                </div>
+
+                <!-- Grade Selector Bar -->
+                <div class="relative z-10 mt-5 pt-4 border-t border-white/20">
+                    <div class="text-xs font-semibold text-sky-100 mb-2">เลือกระดับชั้น (Grade Selector):</div>
+                    <div id="grade-selector" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+                </div>
+            </div>
+
+            <!-- 9 Subjects Grid -->
+            <div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                    <h3 class="text-lg sm:text-xl font-bold text-slate-800 flex items-center gap-2">
+                        <span>📚</span> 9 วิชาหลัก (<span id="current-grade-heading">ป.1</span>)
+                    </h3>
+                    <span class="text-xs text-slate-500 bg-white px-3 py-1 rounded-full border border-slate-200">บันทึกอัตโนมัติในเครื่อง (Offline Ready)</span>
+                </div>
+                <div id="subjects-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+            </div>
+        </section>
+
+        <!-- VIEW 2: SUBJECT HUB -->
+        <section id="view-subject-hub" class="hidden space-y-6 animate-slide-up">
+            <!-- Subject Banner -->
+            <div id="hub-banner" class="rounded-3xl p-6 text-white shadow-lg flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="flex items-center gap-4">
+                    <div id="hub-icon" class="w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-sm flex items-center justify-center text-4xl shadow-inner">📐</div>
+                    <div>
+                        <div id="hub-grade-tag" class="text-xs font-semibold uppercase tracking-wider bg-white/20 inline-block px-2.5 py-0.5 rounded-full mb-1">ป.1</div>
+                        <h2 id="hub-title" class="text-2xl sm:text-3xl font-bold">คณิตศาสตร์</h2>
+                        <p id="hub-subtitle" class="text-white/90 text-sm">เนื้อหาสรุป + แบบฝึกหัด + ข้อสอบเสมือนจริง</p>
+                    </div>
+                </div>
+                <button id="hub-start-mock-btn" onclick="openQuiz('mock', selectedTierFilter)" class="bg-white text-slate-900 hover:bg-amber-50 font-bold py-3.5 px-6 rounded-2xl shadow-md flex items-center justify-center gap-2 text-base sm:text-lg transition transform hover:scale-105 active:scale-95">
+                    <span>🏆</span>
+                    <span id="hub-mock-btn-label">เริ่มข้อสอบเสมือนจริง</span>
+                </button>
+            </div>
+
+            <!-- 4-Tier Difficulty Filter -->
+            <div class="bg-white rounded-3xl p-5 border-2 border-slate-100 shadow-sm space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-800 flex items-center gap-2">
+                        <span>🎯</span> เลือกระดับความยากข้อสอบ (4-Tier Difficulty Filter)
+                    </h3>
+                    <span id="hub-filtered-count" class="text-xs font-bold px-3 py-1 rounded-full bg-indigo-50 text-indigo-700">ทั้งหมด 50 ข้อ</span>
+                </div>
+                <div id="tier-filter-bar" class="flex flex-wrap gap-2"></div>
+            </div>
+
+            <!-- Lessons List -->
+            <div class="space-y-4">
+                <h3 class="text-lg font-bold text-slate-800 flex items-center gap-2">
+                    <span>📖</span> บทเรียนและสรุปเนื้อหา (Visual Summary)
+                </h3>
+                <div id="lessons-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            </div>
+        </section>
+
+        <!-- VIEW 3: LESSON VISUAL SUMMARY -->
+        <section id="view-lesson" class="hidden space-y-5 animate-slide-up">
+            <div class="flex items-center justify-between">
+                <button onclick="backToHub()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white border border-slate-200 text-slate-700 font-semibold hover:bg-slate-50 shadow-sm">
+                    ← กลับหน้ารายวิชา
+                </button>
+                <span id="lesson-grade-badge" class="text-xs font-bold px-3 py-1 rounded-full bg-sky-100 text-sky-700">ป.1</span>
+            </div>
+
+            <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-md border border-slate-100 space-y-6">
+                <div class="flex items-start justify-between gap-4 border-b border-slate-100 pb-4">
+                    <div>
+                        <span id="lesson-tier-hint" class="inline-block text-xs font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 mb-1.5">พื้นฐาน → แข่งขัน</span>
+                        <h2 id="lesson-title" class="text-2xl sm:text-3xl font-bold text-slate-800">หัวข้อบทเรียน</h2>
+                        <p id="lesson-desc" class="text-slate-500 mt-1">สรุปแนวคิดสำคัญโดยลุง Mater</p>
+                    </div>
+                    <button onclick="speakCurrentLesson()" class="p-3 rounded-2xl bg-amber-100 hover:bg-amber-200 text-amber-800 font-semibold text-sm flex items-center gap-1.5 shrink-0">
+                        <span>🗣️</span><span class="hidden sm:inline">อ่านให้ฟัง</span>
+                    </button>
+                </div>
+
+                <div id="lesson-svg-container" class="bg-slate-50 rounded-2xl p-4 flex items-center justify-center border border-slate-200/60"></div>
+
+                <div id="lesson-content" class="space-y-3 text-base sm:text-lg leading-relaxed text-slate-700"></div>
+
+                <div class="pt-4 border-t border-slate-100 flex flex-col sm:flex-row gap-3 justify-end">
+                    <button onclick="openQuiz('lesson', 'all', currentLessonId)" class="bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-bold py-3.5 px-8 rounded-2xl shadow-md flex items-center justify-center gap-2 text-lg transition active:scale-95">
+                        <span>✍️</span> ทำแบบฝึกหัดท้ายบทนี้
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIEW 4: INTERACTIVE QUIZ VIEW -->
+        <section id="view-quiz" class="hidden space-y-5 animate-slide-up">
+            <!-- Quiz Top Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-3 bg-white rounded-2xl p-3.5 shadow-sm border border-slate-100">
+                <button onclick="pauseAndExitQuiz()" class="px-3.5 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 border border-amber-300 text-sm font-bold flex items-center gap-1.5 transition active:scale-95">
+                    <span>⏸️</span>
+                    <span>หยุดพักไว้ทำต่อ</span>
+                </button>
+                <div class="flex flex-wrap items-center gap-2">
+                    <span id="quiz-subject-pill" class="px-3 py-1 rounded-full text-xs sm:text-sm font-bold text-white bg-blue-600">คณิตศาสตร์</span>
+                    <span id="quiz-progress-text" class="px-3 py-1 rounded-full bg-slate-100 text-slate-800 text-xs sm:text-sm font-bold">ข้อ 1 / 50</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span id="quiz-score-text" class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs sm:text-sm font-bold">คะแนน: 0</span>
+                </div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="w-full h-3.5 bg-slate-200 rounded-full overflow-hidden shadow-inner">
+                <div id="quiz-progress-bar" class="h-full bg-gradient-to-r from-sky-500 to-indigo-600 transition-all duration-500 rounded-full" style="width: 0%"></div>
+            </div>
+
+            <!-- Question Card -->
+            <div class="bg-white rounded-3xl p-5 sm:p-8 shadow-md border-2 border-slate-100 space-y-6">
+                <div class="flex items-start justify-between gap-3">
+                    <div class="space-y-2 flex-1">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span id="question-tier-badge" class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">พื้นฐาน</span>
+                            <span id="question-topic-tag" class="inline-block text-xs font-semibold px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-100">Visual Logic</span>
+                            <span id="question-source-tag" class="inline-block text-xs font-medium px-2.5 py-1 rounded-full bg-slate-100 text-slate-600">ASMO</span>
+                        </div>
+                        <h2 id="question-text" class="text-xl sm:text-2xl font-bold text-slate-800 leading-relaxed pt-1 whitespace-pre-line">
+                            กำลังโหลดคำถาม...
+                        </h2>
+                    </div>
+                    <button onclick="speakCurrentQuestion()" class="p-3 rounded-2xl bg-sky-50 hover:bg-sky-100 text-sky-700 border border-sky-200 shrink-0 transition" title="ช่วยอ่านออกเสียง">
+                        🗣️
+                    </button>
+                </div>
+
+                <!-- Optional Inline SVG Illustration -->
+                <div id="question-svg-box" class="hidden bg-slate-50 rounded-2xl p-4 border border-slate-200 flex items-center justify-center"></div>
+
+                <!-- Options Grid -->
+                <div id="options-container" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5"></div>
+
+                <!-- Step-by-Step Explanation Box (Mater) -->
+                <div id="explanation-box" class="hidden animate-slide-up bg-amber-50 border-2 border-amber-300 rounded-2xl p-5 space-y-3">
+                    <div class="flex items-center gap-2 text-amber-800 font-bold text-lg">
+                        <span class="text-2xl">💡</span>
+                        <span>ลุง Mater อธิบายวิธีคิดทีละขั้น (Step-by-Step):</span>
+                    </div>
+                    <div id="explanation-steps" class="text-slate-800 text-base leading-relaxed space-y-1.5 pl-1"></div>
+                    <div id="explanation-trap" class="bg-white/80 rounded-xl p-3.5 border border-amber-200 text-sm sm:text-base text-rose-800 flex items-start gap-2">
+                        <span class="text-lg shrink-0">⚠️</span>
+                        <div><strong>จุดหลอก / ข้อควรระวัง:</strong> <span id="explanation-trap-text">...</span></div>
+                    </div>
+                </div>
+
+                <!-- Next Button -->
+                <div class="flex justify-end pt-2">
+                    <button id="next-question-btn" onclick="nextQuestion()" class="hidden bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 text-white font-bold text-lg py-3.5 px-10 rounded-2xl shadow-lg transition transform hover:scale-105 active:scale-95">
+                        ข้อต่อไป ➔
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIEW 5: SUMMARY SCREEN -->
+        <section id="view-summary" class="hidden animate-slide-up">
+            <div class="bg-white rounded-3xl p-7 sm:p-10 shadow-xl border-4 border-sky-200 max-w-2xl mx-auto text-center space-y-6">
+                <div id="summary-emoji" class="text-7xl">🏆</div>
+                <div>
+                    <h2 class="text-3xl font-bold text-slate-800">เยี่ยมมากเลยครับ น้อง Alex!</h2>
+                    <p id="summary-subtitle" class="text-slate-500 mt-1">สรุปผลการทำข้อสอบ</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-emerald-50 to-teal-50 border-2 border-emerald-200 rounded-3xl p-6 inline-block w-full max-w-sm">
+                    <div class="text-sm font-semibold text-emerald-700 mb-1">คะแนนรวมที่ได้</div>
+                    <div id="summary-score" class="text-5xl font-bold text-emerald-600">0 / 0</div>
+                    <div id="summary-percent" class="text-xl font-bold text-teal-700 mt-2">0%</div>
+                </div>
+
+                <!-- Tier Breakdown -->
+                <div id="summary-tier-breakdown" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-left"></div>
+
+                <!-- Weak Topics Analysis -->
+                <div id="summary-weak-topics" class="hidden bg-rose-50 border-2 border-rose-200 rounded-2xl p-4 text-left space-y-2">
+                    <div class="font-bold text-rose-800 flex items-center gap-2"><span>🎯</span> หัวข้อที่ควรทบทวนเพิ่มเติม:</div>
+                    <div id="weak-topics-list" class="flex flex-wrap gap-2"></div>
+                </div>
+
+                <p id="summary-message" class="text-lg sm:text-xl font-medium text-indigo-700 leading-relaxed px-2">...</p>
+
+                <div class="flex flex-col sm:flex-row flex-wrap gap-3 justify-center pt-2">
+                    <button id="review-wrong-btn" onclick="startReviewWrongQuiz()" class="hidden bg-rose-600 hover:bg-rose-700 text-white font-bold py-3.5 px-7 rounded-2xl shadow-md text-base transition active:scale-95">
+                        🔍 ทบทวนเฉพาะข้อที่ตอบผิด
+                    </button>
+                    <button onclick="restartCurrentQuiz()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3.5 px-7 rounded-2xl shadow-md text-base transition active:scale-95">
+                        🔄 ทำใหม่อีกครั้ง
+                    </button>
+                    <button onclick="goHome()" class="bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3.5 px-7 rounded-2xl text-base transition active:scale-95">
+                        🏠 กลับหน้าแรก
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-5 text-center text-xs text-slate-400">
+        ออกแบบเฉพาะสำหรับ ด.ช. ศุภโมก งามยิ่ง (Alex) • ป.1–ป.6 Gifted Program • โรงเรียนอนุบาลระยอง
+    </footer>
+
+    <!-- Resume Modal -->
+    <div id="resume-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl p-7 max-w-md w-full text-center shadow-2xl border-4 border-amber-300 space-y-5 animate-slide-up">
+            <div class="text-6xl">⏸️</div>
+            <h3 id="resume-modal-title" class="text-2xl font-bold text-slate-800">ต้องการทำข้อสอบต่อไหมครับ น้อง Alex?</h3>
+            <p id="resume-modal-text" class="text-base sm:text-lg text-slate-600 leading-relaxed">
+                ครั้งที่แล้วหยุดทำไว้ที่ข้อ X ต้องการทำต่อไหม?
+            </p>
+            <div class="flex flex-col gap-3">
+                <button onclick="confirmResumeQuiz()" class="w-full bg-gradient-to-r from-sky-500 to-indigo-600 text-white font-bold text-lg py-3.5 rounded-2xl shadow-md hover:opacity-95 transition active:scale-95">
+                    ใช่ ทำต่อจากข้อที่หยุดไว้ 🚀
+                </button>
+                <button onclick="confirmRestartQuiz()" class="w-full bg-rose-50 hover:bg-rose-100 text-rose-700 border-2 border-rose-200 font-bold text-base py-3 rounded-2xl transition active:scale-95">
+                    ไม่ใช่ เริ่มทำใหม่ตั้งแต่ข้อ 1 🔄
+                </button>
+                <button id="resume-dismiss-btn" onclick="dismissResumeModal()" class="hidden text-sm font-semibold text-slate-400 hover:text-slate-600 py-1 transition">
+                    ไว้ทีหลัง (ไปเลือกวิชาอื่นก่อน)
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pause Saved Toast -->
+    <div id="save-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-900/90 text-white px-5 py-3 rounded-2xl shadow-xl text-sm sm:text-base font-semibold flex items-center gap-2 border border-white/15">
+        <span>💾</span>
+        <span id="save-toast-text">บันทึกข้อที่หยุดไว้เรียบร้อยแล้ว</span>
+    </div>
+
+    <script>
+        /* =========================================================
+           1. BUILD METADATA & MASTER DATA
+           ========================================================= */
+        const DEFAULT_GRADE = 6;
+        const BUILD_MODE = "split";
+        const GRADE_COUNTS = {"1_eng": 2, "1_history": 2, "1_math": 50, "1_sci": 25, "1_thai": 1};
+        const GRADE_TARGETS = {"1_math": 150, "1_sci": 125, "1_eng": 100, "1_thai": 100, "1_social": 100, "1_history": 100, "1_career": 100, "1_health": 100, "1_chinese": 100, "2_math": 150, "2_sci": 125, "2_eng": 100, "2_thai": 100, "2_social": 100, "2_history": 100, "2_career": 100, "2_health": 100, "2_chinese": 100, "3_math": 150, "3_sci": 150, "3_eng": 100, "3_thai": 100, "3_social": 100, "3_history": 100, "3_career": 100, "3_health": 100, "3_chinese": 100, "4_math": 125, "4_sci": 125, "4_eng": 100, "4_thai": 100, "4_social": 100, "4_history": 100, "4_career": 100, "4_health": 100, "4_chinese": 100, "5_math": 125, "5_sci": 150, "5_eng": 100, "5_thai": 100, "5_social": 100, "5_history": 100, "5_career": 100, "5_health": 100, "5_chinese": 100, "6_math": 150, "6_sci": 150, "6_eng": 100, "6_thai": 100, "6_social": 100, "6_history": 100, "6_career": 100, "6_health": 100, "6_chinese": 100};
+
+        const GRADES = [
+            { id: 1, label: 'ป.1', target: 'ASMO, ASMOPSS, Kangaroo, TEDET, วิทย์พลังสิบ' },
+            { id: 2, label: 'ป.2', target: 'ASMO, ASMOPSS, Kangaroo, TEDET, TMC' },
+            { id: 3, label: 'ป.3', target: 'ASMO, ASMOPSS, TEDET, สสวท., ICAS, Bebras' },
+            { id: 4, label: 'ป.4', target: 'ASMO, ASMOPSS, TEDET, สสวท., สพฐ., Bebras' },
+            { id: 5, label: 'ป.5', target: 'สสวท., TEDET, สพฐ., เตรียมสอบเข้า ม.1 จภ.' },
+            { id: 6, label: 'ป.6', target: 'เตรียมสอบเข้า ม.1 จภ. / สสวท. รอบ 2 / PMWC' }
+        ];
+
+        const TIERS = [
+            { id: 'all', label: 'ทั้งหมด (4 ระดับ)', bg: '#EEF2FF', color: '#3730A3', border: '#C7D2FE' },
+            { id: 'basic', label: 'พื้นฐาน', bg: '#DCFCE7', color: '#166534', border: '#86EFAC' },
+            { id: 'medium', label: 'ปานกลาง', bg: '#DBEAFE', color: '#1E40AF', border: '#93C5FD' },
+            { id: 'hard', label: 'ยากมาก (Gifted)', bg: '#F3E8FF', color: '#6B21A8', border: '#D8B4FE' },
+            { id: 'national', label: 'แข่งขันระดับประเทศ', bg: '#FEE2E2', color: '#991B1B', border: '#FCA5A5' }
+        ];
+
+        const SUBJECTS = [
+            { id: 'thai', name: 'ภาษาไทย', color: '#E11D48', lightBg: '#FFF1F2', icon: '📚', desc: 'การอ่านจับใจความ ตรรกะภาษา และหลักภาษา' },
+            { id: 'math', name: 'คณิตศาสตร์', color: '#2563EB', lightBg: '#EFF6FF', icon: '📐', desc: 'โจทย์วิเคราะห์ 4 ระดับ พื้นฐานถึง ASMO/TEDET/Kangaroo' },
+            { id: 'sci', name: 'วิทยาศาสตร์', color: '#16A34A', lightBg: '#F0FDF4', icon: '🔬', desc: 'STEM Literacy วิทย์พลังสิบ & Sciencebysine' },
+            { id: 'social', name: 'สังคมศึกษา', color: '#EA580C', lightBg: '#FFF7ED', icon: '🌏', desc: 'สถานการณ์จำลอง พลเมืองดี และเศรษฐศาสตร์เบื้องต้น' },
+            { id: 'history', name: 'ประวัติศาสตร์', color: '#B45309', lightBg: '#FFFBEB', icon: '🕰️', desc: 'ตรรกะปฏิทินสุริยคติ-จันทรคติ และลำดับเหตุการณ์' },
+            { id: 'eng', name: 'ภาษาอังกฤษ', color: '#7C3AED', lightBg: '#F5F3FF', icon: '🔤', desc: 'Grammar Traps, Reading Inference แนว ASMOPSS/ICAS' },
+            { id: 'career', name: 'การงานอาชีพ', color: '#0891B2', lightBg: '#ECFEFF', icon: '🛠️', desc: 'กระบวนการทำงานและการคิดเชิงคำนวณ (Bebras)' },
+            { id: 'health', name: 'สุขศึกษา', color: '#0D9488', lightBg: '#F0FDFA', icon: '🏃', desc: 'สุขอนามัย โภชนาการ และความปลอดภัยในชีวิต' },
+            { id: 'chinese', name: 'ภาษาจีน', color: '#DC2626', lightBg: '#FEF2F2', icon: '🏮', desc: 'พินอิน คำศัพท์ และบทสนทนาแนว YCT/HSK' }
+        ];
+
+        /* =========================================================
+           2. VISUAL SUMMARY LESSONS
+           ========================================================= */
+        const LESSON_DATA = {};
+
+        /* =========================================================
+           3. QUESTION BANK
+           ========================================================= */
+        const QUESTION_BANK = {};
+
+        function getAllQuestionsFor(grade, subjectId) {
+            const key = `${grade}_${subjectId}`;
+            if (QUESTION_BANK[key] && QUESTION_BANK[key].length > 0) {
+                return QUESTION_BANK[key];
+            }
+            const subj = SUBJECTS.find(s => s.id === subjectId);
+            return [
+                {
+                    id: 1, tier: 'basic', tierLabel: 'พื้นฐาน', source: 'ชุดตัวอย่างเตรียมอัปเดต',
+                    topic: `${subj.name} ป.${grade} (ตัวอย่าง)`,
+                    q: `[ตัวอย่างข้อสอบ${subj.name} ป.${grade}] หากต้องการวิเคราะห์โจทย์ที่ซับซ้อน ควรเริ่มจากขั้นตอนใดเป็นอันดับแรก?`,
+                    svg: null,
+                    options: [
+                        "เดาคำตอบจากตัวเลือกที่ยาวที่สุด",
+                        "อ่านเงื่อนไขทั้งหมดและแยกสิ่งที่โจทย์กำหนดให้",
+                        "ข้ามไปทำข้อสุดท้ายทันที",
+                        "ตอบตามความเคยชินโดยไม่อ่าน"
+                    ],
+                    answer: 1,
+                    steps: [
+                        "1. โจทย์แนว Gifted และข้อสอบแข่งขันจะซ่อนเงื่อนไขไว้ในข้อความ",
+                        "2. การแยกสิ่งที่โจทย์กำหนดให้และสิ่งที่โจทย์ถาม จะช่วยให้คิดเป็นขั้นเป็นตอนและไม่ตกหลุมพราง"
+                    ],
+                    trap: "ชุดนี้เป็นข้อสอบตัวอย่าง ระบบอัตโนมัติกำลังทยอยสร้างข้อสอบครบ 100 ข้อตามคิวครับ!"
+                },
+                {
+                    id: 2, tier: 'medium', tierLabel: 'ปานกลาง', source: 'ชุดตัวอย่างเตรียมอัปเดต',
+                    topic: `${subj.name} ป.${grade} (ตัวอย่าง)`,
+                    q: `[ตัวอย่างที่ 2 - ${subj.name} ป.${grade}] เมื่อพบตัวลวง (Smart Distractor) ที่ดูคล้ายคำตอบที่ถูก ควรตรวจสอบอย่างไร?`,
+                    svg: null,
+                    options: [
+                        "เลือกข้อที่ดูแปลกที่สุด",
+                        "ตรวจเช็กหน่วย เงื่อนไข และคำสำคัญ (เช่น 'ไม่', 'ยกเว้น', 'รวม')",
+                        "เลือกข้อ ก หรือ A เสมอ",
+                        "รีบกดตอบให้เร็วที่สุด"
+                    ],
+                    answer: 1,
+                    steps: [
+                        "1. กลับไปอ่านคำถามประโยคสุดท้ายอีกครั้ง",
+                        "2. ตรวจสอบหน่วยนับ และคำสำคัญที่อาจเปลี่ยนความหมายของโจทย์"
+                    ],
+                    trap: "ความเร็วสำคัญ แต่ความรอบคอบสำคัญกว่ามากในสนามสอบครับ!"
+                }
+            ];
+        }
+
+        function getFilteredQuestions(grade, subjectId, tierFilter, lessonId = null) {
+            let list = getAllQuestionsFor(grade, subjectId);
+            if (lessonId !== null && lessonId !== undefined) {
+                const byLesson = list.filter(q => q.lessonId === lessonId);
+                if (byLesson.length > 0) list = byLesson;
+            }
+            if (tierFilter && tierFilter !== 'all') {
+                const byTier = list.filter(q => q.tier === tierFilter);
+                if (byTier.length > 0) return byTier;
+            }
+            return list;
+        }
+
+        function getLessonsFor(grade, subjectId) {
+            if (LESSON_DATA[subjectId] && LESSON_DATA[subjectId][String(grade)]) {
+                return LESSON_DATA[subjectId][String(grade)];
+            }
+            const subj = SUBJECTS.find(s => s.id === subjectId);
+            return [
+                {
+                    id: 1,
+                    title: `สรุปแนวคิดสำคัญ ${subj.name} ป.${grade}`,
+                    desc: `เตรียมพร้อมสู่สนามสอบระดับ ${GRADES.find(g => g.id === grade).target}`,
+                    tierHint: 'พื้นฐาน → แข่งขัน',
+                    svg: null,
+                    points: [
+                        `วิชานี้เน้นทักษะ: ${subj.desc}`,
+                        'บทเรียน Visual Summary ฉบับเต็มของวิชานี้จะถูกเติมโดยระบบอัตโนมัติตามคิวใน exam_queue.json',
+                        'กดปุ่ม <strong>"ทำแบบฝึกหัดท้ายบทนี้"</strong> ด้านล่างเพื่อลองทำข้อสอบตัวอย่างได้เลยครับ!'
+                    ]
+                }
+            ];
+        }
+
+        /* =========================================================
+           4. APPLICATION STATE & AUDIO (Web Audio API)
+           ========================================================= */
+        let currentGrade = DEFAULT_GRADE;
+        let currentSubjectId = 'math';
+        let currentMode = 'mock';
+        let selectedTierFilter = 'all';
+        let currentLessonId = null;
+        let currentQuestions = [];
+        let currentQIndex = 0;
+        let currentScore = 0;
+        let wrongQuestionIds = [];
+        let tierStats = {};
+        let hasAnswered = false;
+        let soundEnabled = true;
+        let audioCtx = null;
+        let pendingResumeData = null;
+
+        function initAudio() {
+            if (!audioCtx) {
+                const AC = window.AudioContext || window.webkitAudioContext;
+                if (AC) audioCtx = new AC();
+            }
+            if (audioCtx && audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+        }
+
+        function playSound(type) {
+            if (!soundEnabled) return;
+            try {
+                initAudio();
+                if (!audioCtx) return;
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                const now = audioCtx.currentTime;
+                if (type === 'correct') {
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(523.25, now);
+                    osc.frequency.setValueAtTime(659.25, now + 0.08);
+                    osc.frequency.setValueAtTime(783.99, now + 0.16);
+                    gain.gain.setValueAtTime(0.18, now);
+                    gain.gain.exponentialRampToValueAtTime(0.01, now + 0.45);
+                    osc.start(now);
+                    osc.stop(now + 0.45);
+                } else {
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(220, now);
+                    osc.frequency.exponentialRampToValueAtTime(140, now + 0.25);
+                    gain.gain.setValueAtTime(0.16, now);
+                    gain.gain.exponentialRampToValueAtTime(0.01, now + 0.3);
+                    osc.start(now);
+                    osc.stop(now + 0.3);
+                }
+            } catch (e) {}
+        }
+
+        function toggleSound() {
+            soundEnabled = !soundEnabled;
+            document.getElementById('sound-icon').innerText = soundEnabled ? '🔊' : '🔇';
+            document.getElementById('sound-label').innerText = soundEnabled ? 'เสียง: เปิด' : 'เสียง: ปิด';
+        }
+
+        function speakText(text) {
+            if (!('speechSynthesis' in window)) return;
+            window.speechSynthesis.cancel();
+            const utter = new SpeechSynthesisUtterance(text.replace(/\n/g, ' '));
+            utter.lang = /[ก-ฮ]/.test(text) ? 'th-TH' : 'en-US';
+            utter.rate = 0.95;
+            window.speechSynthesis.speak(utter);
+        }
+
+        function speakCurrentQuestion() {
+            const q = currentQuestions[currentQIndex];
+            if (q) speakText(q.q);
+        }
+
+        function speakCurrentLesson() {
+            const title = document.getElementById('lesson-title').innerText;
+            const content = document.getElementById('lesson-content').innerText;
+            speakText(title + '. ' + content);
+        }
+
+        /* =========================================================
+           5. LOCALSTORAGE HELPERS (Immediate Auto-Save & Pause/Resume)
+           ========================================================= */
+        const LAST_SESSION_KEY = 'alex_last_active_session';
+        let pendingResumeContext = null;
+        let toastTimer = null;
+
+        function getStorageKey(grade, subjectId, mode, tier = 'all', lessonId = null) {
+            if (mode === 'lesson') {
+                return `alex_p${grade}_${subjectId}_lesson_L${lessonId || 1}`;
+            }
+            return `alex_p${grade}_${subjectId}_${mode}_${tier || 'all'}`;
+        }
+
+        function saveLastSessionPointer(grade, subjectId, mode, tier, lessonId) {
+            if (mode === 'review') return;
+            try {
+                localStorage.setItem(LAST_SESSION_KEY, JSON.stringify({
+                    grade, subjectId, mode, tier: tier || 'all', lessonId: lessonId || null, savedAt: Date.now()
+                }));
+            } catch (e) {}
+        }
+
+        function loadLastSessionPointer() {
+            try {
+                const raw = localStorage.getItem(LAST_SESSION_KEY);
+                return raw ? JSON.parse(raw) : null;
+            } catch (e) { return null; }
+        }
+
+        function clearLastSessionPointerIfMatches(grade, subjectId, mode, tier, lessonId) {
+            const last = loadLastSessionPointer();
+            if (!last) return;
+            const same = last.grade === grade
+                && last.subjectId === subjectId
+                && last.mode === mode
+                && (last.tier || 'all') === (tier || 'all')
+                && (last.lessonId || null) === (lessonId || null);
+            if (same) {
+                try { localStorage.removeItem(LAST_SESSION_KEY); } catch (e) {}
+            }
+        }
+
+        function saveProgress(nextIndexOverride = null) {
+            if (currentMode === 'review') return;
+            const idxToSave = nextIndexOverride !== null ? nextIndexOverride : currentQIndex;
+            const key = getStorageKey(currentGrade, currentSubjectId, currentMode, selectedTierFilter, currentLessonId);
+            const completed = idxToSave >= currentQuestions.length;
+            const data = {
+                qIndex: idxToSave,
+                score: currentScore,
+                total: currentQuestions.length,
+                wrongIds: wrongQuestionIds,
+                tierStats: tierStats,
+                completed: completed
+            };
+            try { localStorage.setItem(key, JSON.stringify(data)); } catch (e) {}
+            if (completed) {
+                clearLastSessionPointerIfMatches(currentGrade, currentSubjectId, currentMode, selectedTierFilter, currentLessonId);
+            } else if (idxToSave > 0) {
+                saveLastSessionPointer(currentGrade, currentSubjectId, currentMode, selectedTierFilter, currentLessonId);
+            }
+        }
+
+        function loadProgress(grade, subjectId, mode, tier = 'all', lessonId = null) {
+            const key = getStorageKey(grade, subjectId, mode, tier, lessonId);
+            try {
+                const raw = localStorage.getItem(key);
+                return raw ? JSON.parse(raw) : null;
+            } catch (e) { return null; }
+        }
+
+        function clearProgress(grade, subjectId, mode, tier = 'all', lessonId = null) {
+            try { localStorage.removeItem(getStorageKey(grade, subjectId, mode, tier, lessonId)); } catch (e) {}
+            clearLastSessionPointerIfMatches(grade, subjectId, mode, tier, lessonId);
+        }
+
+        function getSubjectProgressPercent(grade, subjectId) {
+            const mock = loadProgress(grade, subjectId, 'mock', 'all');
+            if (!mock || !mock.total) return 0;
+            if (mock.completed) return 100;
+            return Math.round((mock.qIndex / mock.total) * 100);
+        }
+
+        function showSaveToast(message) {
+            const toast = document.getElementById('save-toast');
+            const textEl = document.getElementById('save-toast-text');
+            if (!toast || !textEl) return;
+            textEl.innerText = message;
+            toast.classList.remove('hidden');
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.add('hidden'), 3500);
+        }
+
+        function isInQuizView() {
+            const el = document.getElementById('view-quiz');
+            return el && !el.classList.contains('hidden');
+        }
+
+        function saveCurrentQuizBeforeLeave() {
+            if (!isInQuizView() || currentMode === 'review' || !currentQuestions.length) return null;
+            const saveIdx = hasAnswered ? currentQIndex + 1 : currentQIndex;
+            if (saveIdx > 0 && saveIdx < currentQuestions.length) {
+                saveProgress(saveIdx);
+                return saveIdx;
+            }
+            return null;
+        }
+
+        function pauseAndExitQuiz() {
+            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+            const savedIdx = saveCurrentQuizBeforeLeave();
+            openSubjectHub(currentSubjectId);
+            if (savedIdx !== null) {
+                showSaveToast(`หยุดพักไว้ที่ข้อ ${savedIdx + 1} / ${currentQuestions.length} เรียบร้อย! กลับมาทำต่อได้ตลอดเวลา`);
+            }
+        }
+
+        function getGradeFileUrl(gradeId) {
+            return gradeId === 1 ? 'index.html' : `grade${gradeId}.html`;
+        }
+
+        /* =========================================================
+           6. VIEW NAVIGATION & RENDERING
+           ========================================================= */
+        function showView(viewId) {
+            ['view-dashboard', 'view-subject-hub', 'view-lesson', 'view-quiz', 'view-summary'].forEach(id => {
+                document.getElementById(id).classList.add('hidden');
+            });
+            document.getElementById(viewId).classList.remove('hidden');
+            const homeBtn = document.getElementById('home-btn');
+            if (viewId === 'view-dashboard') homeBtn.classList.add('hidden');
+            else homeBtn.classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function goHome() {
+            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+            const savedIdx = saveCurrentQuizBeforeLeave();
+            renderDashboard();
+            showView('view-dashboard');
+            if (savedIdx !== null) {
+                showSaveToast(`บันทึกข้อสอบค้างไว้ที่ข้อ ${savedIdx + 1} เรียบร้อยแล้ว`);
+            }
+        }
+
+        function selectGrade(gradeId) {
+            if (BUILD_MODE === 'split' && gradeId !== DEFAULT_GRADE) {
+                window.location.href = getGradeFileUrl(gradeId);
+                return;
+            }
+            currentGrade = gradeId;
+            renderDashboard();
+        }
+
+        function renderDashboard() {
+            const gradeObj = GRADES.find(g => g.id === currentGrade);
+            document.getElementById('grade-badge-text').innerText = `ระดับชั้น ${gradeObj.label} • เป้าหมาย: ${gradeObj.target}`;
+            document.getElementById('current-grade-heading').innerText = gradeObj.label;
+
+            const selector = document.getElementById('grade-selector');
+            selector.innerHTML = '';
+            GRADES.forEach(g => {
+                const isActive = g.id === currentGrade;
+                const btn = document.createElement('button');
+                btn.className = isActive
+                    ? 'px-5 py-2.5 rounded-2xl bg-white text-indigo-700 font-bold text-sm sm:text-base shadow-md shrink-0 transition'
+                    : 'px-5 py-2.5 rounded-2xl bg-white/15 hover:bg-white/25 text-white font-semibold text-sm sm:text-base shrink-0 transition';
+                btn.innerText = g.label;
+                btn.onclick = () => selectGrade(g.id);
+                selector.appendChild(btn);
+            });
+
+            const grid = document.getElementById('subjects-grid');
+            grid.innerHTML = '';
+            let totalPct = 0;
+
+            SUBJECTS.forEach(subj => {
+                const pct = getSubjectProgressPercent(currentGrade, subj.id);
+                const savedMock = loadProgress(currentGrade, subj.id, 'mock', 'all');
+                const pausedText = (savedMock && !savedMock.completed && savedMock.qIndex > 0)
+                    ? `ค้างที่ข้อ ${savedMock.qIndex + 1}/${savedMock.total} (${pct}%)`
+                    : `${pct}%`;
+                totalPct += pct;
+                const bankKey = `${currentGrade}_${subj.id}`;
+                const realCount = QUESTION_BANK[bankKey]
+                    ? QUESTION_BANK[bankKey].length
+                    : (GRADE_COUNTS[bankKey] || 0);
+                const targetCount = GRADE_TARGETS[bankKey] || 100;
+                const countBadge = realCount >= targetCount
+                    ? `<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">ครบ ${realCount} ข้อ</span>`
+                    : (realCount >= 50
+                        ? `<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-teal-100 text-teal-800">${realCount}/${targetCount} ข้อ</span>`
+                        : (realCount > 0
+                            ? `<span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">${realCount}/${targetCount} ข้อ</span>`
+                            : `<span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-500">เป้า ${targetCount} ข้อ</span>`));
+
+                const card = document.createElement('div');
+                card.className = 'card-hover cursor-pointer bg-white rounded-3xl p-5 border-2 border-slate-100 shadow-sm flex flex-col justify-between gap-4';
+                card.dataset.subjectId = subj.id;
+                card.onclick = () => openSubjectHub(subj.id);
+                card.innerHTML = `
+                    <div class="flex items-start gap-3.5">
+                        <div class="w-14 h-14 rounded-2xl flex items-center justify-center text-3xl shrink-0" style="background-color: ${subj.lightBg}; color: ${subj.color}; border: 2px solid ${subj.color}22;">
+                            ${subj.icon}
+                        </div>
+                        <div class="min-w-0 flex-1">
+                            <div class="flex items-center justify-between gap-1">
+                                <h4 class="text-lg font-bold text-slate-800 truncate">${subj.name}</h4>
+                                ${countBadge}
+                            </div>
+                            <p class="text-xs text-slate-500 leading-snug mt-1">${subj.desc}</p>
+                        </div>
+                    </div>
+                    <div class="space-y-1.5">
+                        <div class="flex justify-between text-xs font-semibold">
+                            <span class="text-slate-500">ความคืบหน้าข้อสอบ</span>
+                            <span style="color: ${subj.color}">${pausedText}</span>
+                        </div>
+                        <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                            <div class="h-full rounded-full transition-all duration-500" style="width: ${pct}%; background-color: ${subj.color}"></div>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+
+            const overall = Math.round(totalPct / SUBJECTS.length);
+            document.getElementById('overall-progress-text').innerText = `${overall}%`;
+        }
+
+        function renderTierFilterBar() {
+            const allQs = getAllQuestionsFor(currentGrade, currentSubjectId);
+            const bar = document.getElementById('tier-filter-bar');
+            bar.innerHTML = '';
+
+            TIERS.forEach(t => {
+                const count = t.id === 'all' ? allQs.length : allQs.filter(q => q.tier === t.id).length;
+                if (t.id !== 'all' && count === 0) return;
+                const active = selectedTierFilter === t.id;
+                const btn = document.createElement('button');
+                btn.className = 'px-4 py-2 rounded-xl text-sm font-bold border-2 transition active:scale-95';
+                btn.style.backgroundColor = active ? t.color : t.bg;
+                btn.style.color = active ? '#ffffff' : t.color;
+                btn.style.borderColor = active ? t.color : t.border;
+                btn.innerText = `${t.label} (${count})`;
+                btn.onclick = () => {
+                    selectedTierFilter = t.id;
+                    renderTierFilterBar();
+                };
+                bar.appendChild(btn);
+            });
+
+            const activeCount = selectedTierFilter === 'all' ? allQs.length : allQs.filter(q => q.tier === selectedTierFilter).length;
+            const activeTier = TIERS.find(t => t.id === selectedTierFilter);
+            const savedTier = loadProgress(currentGrade, currentSubjectId, 'mock', selectedTierFilter);
+            document.getElementById('hub-filtered-count').innerText = `${activeTier.label}: ${activeCount} ข้อ`;
+            if (savedTier && !savedTier.completed && savedTier.qIndex > 0 && savedTier.qIndex < activeCount) {
+                document.getElementById('hub-mock-btn-label').innerText = `ทำต่อข้อ ${savedTier.qIndex + 1} / ${activeCount} (หรือเริ่มใหม่)`;
+            } else {
+                document.getElementById('hub-mock-btn-label').innerText = `เริ่มข้อสอบเสมือนจริง (${activeCount} ข้อ)`;
+            }
+        }
+
+        function openSubjectHub(subjectId) {
+            currentSubjectId = subjectId;
+            selectedTierFilter = 'all';
+            const subj = SUBJECTS.find(s => s.id === subjectId);
+            const banner = document.getElementById('hub-banner');
+            banner.style.background = `linear-gradient(135deg, ${subj.color}, #1e293b)`;
+            document.getElementById('hub-icon').innerText = subj.icon;
+            document.getElementById('hub-grade-tag').innerText = `ระดับชั้น ป.${currentGrade}`;
+            document.getElementById('hub-title').innerText = subj.name;
+            document.getElementById('hub-subtitle').innerText = subj.desc;
+
+            renderTierFilterBar();
+
+            const lessonsList = document.getElementById('lessons-list');
+            lessonsList.innerHTML = '';
+            const lessons = getLessonsFor(currentGrade, subjectId);
+            lessons.forEach((lesson, idx) => {
+                const div = document.createElement('div');
+                div.className = 'card-hover cursor-pointer bg-white rounded-3xl p-5 border-2 border-slate-100 shadow-sm flex items-center justify-between gap-4';
+                div.onclick = () => openLesson(idx);
+                div.innerHTML = `
+                    <div class="space-y-1">
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="inline-block text-xs font-bold px-2.5 py-0.5 rounded-full" style="background-color: ${subj.lightBg}; color: ${subj.color};">Visual Summary</span>
+                            ${lesson.tierHint ? `<span class="inline-block text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700">${lesson.tierHint}</span>` : ''}
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-800">${lesson.title}</h4>
+                        <p class="text-sm text-slate-500">${lesson.desc}</p>
+                    </div>
+                    <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 font-bold shrink-0">→</div>
+                `;
+                lessonsList.appendChild(div);
+            });
+
+            showView('view-subject-hub');
+        }
+
+        function backToHub() {
+            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+            openSubjectHub(currentSubjectId);
+        }
+
+        function openLesson(index) {
+            const lessons = getLessonsFor(currentGrade, currentSubjectId);
+            const lesson = lessons[index];
+            currentLessonId = lesson.id || null;
+            document.getElementById('lesson-grade-badge').innerText = `ป.${currentGrade}`;
+            document.getElementById('lesson-tier-hint').innerText = lesson.tierHint || 'พื้นฐาน → แข่งขัน';
+            document.getElementById('lesson-title').innerText = lesson.title;
+            document.getElementById('lesson-desc').innerText = lesson.desc;
+
+            const svgContainer = document.getElementById('lesson-svg-container');
+            if (lesson.svg) {
+                svgContainer.innerHTML = lesson.svg;
+                svgContainer.classList.remove('hidden');
+            } else {
+                svgContainer.innerHTML = '';
+                svgContainer.classList.add('hidden');
+            }
+
+            const contentEl = document.getElementById('lesson-content');
+            contentEl.innerHTML = lesson.points.map(p => `<div class="flex items-start gap-2.5"><span class="text-emerald-500 font-bold mt-0.5">✔</span><div>${p}</div></div>`).join('');
+
+            showView('view-lesson');
+        }
+
+        /* =========================================================
+           7. QUIZ ENGINE, RESUME MODAL & WRONG ANSWER REVIEW
+           ========================================================= */
+        function showResumePrompt(context, saved, totalCount, allowDismiss = false) {
+            pendingResumeContext = context;
+            pendingResumeData = saved;
+            const subj = SUBJECTS.find(s => s.id === context.subjectId);
+            const tierMeta = TIERS.find(t => t.id === (context.tier || 'all'));
+            const modeLabel = context.mode === 'lesson'
+                ? `แบบฝึกหัดบทที่ ${context.lessonId || 1}`
+                : `ข้อสอบเสมือนจริง (${tierMeta ? tierMeta.label : 'ทั้งหมด'})`;
+            document.getElementById('resume-modal-title').innerText = 'ต้องการทำข้อสอบต่อไหมครับ น้อง Alex?';
+            document.getElementById('resume-modal-text').innerText =
+                `ครั้งที่แล้วหยุดทำวิชา ${subj.name} ป.${context.grade} — ${modeLabel} ไว้ที่ข้อ ${saved.qIndex + 1} จาก ${totalCount} ข้อ (คะแนนสะสม ${saved.score || 0}) ต้องการทำต่อจากข้อที่หยุดไว้ไหม?`;
+            const dismissBtn = document.getElementById('resume-dismiss-btn');
+            if (allowDismiss) dismissBtn.classList.remove('hidden');
+            else dismissBtn.classList.add('hidden');
+            document.getElementById('resume-modal').classList.remove('hidden');
+        }
+
+        function openQuiz(mode, tierFilter = 'all', lessonId = null) {
+            initAudio();
+            currentMode = mode;
+            selectedTierFilter = tierFilter || 'all';
+            currentLessonId = lessonId;
+            currentQuestions = getFilteredQuestions(currentGrade, currentSubjectId, selectedTierFilter, lessonId);
+
+            if (mode === 'mock' || mode === 'lesson') {
+                const saved = loadProgress(currentGrade, currentSubjectId, currentMode, selectedTierFilter, currentLessonId);
+                if (saved && !saved.completed && saved.qIndex > 0 && saved.qIndex < currentQuestions.length) {
+                    showResumePrompt(
+                        { grade: currentGrade, subjectId: currentSubjectId, mode: currentMode, tier: selectedTierFilter, lessonId: currentLessonId },
+                        saved,
+                        currentQuestions.length,
+                        false
+                    );
+                    return;
+                }
+            }
+            startFreshQuiz();
+        }
+
+        function confirmResumeQuiz() {
+            document.getElementById('resume-modal').classList.add('hidden');
+            if (pendingResumeContext) {
+                if (BUILD_MODE === 'split' && pendingResumeContext.grade !== DEFAULT_GRADE) {
+                    try { sessionStorage.setItem('alex_auto_resume_action', 'resume'); } catch (e) {}
+                    window.location.href = getGradeFileUrl(pendingResumeContext.grade);
+                    return;
+                }
+                currentGrade = pendingResumeContext.grade;
+                currentSubjectId = pendingResumeContext.subjectId;
+                currentMode = pendingResumeContext.mode;
+                selectedTierFilter = pendingResumeContext.tier || 'all';
+                currentLessonId = pendingResumeContext.lessonId || null;
+                currentQuestions = getFilteredQuestions(currentGrade, currentSubjectId, selectedTierFilter, currentLessonId);
+            }
+            if (pendingResumeData) {
+                currentQIndex = pendingResumeData.qIndex || 0;
+                currentScore = pendingResumeData.score || 0;
+                wrongQuestionIds = pendingResumeData.wrongIds || [];
+                tierStats = pendingResumeData.tierStats || {};
+            } else {
+                resetQuizState();
+            }
+            pendingResumeData = null;
+            pendingResumeContext = null;
+            showView('view-quiz');
+            renderQuestion();
+        }
+
+        function confirmRestartQuiz() {
+            document.getElementById('resume-modal').classList.add('hidden');
+            if (pendingResumeContext) {
+                if (BUILD_MODE === 'split' && pendingResumeContext.grade !== DEFAULT_GRADE) {
+                    clearProgress(
+                        pendingResumeContext.grade,
+                        pendingResumeContext.subjectId,
+                        pendingResumeContext.mode,
+                        pendingResumeContext.tier || 'all',
+                        pendingResumeContext.lessonId || null
+                    );
+                    try {
+                        sessionStorage.setItem('alex_auto_restart_ctx', JSON.stringify(pendingResumeContext));
+                    } catch (e) {}
+                    window.location.href = getGradeFileUrl(pendingResumeContext.grade);
+                    return;
+                }
+                currentGrade = pendingResumeContext.grade;
+                currentSubjectId = pendingResumeContext.subjectId;
+                currentMode = pendingResumeContext.mode;
+                selectedTierFilter = pendingResumeContext.tier || 'all';
+                currentLessonId = pendingResumeContext.lessonId || null;
+                currentQuestions = getFilteredQuestions(currentGrade, currentSubjectId, selectedTierFilter, currentLessonId);
+            }
+            pendingResumeData = null;
+            pendingResumeContext = null;
+            startFreshQuiz();
+        }
+
+        function dismissResumeModal() {
+            document.getElementById('resume-modal').classList.add('hidden');
+            pendingResumeData = null;
+            pendingResumeContext = null;
+        }
+
+        function resetQuizState() {
+            currentQIndex = 0;
+            currentScore = 0;
+            wrongQuestionIds = [];
+            tierStats = {};
+        }
+
+        function startFreshQuiz() {
+            if (currentMode === 'mock' || currentMode === 'lesson') {
+                clearProgress(currentGrade, currentSubjectId, currentMode, selectedTierFilter, currentLessonId);
+            }
+            resetQuizState();
+            showView('view-quiz');
+            renderQuestion();
+        }
+
+        function restartCurrentQuiz() {
+            if (currentMode === 'review') {
+                openQuiz('mock', selectedTierFilter);
+                return;
+            }
+            startFreshQuiz();
+        }
+
+        function startReviewWrongQuiz() {
+            const wrongQs = currentQuestions.filter(q => wrongQuestionIds.includes(q.id));
+            if (wrongQs.length === 0) return;
+            currentMode = 'review';
+            currentQuestions = wrongQs;
+            resetQuizState();
+            showView('view-quiz');
+            renderQuestion();
+        }
+
+        function renderQuestion() {
+            hasAnswered = false;
+            const subj = SUBJECTS.find(s => s.id === currentSubjectId);
+            const q = currentQuestions[currentQIndex];
+
+            const pill = document.getElementById('quiz-subject-pill');
+            pill.innerText = currentMode === 'review' ? `ทบทวนข้อที่ผิด • ${subj.name}` : `${subj.name} ป.${currentGrade}`;
+            pill.style.backgroundColor = currentMode === 'review' ? '#E11D48' : subj.color;
+
+            document.getElementById('quiz-progress-text').innerText = `ข้อ ${currentQIndex + 1} / ${currentQuestions.length}`;
+            document.getElementById('quiz-score-text').innerText = `คะแนน: ${currentScore}`;
+            document.getElementById('quiz-progress-bar').style.width = `${(currentQIndex / currentQuestions.length) * 100}%`;
+
+            const tierMeta = TIERS.find(t => t.id === q.tier) || TIERS[1];
+            const tierBadge = document.getElementById('question-tier-badge');
+            tierBadge.innerText = q.tierLabel || tierMeta.label;
+            tierBadge.style.backgroundColor = tierMeta.bg;
+            tierBadge.style.color = tierMeta.color;
+
+            document.getElementById('question-topic-tag').innerText = q.topic || 'Analytical Thinking';
+            const srcTag = document.getElementById('question-source-tag');
+            if (q.source) {
+                srcTag.innerText = q.source;
+                srcTag.classList.remove('hidden');
+            } else {
+                srcTag.classList.add('hidden');
+            }
+
+            const qTextEl = document.getElementById('question-text');
+            qTextEl.className = currentGrade <= 3
+                ? 'text-xl sm:text-2xl font-bold text-slate-800 leading-relaxed pt-1 whitespace-pre-line'
+                : 'text-lg sm:text-xl font-bold text-slate-800 leading-relaxed pt-1 whitespace-pre-line';
+            qTextEl.innerText = q.q;
+
+            const svgBox = document.getElementById('question-svg-box');
+            if (q.svg) {
+                svgBox.innerHTML = q.svg;
+                svgBox.classList.remove('hidden');
+            } else {
+                svgBox.innerHTML = '';
+                svgBox.classList.add('hidden');
+            }
+
+            const optionsContainer = document.getElementById('options-container');
+            optionsContainer.innerHTML = '';
+            const thaiLabels = ['ก', 'ข', 'ค', 'ง'];
+            q.options.forEach((opt, idx) => {
+                const btn = document.createElement('button');
+                btn.className = 'btn-choice w-full text-left p-4 rounded-2xl border-2 border-slate-200 bg-white hover:border-sky-400 hover:bg-sky-50 font-semibold text-base sm:text-lg text-slate-800 flex items-center gap-3 shadow-sm';
+                btn.innerHTML = `<span class="w-9 h-9 rounded-xl bg-slate-100 text-slate-700 font-bold flex items-center justify-center shrink-0">${thaiLabels[idx] || idx + 1}</span><span>${opt}</span>`;
+                btn.onclick = () => selectAnswer(idx, btn);
+                optionsContainer.appendChild(btn);
+            });
+
+            document.getElementById('explanation-box').classList.add('hidden');
+            document.getElementById('next-question-btn').classList.add('hidden');
+        }
+
+        function selectAnswer(selectedIndex, btnEl) {
+            if (hasAnswered) return;
+            hasAnswered = true;
+            const q = currentQuestions[currentQIndex];
+            const buttons = document.querySelectorAll('#options-container .btn-choice');
+            buttons.forEach(b => b.disabled = true);
+
+            const tKey = q.tier || 'basic';
+            if (!tierStats[tKey]) tierStats[tKey] = { correct: 0, total: 0 };
+            tierStats[tKey].total++;
+
+            if (selectedIndex === q.answer) {
+                btnEl.classList.add('correct');
+                currentScore++;
+                tierStats[tKey].correct++;
+                document.getElementById('quiz-score-text').innerText = `คะแนน: ${currentScore}`;
+                playSound('correct');
+                fireConfetti(45);
+            } else {
+                btnEl.classList.add('wrong');
+                if (buttons[q.answer]) buttons[q.answer].classList.add('correct');
+                if (!wrongQuestionIds.includes(q.id)) wrongQuestionIds.push(q.id);
+                playSound('wrong');
+            }
+
+            saveProgress(currentQIndex + 1);
+
+            const stepsEl = document.getElementById('explanation-steps');
+            stepsEl.innerHTML = q.steps.map(s => `<p>${s}</p>`).join('');
+            document.getElementById('explanation-trap-text').innerText = q.trap || 'อ่านเงื่อนไขให้ครบทุกคำก่อนเลือกนะครับ';
+            document.getElementById('explanation-box').classList.remove('hidden');
+
+            const nextBtn = document.getElementById('next-question-btn');
+            nextBtn.innerText = (currentQIndex + 1 >= currentQuestions.length) ? 'ดูสรุปคะแนน 🏆' : 'ข้อต่อไป ➔';
+            nextBtn.classList.remove('hidden');
+        }
+
+        function nextQuestion() {
+            currentQIndex++;
+            saveProgress(currentQIndex);
+            if (currentQIndex < currentQuestions.length) {
+                renderQuestion();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            } else {
+                showSummary();
+            }
+        }
+
+        function showSummary() {
+            const total = currentQuestions.length;
+            const pct = total > 0 ? Math.round((currentScore / total) * 100) : 0;
+            document.getElementById('summary-score').innerText = `${currentScore} / ${total}`;
+            document.getElementById('summary-percent').innerText = `${pct}%`;
+
+            const subj = SUBJECTS.find(s => s.id === currentSubjectId);
+            document.getElementById('summary-subtitle').innerText = `${subj.name} • ระดับชั้น ป.${currentGrade}`;
+
+            const breakdownEl = document.getElementById('summary-tier-breakdown');
+            breakdownEl.innerHTML = '';
+            TIERS.filter(t => t.id !== 'all').forEach(t => {
+                const st = tierStats[t.id];
+                if (!st || st.total === 0) return;
+                const box = document.createElement('div');
+                box.className = 'rounded-2xl p-3 border';
+                box.style.backgroundColor = t.bg;
+                box.style.borderColor = t.border;
+                box.innerHTML = `<div class="text-xs font-bold" style="color:${t.color}">${t.label}</div><div class="text-xl font-bold mt-0.5" style="color:${t.color}">${st.correct}/${st.total}</div>`;
+                breakdownEl.appendChild(box);
+            });
+
+            const weakBox = document.getElementById('summary-weak-topics');
+            const weakList = document.getElementById('weak-topics-list');
+            const reviewBtn = document.getElementById('review-wrong-btn');
+            const wrongQs = currentQuestions.filter(q => wrongQuestionIds.includes(q.id));
+
+            if (wrongQs.length > 0) {
+                const uniqueTopics = [...new Set(wrongQs.map(q => q.topic))];
+                weakList.innerHTML = uniqueTopics.map(tp => `<span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white text-rose-700 border border-rose-200">${tp}</span>`).join('');
+                weakBox.classList.remove('hidden');
+                reviewBtn.innerText = `🔍 ทบทวนเฉพาะข้อที่ตอบผิด (${wrongQs.length} ข้อ)`;
+                reviewBtn.classList.remove('hidden');
+            } else {
+                weakBox.classList.add('hidden');
+                reviewBtn.classList.add('hidden');
+            }
+
+            let msg = '';
+            let emoji = '🏆';
+            if (pct >= 85) {
+                msg = 'ยอดเยี่ยมมากระดับ Gifted! น้อง Alex วิเคราะห์ได้เฉียบคมสุด ๆ พร้อมลุยสนามสอบระดับประเทศแล้วครับ 🌟';
+                emoji = '🏆';
+                fireConfetti(140);
+            } else if (pct >= 65) {
+                msg = 'เก่งมากครับคนเก่ง! เข้าใจหลักการได้ดีเยี่ยม แค่กดทบทวนข้อที่พลาดอีกนิดเดียวก็เต็มร้อยแล้วครับ ✨';
+                emoji = '🥈';
+                fireConfetti(70);
+            } else {
+                msg = 'ไม่เป็นไรเลยครับ! ข้อสอบมีทั้งระดับยากมากและระดับประเทศ ลองกดทบทวนข้อที่ผิดและอ่านเฉลยลุง Mater แล้วมาลุยใหม่นะครับ 💪';
+                emoji = '🌱';
+            }
+            document.getElementById('summary-emoji').innerText = emoji;
+            document.getElementById('summary-message').innerText = msg;
+
+            showView('view-summary');
+        }
+
+        /* =========================================================
+           8. OFFLINE-SAFE PURE JS CANVAS CONFETTI
+           ========================================================= */
+        function fireConfetti(count = 60) {
+            const canvas = document.getElementById('confetti-canvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            const colors = ['#EF4444', '#F59E0B', '#10B981', '#3B82F6', '#8B5CF6', '#EC4899'];
+            const pieces = Array.from({ length: count }, () => ({
+                x: Math.random() * canvas.width,
+                y: -10 - Math.random() * 120,
+                w: 7 + Math.random() * 6,
+                h: 4 + Math.random() * 5,
+                vx: (Math.random() - 0.5) * 4,
+                vy: 3 + Math.random() * 4.5,
+                rot: Math.random() * Math.PI * 2,
+                vrot: (Math.random() - 0.5) * 0.25,
+                color: colors[Math.floor(Math.random() * colors.length)]
+            }));
+            let frame = 0;
+            function step() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                pieces.forEach(p => {
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    p.rot += p.vrot;
+                    ctx.save();
+                    ctx.translate(p.x, p.y);
+                    ctx.rotate(p.rot);
+                    ctx.fillStyle = p.color;
+                    ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+                    ctx.restore();
+                });
+                frame++;
+                if (frame < 95) requestAnimationFrame(step);
+                else ctx.clearRect(0, 0, canvas.width, canvas.height);
+            }
+            requestAnimationFrame(step);
+        }
+
+        // Register Offline Service Worker when served over HTTP/HTTPS (GitHub Pages Web App)
+        if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js').catch(() => {});
+            });
+        }
+
+        window.addEventListener('pagehide', () => {
+            saveCurrentQuizBeforeLeave();
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderDashboard();
+            showView('view-dashboard');
+
+            // Check cross-grade auto-restart redirect (split mode)
+            try {
+                const restartRaw = sessionStorage.getItem('alex_auto_restart_ctx');
+                if (restartRaw) {
+                    sessionStorage.removeItem('alex_auto_restart_ctx');
+                    const ctx = JSON.parse(restartRaw);
+                    if (ctx.grade === DEFAULT_GRADE || BUILD_MODE === 'single') {
+                        currentGrade = ctx.grade;
+                        currentSubjectId = ctx.subjectId;
+                        currentMode = ctx.mode;
+                        selectedTierFilter = ctx.tier || 'all';
+                        currentLessonId = ctx.lessonId || null;
+                        currentQuestions = getFilteredQuestions(currentGrade, currentSubjectId, selectedTierFilter, currentLessonId);
+                        startFreshQuiz();
+                        return;
+                    }
+                }
+            } catch (e) {}
+
+            // Auto-check paused exam
+            const last = loadLastSessionPointer();
+            if (last) {
+                const totalEstimate = (BUILD_MODE === 'split' && last.grade !== DEFAULT_GRADE)
+                    ? (GRADE_COUNTS[`${last.grade}_${last.subjectId}`] || 50)
+                    : getFilteredQuestions(last.grade, last.subjectId, last.tier || 'all', last.lessonId || null).length;
+                const saved = loadProgress(last.grade, last.subjectId, last.mode, last.tier || 'all', last.lessonId || null);
+                if (saved && !saved.completed && saved.qIndex > 0 && saved.qIndex < (saved.total || totalEstimate)) {
+                    let autoResumeNow = false;
+                    try {
+                        if (sessionStorage.getItem('alex_auto_resume_action') === 'resume' && last.grade === DEFAULT_GRADE) {
+                            sessionStorage.removeItem('alex_auto_resume_action');
+                            autoResumeNow = true;
+                        }
+                    } catch (e) {}
+
+                    if (autoResumeNow) {
+                        pendingResumeContext = last;
+                        pendingResumeData = saved;
+                        confirmResumeQuiz();
+                    } else {
+                        if (BUILD_MODE === 'single') {
+                            currentGrade = last.grade;
+                            renderDashboard();
+                        }
+                        showResumePrompt(last, saved, saved.total || totalEstimate, true);
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
