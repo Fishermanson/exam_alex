@@ -94,6 +94,24 @@
             pointer-events: none;
             z-index: 60;
         }
+        .pin-dot {
+            transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+        }
+        .pin-dot.filled {
+            background-color: #0284c7;
+            border-color: #0284c7;
+            transform: scale(1.12);
+        }
+        .pin-shake {
+            animation: shake 0.4s ease;
+        }
+        .pin-key {
+            min-height: 60px;
+            transition: transform 0.12s ease, background-color 0.15s ease;
+        }
+        .pin-key:active {
+            transform: scale(0.94);
+        }
     </style>
 </head>
 <body class="min-h-screen text-slate-800 antialiased flex flex-col">
@@ -116,6 +134,9 @@
                 </button>
                 <button id="home-btn" onclick="goHome()" class="hidden px-3.5 py-2.5 rounded-xl bg-sky-100 hover:bg-sky-200 text-sky-700 text-sm font-bold transition">
                     🏠 หน้าแรก
+                </button>
+                <button id="lock-app-btn" onclick="lockApp()" class="p-2.5 rounded-xl bg-slate-100 hover:bg-rose-100 text-slate-600 hover:text-rose-700 text-sm font-semibold transition" title="ล็อกแอปด้วยรหัส PIN">
+                    🔒
                 </button>
             </div>
         </div>
@@ -378,6 +399,39 @@
     <div id="save-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-900/90 text-white px-5 py-3 rounded-2xl shadow-xl text-sm sm:text-base font-semibold flex items-center gap-2 border border-white/15">
         <span>💾</span>
         <span id="save-toast-text">บันทึกข้อที่หยุดไว้เรียบร้อยแล้ว</span>
+    </div>
+
+    <!-- 4-Digit PIN Lock Screen (Private access for Alex only) -->
+    <div id="pin-lock-screen" class="fixed inset-0 z-50 flex items-center justify-center bg-gradient-to-br from-sky-600 via-indigo-700 to-violet-800 p-4" style="z-index: 70;">
+        <div id="pin-card" class="bg-white rounded-3xl p-6 sm:p-8 max-w-sm w-full text-center shadow-2xl border-4 border-sky-200 space-y-5 animate-slide-up">
+            <img src="data:image/jpeg;base64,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" alt="Alex Avatar" class="w-20 h-20 rounded-2xl object-cover mx-auto shadow-md border-4 border-sky-200" />
+            <div>
+                <h2 class="text-2xl font-bold text-slate-800">Alex Gifted Tutor 🔒</h2>
+                <p class="text-sm text-slate-500 mt-1">กรอกรหัส PIN 4 หลักเพื่อเข้าใช้งาน</p>
+            </div>
+            <div id="pin-dots" class="flex items-center justify-center gap-4 py-1">
+                <span class="pin-dot w-4 h-4 rounded-full border-2 border-slate-300 bg-slate-100"></span>
+                <span class="pin-dot w-4 h-4 rounded-full border-2 border-slate-300 bg-slate-100"></span>
+                <span class="pin-dot w-4 h-4 rounded-full border-2 border-slate-300 bg-slate-100"></span>
+                <span class="pin-dot w-4 h-4 rounded-full border-2 border-slate-300 bg-slate-100"></span>
+            </div>
+            <p id="pin-error-msg" class="text-sm font-bold text-rose-600 min-h-[20px]"></p>
+            <div class="grid grid-cols-3 gap-2.5">
+                <button type="button" onclick="enterPinDigit('1')" class="pin-key rounded-2xl bg-slate-100 hover:bg-sky-100 text-2xl font-bold text-slate-800 shadow-sm">1</button>
+                <button type="button" onclick="enterPinDigit('2')" class="pin-key rounded-2xl bg-slate-100 hover:bg-sky-100 text-2xl font-bold text-slate-800 shadow-sm">2</button>
+                <button type="button" onclick="enterPinDigit('3')" class="pin-key rounded-2xl bg-slate-100 hover:bg-sky-100 text-2xl font-bold text-slate-800 shadow-sm">3</button>
+                <button type="button" onclick="enterPinDigit('4')" class="pin-key rounded-2xl bg-slate-100 hover:bg-sky-100 text-2xl font-bold text-slate-800 shadow-sm">4</button>
+                <button type="button" onclick="enterPinDigit('5')" class="pin-key rounded-2xl bg-slate-100 hover:bg-sky-100 text-2xl font-bold text-slate-800 shadow-sm">5</button>
+                <button type="button" onclick="enterPinDigit('6')" class="pin-key rounded-2xl bg-slate-100 hover:bg-sky-100 text-2xl font-bold text-slate-800 shadow-sm">6</button>
+                <button type="button" onclick="enterPinDigit('7')" class="pin-key rounded-2xl bg-slate-100 hover:bg-sky-100 text-2xl font-bold text-slate-800 shadow-sm">7</button>
+                <button type="button" onclick="enterPinDigit('8')" class="pin-key rounded-2xl bg-slate-100 hover:bg-sky-100 text-2xl font-bold text-slate-800 shadow-sm">8</button>
+                <button type="button" onclick="enterPinDigit('9')" class="pin-key rounded-2xl bg-slate-100 hover:bg-sky-100 text-2xl font-bold text-slate-800 shadow-sm">9</button>
+                <button type="button" onclick="clearPinInput()" class="pin-key rounded-2xl bg-rose-50 hover:bg-rose-100 text-sm font-bold text-rose-700 shadow-sm">ล้าง</button>
+                <button type="button" onclick="enterPinDigit('0')" class="pin-key rounded-2xl bg-slate-100 hover:bg-sky-100 text-2xl font-bold text-slate-800 shadow-sm">0</button>
+                <button type="button" onclick="backspacePinDigit()" class="pin-key rounded-2xl bg-slate-200 hover:bg-slate-300 text-xl font-bold text-slate-700 shadow-sm">⌫</button>
+            </div>
+            <p class="text-[11px] text-slate-400">ปลดล็อกครั้งเดียวบนเครื่องนี้เพื่อจดจำสิทธิ์เฉพาะน้อง Alex</p>
+        </div>
     </div>
 
     <script>
@@ -3205,21 +3259,112 @@
             requestAnimationFrame(step);
         }
 
-        // Register Offline Service Worker when served over HTTP/HTTPS (GitHub Pages Web App)
-        if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-            window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js').catch(() => {});
+        /* =========================================================
+           9. 4-DIGIT PIN LOCK (Offline-safe salted hash)
+           Default PIN: 2569  (เปลี่ยนรหัสได้โดยแก้ค่า DEFAULT_PIN_HASH)
+           ========================================================= */
+        const PIN_UNLOCK_STORAGE_KEY = 'alex_pin_unlocked_hash';
+        const DEFAULT_PIN_HASH = '41ddef4c53d32e0b';
+        let pinInputBuffer = '';
+        let postUnlockExecuted = false;
+
+        function hashPin(pin) {
+            const str = 'alex_gifted_2026_' + String(pin);
+            let h1 = 0xdeadbeef ^ str.length;
+            let h2 = 0x41c6ce57 ^ str.length;
+            for (let i = 0; i < str.length; i++) {
+                const ch = str.charCodeAt(i);
+                h1 = Math.imul(h1 ^ ch, 2654435761);
+                h2 = Math.imul(h2 ^ ch, 1597334677);
+            }
+            h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+            h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+            return (h2 >>> 0).toString(16).padStart(8, '0') + (h1 >>> 0).toString(16).padStart(8, '0');
+        }
+
+        function isPinUnlocked() {
+            try {
+                return localStorage.getItem(PIN_UNLOCK_STORAGE_KEY) === DEFAULT_PIN_HASH;
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function updatePinDots() {
+            const dots = document.querySelectorAll('#pin-dots .pin-dot');
+            dots.forEach((dot, idx) => {
+                if (idx < pinInputBuffer.length) dot.classList.add('filled');
+                else dot.classList.remove('filled');
             });
         }
 
-        window.addEventListener('pagehide', () => {
+        function enterPinDigit(digit) {
+            if (pinInputBuffer.length >= 4) return;
+            pinInputBuffer += digit;
+            document.getElementById('pin-error-msg').innerText = '';
+            updatePinDots();
+            if (pinInputBuffer.length === 4) {
+                setTimeout(verifyPinInput, 120);
+            }
+        }
+
+        function backspacePinDigit() {
+            if (!pinInputBuffer.length) return;
+            pinInputBuffer = pinInputBuffer.slice(0, -1);
+            document.getElementById('pin-error-msg').innerText = '';
+            updatePinDots();
+        }
+
+        function clearPinInput() {
+            pinInputBuffer = '';
+            document.getElementById('pin-error-msg').innerText = '';
+            updatePinDots();
+        }
+
+        function verifyPinInput() {
+            if (hashPin(pinInputBuffer) === DEFAULT_PIN_HASH) {
+                try { localStorage.setItem(PIN_UNLOCK_STORAGE_KEY, DEFAULT_PIN_HASH); } catch (e) {}
+                document.getElementById('pin-lock-screen').classList.add('hidden');
+                pinInputBuffer = '';
+                updatePinDots();
+                playSound('correct');
+                if (!postUnlockExecuted) runPostUnlockChecks();
+            } else {
+                const card = document.getElementById('pin-card');
+                document.getElementById('pin-error-msg').innerText = 'รหัส PIN ไม่ถูกต้อง ลองใหม่อีกครั้งครับ';
+                card.classList.remove('pin-shake');
+                void card.offsetWidth;
+                card.classList.add('pin-shake');
+                playSound('wrong');
+                pinInputBuffer = '';
+                updatePinDots();
+            }
+        }
+
+        function lockApp() {
             saveCurrentQuizBeforeLeave();
+            try { localStorage.removeItem(PIN_UNLOCK_STORAGE_KEY); } catch (e) {}
+            pinInputBuffer = '';
+            document.getElementById('pin-error-msg').innerText = '';
+            updatePinDots();
+            document.getElementById('resume-modal').classList.add('hidden');
+            document.getElementById('pin-lock-screen').classList.remove('hidden');
+        }
+
+        window.addEventListener('keydown', (e) => {
+            const lockEl = document.getElementById('pin-lock-screen');
+            if (!lockEl || lockEl.classList.contains('hidden')) return;
+            if (e.key >= '0' && e.key <= '9') {
+                enterPinDigit(e.key);
+            } else if (e.key === 'Backspace') {
+                backspacePinDigit();
+            } else if (e.key === 'Escape') {
+                clearPinInput();
+            }
         });
 
-        window.addEventListener('DOMContentLoaded', () => {
-            renderDashboard();
-            showView('view-dashboard');
-
+        function runPostUnlockChecks() {
+            postUnlockExecuted = true;
             // Check cross-grade auto-restart redirect (split mode)
             try {
                 const restartRaw = sessionStorage.getItem('alex_auto_restart_ctx');
@@ -3267,6 +3412,28 @@
                         showResumePrompt(last, saved, saved.total || totalEstimate, true);
                     }
                 }
+            }
+        }
+
+        // Register Offline Service Worker when served over HTTP/HTTPS (GitHub Pages Web App)
+        if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js').catch(() => {});
+            });
+        }
+
+        window.addEventListener('pagehide', () => {
+            saveCurrentQuizBeforeLeave();
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderDashboard();
+            showView('view-dashboard');
+            if (isPinUnlocked()) {
+                document.getElementById('pin-lock-screen').classList.add('hidden');
+                runPostUnlockChecks();
+            } else {
+                document.getElementById('pin-lock-screen').classList.remove('hidden');
             }
         });
     </script>
