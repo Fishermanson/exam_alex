@@ -127,12 +127,16 @@
                     <p class="text-xs text-slate-500 hidden sm:block">ด.ช. ศุภโมก งามยิ่ง • ห้องเรียนพิเศษวิทย์-คณิต โรงเรียนอนุบาลระยอง</p>
                 </div>
             </div>
-            <div class="flex items-center gap-2">
+            <div class="flex items-center gap-1.5 sm:gap-2">
+                <button id="analytics-btn" onclick="openAnalytics()" class="px-3 py-2.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 text-xs sm:text-sm font-bold flex items-center gap-1.5 transition" title="ดูสถิติ กราฟ วิเคราะห์ปัญหา และ Log การเข้าใช้งาน">
+                    <span>📊</span>
+                    <span class="hidden sm:inline">สถิติ &amp; Log</span>
+                </button>
                 <button id="sound-toggle-btn" onclick="toggleSound()" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-semibold flex items-center gap-1.5 transition" title="เปิด/ปิดเสียงเอฟเฟกต์">
                     <span id="sound-icon">🔊</span>
-                    <span class="hidden sm:inline" id="sound-label">เสียง: เปิด</span>
+                    <span class="hidden md:inline" id="sound-label">เสียง: เปิด</span>
                 </button>
-                <button id="home-btn" onclick="goHome()" class="hidden px-3.5 py-2.5 rounded-xl bg-sky-100 hover:bg-sky-200 text-sky-700 text-sm font-bold transition">
+                <button id="home-btn" onclick="goHome()" class="hidden px-3 py-2.5 rounded-xl bg-sky-100 hover:bg-sky-200 text-sky-700 text-xs sm:text-sm font-bold transition">
                     🏠 หน้าแรก
                 </button>
                 <button id="lock-app-btn" onclick="lockApp()" class="p-2.5 rounded-xl bg-slate-100 hover:bg-rose-100 text-slate-600 hover:text-rose-700 text-sm font-semibold transition" title="ล็อกแอปด้วยรหัส PIN">
@@ -162,9 +166,14 @@
                             <p class="text-sky-100 text-xs sm:text-sm mt-1">ครบ 4 ระดับความยาก: พื้นฐาน • ปานกลาง • ยากมาก (Gifted) • แข่งขันระดับประเทศ</p>
                         </div>
                     </div>
-                    <div class="bg-white/15 backdrop-blur-md rounded-2xl p-3.5 text-center min-w-[140px]">
-                        <div class="text-xs text-sky-100 font-medium">ความคืบหน้ารวม</div>
-                        <div id="overall-progress-text" class="text-3xl font-bold mt-0.5">0%</div>
+                    <div class="bg-white/15 backdrop-blur-md rounded-2xl p-3.5 text-center min-w-[160px] space-y-2">
+                        <div>
+                            <div class="text-xs text-sky-100 font-medium">ความคืบหน้ารวม</div>
+                            <div id="overall-progress-text" class="text-3xl font-bold mt-0.5">0%</div>
+                        </div>
+                        <button onclick="openAnalytics()" class="w-full px-3 py-1.5 rounded-xl bg-white text-indigo-700 hover:bg-amber-50 text-xs font-bold shadow-sm transition active:scale-95">
+                            📊 ดูกราฟสถิติ &amp; Log
+                        </button>
                     </div>
                 </div>
 
@@ -271,6 +280,7 @@
                     <span id="quiz-progress-text" class="px-3 py-1 rounded-full bg-slate-100 text-slate-800 text-xs sm:text-sm font-bold">ข้อ 1 / 50</span>
                 </div>
                 <div class="flex items-center gap-2">
+                    <span id="quiz-timer-text" class="px-3 py-1 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-xs sm:text-sm font-bold">⏱️ 00:00</span>
                     <span id="quiz-score-text" class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs sm:text-sm font-bold">คะแนน: 0</span>
                 </div>
             </div>
@@ -339,6 +349,11 @@
                     <div class="text-sm font-semibold text-emerald-700 mb-1">คะแนนรวมที่ได้</div>
                     <div id="summary-score" class="text-5xl font-bold text-emerald-600">0 / 0</div>
                     <div id="summary-percent" class="text-xl font-bold text-teal-700 mt-2">0%</div>
+                    <div id="summary-time-stats" class="mt-3 pt-3 border-t border-emerald-200/80 text-xs sm:text-sm font-semibold text-slate-600 flex items-center justify-center gap-3">
+                        <span>⏱️ เวลาที่ใช้: 00:00</span>
+                        <span>•</span>
+                        <span>เฉลี่ย 0 วิ/ข้อ</span>
+                    </div>
                 </div>
 
                 <!-- Tier Breakdown -->
@@ -356,12 +371,222 @@
                     <button id="review-wrong-btn" onclick="startReviewWrongQuiz()" class="hidden bg-rose-600 hover:bg-rose-700 text-white font-bold py-3.5 px-7 rounded-2xl shadow-md text-base transition active:scale-95">
                         🔍 ทบทวนเฉพาะข้อที่ตอบผิด
                     </button>
+                    <button onclick="openAnalytics()" class="bg-sky-600 hover:bg-sky-700 text-white font-bold py-3.5 px-7 rounded-2xl shadow-md text-base transition active:scale-95">
+                        📊 ดูกราฟสถิติ &amp; วิเคราะห์จุดอ่อน
+                    </button>
                     <button onclick="restartCurrentQuiz()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3.5 px-7 rounded-2xl shadow-md text-base transition active:scale-95">
                         🔄 ทำใหม่อีกครั้ง
                     </button>
                     <button onclick="goHome()" class="bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3.5 px-7 rounded-2xl text-base transition active:scale-95">
                         🏠 กลับหน้าแรก
                     </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIEW 6: ANALYTICS, CHARTS, DIAGNOSTICS & USAGE LOG -->
+        <section id="view-analytics" class="hidden space-y-6 animate-slide-up">
+            <!-- Analytics Hero Header -->
+            <div class="bg-gradient-to-r from-indigo-600 via-sky-600 to-teal-600 rounded-3xl p-5 sm:p-7 text-white shadow-lg flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div class="space-y-1">
+                    <div class="inline-flex items-center gap-2 bg-white/20 px-3 py-1 rounded-full text-xs font-bold">
+                        <span>📊</span>
+                        <span>ศูนย์ติดตามผลการเรียน • น้อง Alex</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-bold">สถิติรายวิชา • วิเคราะห์จุดอ่อน • Log การใช้งาน</h2>
+                    <p class="text-sky-100 text-xs sm:text-sm">เก็บข้อมูลอัตโนมัติในเครื่อง 100% Offline: วัน/เวลาเข้าเรียน อุปกรณ์ (iPad / Tablet / Notebook / PC) และเวลาทำข้อสอบ</p>
+                </div>
+                <div class="flex flex-wrap items-center gap-2 shrink-0">
+                    <button onclick="exportAnalyticsCsv()" class="px-4 py-2.5 rounded-2xl bg-white text-indigo-700 hover:bg-amber-50 font-bold text-xs sm:text-sm shadow-sm transition active:scale-95">
+                        📥 ส่งออก CSV
+                    </button>
+                    <button onclick="clearAnalyticsData()" class="px-4 py-2.5 rounded-2xl bg-white/15 hover:bg-rose-500/90 text-white border border-white/30 font-bold text-xs sm:text-sm transition active:scale-95">
+                        🗑️ ล้างสถิติ
+                    </button>
+                </div>
+            </div>
+
+            <!-- Filter & Current Device Bar -->
+            <div class="bg-white rounded-3xl p-4 sm:p-5 border-2 border-slate-100 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                <div class="space-y-1.5">
+                    <div class="text-xs font-bold text-slate-500">กรองข้อมูลตามระดับชั้น:</div>
+                    <div id="analytics-grade-filter" class="flex flex-wrap gap-1.5"></div>
+                </div>
+                <div class="flex flex-wrap items-center gap-2 bg-slate-50 px-3.5 py-2.5 rounded-2xl border border-slate-200">
+                    <span class="text-xs font-bold text-slate-600">อุปกรณ์เครื่องนี้:</span>
+                    <span id="current-device-badge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-sky-100 text-sky-800">กำลังตรวจสอบ...</span>
+                    <select id="device-override-select" onchange="changeDeviceOverride()" class="text-xs font-semibold bg-white border border-slate-300 rounded-xl px-2.5 py-1.5 text-slate-700">
+                        <option value="auto">ตรวจจับอัตโนมัติ (Auto)</option>
+                        <option value="iPad">ตั้งเป็น iPad</option>
+                        <option value="Tablet">ตั้งเป็น Tablet</option>
+                        <option value="Notebook">ตั้งเป็น Notebook</option>
+                        <option value="PC">ตั้งเป็น PC (Desktop)</option>
+                        <option value="Mobile">ตั้งเป็น Mobile</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- 4 KPI Cards -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <div class="bg-white rounded-3xl p-4 sm:p-5 border-2 border-sky-100 shadow-sm">
+                    <div class="text-xs font-bold text-sky-600 flex items-center gap-1.5"><span>📅</span> เข้าใช้งาน / สอบ</div>
+                    <div id="kpi-sessions-val" class="text-2xl sm:text-3xl font-bold text-slate-800 mt-1">0 ครั้ง</div>
+                    <div id="kpi-sessions-sub" class="text-xs text-slate-500 mt-1">เปิดเว็บ 0 • สอบ 0</div>
+                </div>
+                <div class="bg-white rounded-3xl p-4 sm:p-5 border-2 border-emerald-100 shadow-sm">
+                    <div class="text-xs font-bold text-emerald-600 flex items-center gap-1.5"><span>✍️</span> ข้อที่ทำทั้งหมด</div>
+                    <div id="kpi-questions-val" class="text-2xl sm:text-3xl font-bold text-slate-800 mt-1">0 ข้อ</div>
+                    <div id="kpi-questions-sub" class="text-xs text-slate-500 mt-1">ถูก 0 • ผิด 0</div>
+                </div>
+                <div class="bg-white rounded-3xl p-4 sm:p-5 border-2 border-indigo-100 shadow-sm">
+                    <div class="text-xs font-bold text-indigo-600 flex items-center gap-1.5"><span>🎯</span> ความแม่นยำรวม</div>
+                    <div id="kpi-accuracy-val" class="text-2xl sm:text-3xl font-bold text-slate-800 mt-1">0%</div>
+                    <div id="kpi-accuracy-sub" class="text-xs text-slate-500 mt-1">ยังไม่มีประวัติการตอบ</div>
+                </div>
+                <div class="bg-white rounded-3xl p-4 sm:p-5 border-2 border-amber-100 shadow-sm">
+                    <div class="text-xs font-bold text-amber-600 flex items-center gap-1.5"><span>⏱️</span> เวลาทำข้อสอบรวม</div>
+                    <div id="kpi-time-val" class="text-2xl sm:text-3xl font-bold text-slate-800 mt-1">0 นาที</div>
+                    <div id="kpi-time-sub" class="text-xs text-slate-500 mt-1">เฉลี่ย 0 วินาที/ข้อ</div>
+                </div>
+            </div>
+
+            <!-- Device Breakdown Card -->
+            <div class="bg-white rounded-3xl p-5 border-2 border-slate-100 shadow-sm space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-800 flex items-center gap-2">
+                        <span>💻</span> สถิติการเข้าใช้งานแยกตามอุปกรณ์ (iPad • Tablet • Notebook • PC)
+                    </h3>
+                    <span id="device-total-badge" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-600">0 รายการ</span>
+                </div>
+                <div id="device-breakdown-grid" class="grid grid-cols-2 sm:grid-cols-5 gap-2.5"></div>
+            </div>
+
+            <!-- Inline SVG Chart 1: Per-Subject Correct vs Wrong -->
+            <div class="bg-white rounded-3xl p-5 sm:p-6 border-2 border-slate-100 shadow-sm space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-bold text-slate-800 flex items-center gap-2">
+                            <span>📈</span> กราฟสถิติแต่ละวิชา (ตอบถูก vs ตอบผิด &amp; ความแม่นยำ)
+                        </h3>
+                        <p class="text-xs text-slate-500">เปรียบเทียบจำนวนข้อที่ตอบถูก (สีเขียว) กับตอบผิด (สีแดง) ครบทั้ง 9 วิชา พร้อมเวลาเฉลี่ยต่อข้อ</p>
+                    </div>
+                    <div class="flex items-center gap-3 text-xs font-bold">
+                        <span class="flex items-center gap-1.5 text-emerald-700"><span class="w-3 h-3 rounded bg-emerald-500 inline-block"></span>ตอบถูก</span>
+                        <span class="flex items-center gap-1.5 text-rose-700"><span class="w-3 h-3 rounded bg-rose-500 inline-block"></span>ตอบผิด</span>
+                    </div>
+                </div>
+                <div id="chart-subject-container" class="w-full overflow-x-auto bg-slate-50/70 rounded-2xl p-3 border border-slate-200/70"></div>
+            </div>
+
+            <!-- Charts Row: 4-Tier Difficulty & Daily Time Trend -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+                <div class="bg-white rounded-3xl p-5 border-2 border-slate-100 shadow-sm space-y-3">
+                    <div>
+                        <h3 class="text-base font-bold text-slate-800 flex items-center gap-2">
+                            <span>🏆</span> ความแม่นยำและสปีดแยก 4 ระดับความยาก
+                        </h3>
+                        <p class="text-xs text-slate-500">ดูว่าน้อง Alex แม่นระดับไหน และเริ่มสะดุดที่ระดับยากมากหรือแข่งขันหรือไม่</p>
+                    </div>
+                    <div id="chart-tier-container" class="w-full overflow-x-auto bg-slate-50/70 rounded-2xl p-3 border border-slate-200/70"></div>
+                </div>
+
+                <div class="bg-white rounded-3xl p-5 border-2 border-slate-100 shadow-sm space-y-3">
+                    <div>
+                        <h3 class="text-base font-bold text-slate-800 flex items-center gap-2">
+                            <span>🗓️</span> เวลาฝึกทำข้อสอบและจำนวนข้อรายวัน (7 วันล่าสุด)
+                        </h3>
+                        <p class="text-xs text-slate-500">ติดตามความสม่ำเสมอและเวลาที่ใช้ฝึกฝนในแต่ละวัน</p>
+                    </div>
+                    <div id="chart-daily-container" class="w-full overflow-x-auto bg-slate-50/70 rounded-2xl p-3 border border-slate-200/70"></div>
+                </div>
+            </div>
+
+            <!-- Diagnostic Engine: แก้ไข • เสริม • เพิ่มเติม -->
+            <div class="bg-white rounded-3xl p-5 sm:p-6 border-2 border-indigo-100 shadow-sm space-y-4">
+                <div>
+                    <h3 class="text-lg sm:text-xl font-bold text-slate-800 flex items-center gap-2">
+                        <span>🧠</span> วิเคราะห์ปัญหาที่ต้องการ แก้ • เสริม • เพิ่มเติม (AI Tutor Diagnostic)
+                    </h3>
+                    <p class="text-xs sm:text-sm text-slate-500">ระบบประมวลผลจากความแม่นยำ ระดับความยาก และเวลาเฉลี่ยต่อข้อ เพื่อวางแผนติวให้น้อง Alex แบบตรงจุด</p>
+                </div>
+
+                <!-- Speed & Behavior Insight Banner -->
+                <div id="diagnostic-time-banner" class="rounded-2xl p-4 bg-sky-50 border border-sky-200 text-sm text-sky-900"></div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <!-- 1. Needs Fix -->
+                    <div class="rounded-2xl p-4 bg-rose-50/80 border-2 border-rose-200 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <h4 class="font-bold text-rose-800 text-sm sm:text-base">🔴 ต้องรีบแก้ไข (Fix Now)</h4>
+                            <span id="diag-fix-count" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-rose-200 text-rose-900">0</span>
+                        </div>
+                        <p class="text-xs text-rose-700">หัวข้อที่ความแม่นยำต่ำกว่า 60% หรือตอบผิดซ้ำ ควรทบทวนสรุปบทเรียนและจุดหลอกทันที</p>
+                        <div id="diag-fix-list" class="space-y-2.5"></div>
+                    </div>
+
+                    <!-- 2. Reinforce -->
+                    <div class="rounded-2xl p-4 bg-amber-50/80 border-2 border-amber-200 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <h4 class="font-bold text-amber-800 text-sm sm:text-base">🟡 ควรเสริมความแม่น/สปีด (Reinforce)</h4>
+                            <span id="diag-reinforce-count" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-amber-200 text-amber-900">0</span>
+                        </div>
+                        <p class="text-xs text-amber-800">แม่นยำ 60–84% หรือใช้เวลาเฉลี่ยเกิน 45 วินาที/ข้อ ควรฝึกทำซ้ำให้ไวและไม่พลาดจุดหลอก</p>
+                        <div id="diag-reinforce-list" class="space-y-2.5"></div>
+                    </div>
+
+                    <!-- 3. Extend / Advance -->
+                    <div class="rounded-2xl p-4 bg-emerald-50/80 border-2 border-emerald-200 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <h4 class="font-bold text-emerald-800 text-sm sm:text-base">🟢 จุดแข็ง &amp; ต่อยอดเพิ่มเติม (Extend)</h4>
+                            <span id="diag-extend-count" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-200 text-emerald-900">0</span>
+                        </div>
+                        <p class="text-xs text-emerald-800">แม่นยำ 85% ขึ้นไป พร้อมขยับสู่โจทย์ระดับยากมาก (Gifted) และข้อสอบแข่งขันระดับประเทศ</p>
+                        <div id="diag-extend-list" class="space-y-2.5"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Access & Exam Log Table -->
+            <div class="bg-white rounded-3xl p-5 sm:p-6 border-2 border-slate-100 shadow-sm space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-bold text-slate-800 flex items-center gap-2">
+                            <span>📋</span> ประวัติการเข้าใช้งานและทำข้อสอบ (Access &amp; Exam Log)
+                        </h3>
+                        <p class="text-xs text-slate-500">บันทึกวัน-เวลา อุปกรณ์ที่ใช้งาน วิชาที่ทำ ผลถูก/ผิด และระยะเวลาที่ใช้ทำข้อสอบ</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <select id="log-filter-type" onchange="renderAccessLogTable()" class="text-xs font-semibold bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-700">
+                            <option value="all">ทุกกิจกรรม (เข้าเว็บ + ทำข้อสอบ)</option>
+                            <option value="exam">เฉพาะการทำข้อสอบ</option>
+                            <option value="visit">เฉพาะการเปิดเข้าใช้งาน</option>
+                        </select>
+                        <select id="log-filter-device" onchange="renderAccessLogTable()" class="text-xs font-semibold bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-700">
+                            <option value="all">ทุกอุปกรณ์</option>
+                            <option value="iPad">iPad</option>
+                            <option value="Tablet">Tablet</option>
+                            <option value="Notebook">Notebook</option>
+                            <option value="PC">PC</option>
+                            <option value="Mobile">Mobile</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="overflow-x-auto rounded-2xl border border-slate-200">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm min-w-[680px]">
+                        <thead class="bg-slate-50 text-slate-600 font-bold border-b border-slate-200">
+                            <tr>
+                                <th class="py-3 px-3.5">วันที่</th>
+                                <th class="py-3 px-3.5">เวลา (เริ่ม–จบ)</th>
+                                <th class="py-3 px-3.5">อุปกรณ์</th>
+                                <th class="py-3 px-3.5">วิชา / กิจกรรม</th>
+                                <th class="py-3 px-3.5">ผลคะแนน</th>
+                                <th class="py-3 px-3.5">เวลาที่ใช้</th>
+                                <th class="py-3 px-3.5">สถานะ</th>
+                            </tr>
+                        </thead>
+                        <tbody id="access-log-tbody" class="divide-y divide-slate-100 bg-white"></tbody>
+                    </table>
                 </div>
             </div>
         </section>
@@ -580,6 +805,19 @@
         let audioCtx = null;
         let pendingResumeData = null;
 
+        // Timer & Session Logging State
+        let quizElapsedSec = 0;
+        let sessionElapsedSec = 0;
+        let sessionAnsweredCount = 0;
+        let sessionCorrectCount = 0;
+        let sessionWrongCount = 0;
+        let quizTimerInterval = null;
+        let questionStartMs = 0;
+        let activeExamLogId = null;
+        let activeExamStartTimeStr = '';
+        let analyticsGradeFilter = 'all';
+        let detectedDeviceCache = null;
+
         function initAudio() {
             if (!audioCtx) {
                 const AC = window.AudioContext || window.webkitAudioContext;
@@ -701,6 +939,7 @@
                 total: currentQuestions.length,
                 wrongIds: wrongQuestionIds,
                 tierStats: tierStats,
+                elapsedSec: quizElapsedSec,
                 completed: completed
             };
             try { localStorage.setItem(key, JSON.stringify(data)); } catch (e) {}
@@ -747,7 +986,10 @@
         }
 
         function saveCurrentQuizBeforeLeave() {
-            if (!isInQuizView() || currentMode === 'review' || !currentQuestions.length) return null;
+            if (!isInQuizView() || !currentQuestions.length) return null;
+            stopQuizTimer();
+            updateActiveExamSessionLog('paused');
+            if (currentMode === 'review') return null;
             const saveIdx = hasAnswered ? currentQIndex + 1 : currentQIndex;
             if (saveIdx > 0 && saveIdx < currentQuestions.length) {
                 saveProgress(saveIdx);
@@ -773,7 +1015,8 @@
            6. VIEW NAVIGATION & RENDERING
            ========================================================= */
         function showView(viewId) {
-            ['view-dashboard', 'view-subject-hub', 'view-lesson', 'view-quiz', 'view-summary'].forEach(id => {
+            if (viewId !== 'view-quiz') stopQuizTimer();
+            ['view-dashboard', 'view-subject-hub', 'view-lesson', 'view-quiz', 'view-summary', 'view-analytics'].forEach(id => {
                 document.getElementById(id).classList.add('hidden');
             });
             document.getElementById(viewId).classList.remove('hidden');
@@ -1039,12 +1282,15 @@
                 currentScore = pendingResumeData.score || 0;
                 wrongQuestionIds = pendingResumeData.wrongIds || [];
                 tierStats = pendingResumeData.tierStats || {};
+                quizElapsedSec = pendingResumeData.elapsedSec || 0;
             } else {
                 resetQuizState();
             }
             pendingResumeData = null;
             pendingResumeContext = null;
             showView('view-quiz');
+            startExamSessionLog();
+            startQuizTimer();
             renderQuestion();
         }
 
@@ -1088,6 +1334,7 @@
             currentScore = 0;
             wrongQuestionIds = [];
             tierStats = {};
+            quizElapsedSec = 0;
         }
 
         function startFreshQuiz() {
@@ -1096,6 +1343,8 @@
             }
             resetQuizState();
             showView('view-quiz');
+            startExamSessionLog();
+            startQuizTimer();
             renderQuestion();
         }
 
@@ -1114,11 +1363,15 @@
             currentQuestions = wrongQs;
             resetQuizState();
             showView('view-quiz');
+            startExamSessionLog();
+            startQuizTimer();
             renderQuestion();
         }
 
         function renderQuestion() {
             hasAnswered = false;
+            questionStartMs = Date.now();
+            updateQuizTimerDisplay();
             const subj = SUBJECTS.find(s => s.id === currentSubjectId);
             const q = currentQuestions[currentQIndex];
 
@@ -1186,7 +1439,11 @@
             if (!tierStats[tKey]) tierStats[tKey] = { correct: 0, total: 0 };
             tierStats[tKey].total++;
 
-            if (selectedIndex === q.answer) {
+            const rawSec = questionStartMs ? Math.round((Date.now() - questionStartMs) / 1000) : 0;
+            const timeSec = Math.max(1, Math.min(rawSec, 600));
+            const isCorrect = selectedIndex === q.answer;
+
+            if (isCorrect) {
                 btnEl.classList.add('correct');
                 currentScore++;
                 tierStats[tKey].correct++;
@@ -1199,6 +1456,12 @@
                 if (!wrongQuestionIds.includes(q.id)) wrongQuestionIds.push(q.id);
                 playSound('wrong');
             }
+
+            sessionAnsweredCount++;
+            if (isCorrect) sessionCorrectCount++;
+            else sessionWrongCount++;
+            recordQuestionAttempt(q, isCorrect, timeSec);
+            updateActiveExamSessionLog('in_progress');
 
             saveProgress(currentQIndex + 1);
 
@@ -1224,10 +1487,18 @@
         }
 
         function showSummary() {
+            stopQuizTimer();
+            updateActiveExamSessionLog('completed');
+            activeExamLogId = null;
+
             const total = currentQuestions.length;
             const pct = total > 0 ? Math.round((currentScore / total) * 100) : 0;
             document.getElementById('summary-score').innerText = `${currentScore} / ${total}`;
             document.getElementById('summary-percent').innerText = `${pct}%`;
+
+            const avgPerQ = total > 0 ? Math.round(quizElapsedSec / total) : 0;
+            document.getElementById('summary-time-stats').innerHTML =
+                `<span>⏱️ เวลาที่ใช้: ${formatDurationMMSS(quizElapsedSec)} (${formatDurationThai(quizElapsedSec)})</span><span>•</span><span>เฉลี่ย ${avgPerQ} วินาที/ข้อ</span>`;
 
             const subj = SUBJECTS.find(s => s.id === currentSubjectId);
             document.getElementById('summary-subtitle').innerText = `${subj.name} • ระดับชั้น ป.${currentGrade}`;
@@ -1429,6 +1700,7 @@
 
         function runPostUnlockChecks() {
             postUnlockExecuted = true;
+            initDeviceDetectionAndVisitLog();
             // Check cross-grade auto-restart redirect (split mode)
             try {
                 const restartRaw = sessionStorage.getItem('alex_auto_restart_ctx');
@@ -1477,6 +1749,852 @@
                     }
                 }
             }
+        }
+
+        /* =========================================================
+           10. USAGE LOGS, DEVICE DETECTION, TIMER, CHARTS & DIAGNOSTICS
+           ========================================================= */
+        const ACCESS_LOGS_KEY = 'alex_access_logs';
+        const ATTEMPT_HISTORY_KEY = 'alex_attempt_history';
+        const DEVICE_OVERRIDE_KEY = 'alex_device_override';
+        const MAX_ACCESS_LOGS = 400;
+        const MAX_ATTEMPT_HISTORY = 3000;
+
+        const DEVICE_META = {
+            iPad:     { icon: '📱', label: 'iPad',     bg: '#E0F2FE', color: '#0369A1', border: '#BAE6FD' },
+            Tablet:   { icon: '📲', label: 'Tablet',   bg: '#EDE9FE', color: '#6D28D9', border: '#DDD6FE' },
+            Notebook: { icon: '💻', label: 'Notebook', bg: '#DCFCE7', color: '#15803D', border: '#BBF7D0' },
+            PC:       { icon: '🖥️', label: 'PC',       bg: '#FEF3C7', color: '#B45309', border: '#FDE68A' },
+            Mobile:   { icon: '📞', label: 'Mobile',   bg: '#FCE7F3', color: '#BE185D', border: '#FBCFE8' }
+        };
+
+        function escapeHtml(str) {
+            return String(str === null || str === undefined ? '' : str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .split('"').join('&quot;');
+        }
+
+        function pad2(n) {
+            return String(n).padStart(2, '0');
+        }
+
+        function formatDateKey(dateObj) {
+            const d = dateObj || new Date();
+            return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+        }
+
+        function formatThaiDate(dateObj) {
+            const d = dateObj || new Date();
+            const months = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'];
+            return `${d.getDate()} ${months[d.getMonth()]} ${d.getFullYear() + 543}`;
+        }
+
+        function formatTimeHMS(dateObj) {
+            const d = dateObj || new Date();
+            return `${pad2(d.getHours())}:${pad2(d.getMinutes())}:${pad2(d.getSeconds())}`;
+        }
+
+        function formatDurationMMSS(sec) {
+            const s = Math.max(0, Math.floor(sec || 0));
+            const h = Math.floor(s / 3600);
+            const m = Math.floor((s % 3600) / 60);
+            const r = s % 60;
+            if (h > 0) return `${pad2(h)}:${pad2(m)}:${pad2(r)}`;
+            return `${pad2(m)}:${pad2(r)}`;
+        }
+
+        function formatDurationThai(sec) {
+            const s = Math.max(0, Math.floor(sec || 0));
+            if (s < 60) return `${s} วินาที`;
+            const h = Math.floor(s / 3600);
+            const m = Math.floor((s % 3600) / 60);
+            const r = s % 60;
+            if (h > 0) return `${h} ชม. ${m} นาที`;
+            return r > 0 ? `${m} นาที ${r} วิ` : `${m} นาที`;
+        }
+
+        function getDeviceOverride() {
+            try {
+                return localStorage.getItem(DEVICE_OVERRIDE_KEY) || 'auto';
+            } catch (e) {
+                return 'auto';
+            }
+        }
+
+        function detectDeviceSync() {
+            const override = getDeviceOverride();
+            if (override && override !== 'auto' && DEVICE_META[override]) {
+                return { device: override, detail: `${override} (กำหนดเอง)` };
+            }
+            const ua = navigator.userAgent || '';
+            const platform = navigator.platform || '';
+            const touchPoints = navigator.maxTouchPoints || 0;
+            const maxDim = Math.max(window.screen ? screen.width : 0, window.screen ? screen.height : 0);
+
+            if (/iPad/i.test(ua) || (platform === 'MacIntel' && touchPoints > 1)) {
+                return { device: 'iPad', detail: 'iPadOS Safari/WebApp' };
+            }
+            if (/iPhone|iPod|Windows Phone/i.test(ua) || (/Android/i.test(ua) && /Mobile/i.test(ua))) {
+                return { device: 'Mobile', detail: /iPhone/i.test(ua) ? 'iPhone' : 'Android Mobile' };
+            }
+            if ((/Android/i.test(ua) && !/Mobile/i.test(ua)) || /Tablet|PlayBook|Silk/i.test(ua)) {
+                return { device: 'Tablet', detail: 'Android/Other Tablet' };
+            }
+            if (/Macintosh|Mac OS X/i.test(ua)) {
+                const isLaptop = maxDim > 0 && maxDim <= 1728;
+                return { device: isLaptop ? 'Notebook' : 'PC', detail: isLaptop ? 'MacBook / Notebook' : 'Mac Desktop (PC)' };
+            }
+            if (/Windows|Linux|CrOS/i.test(ua)) {
+                if (/CrOS/i.test(ua)) return { device: 'Notebook', detail: 'Chromebook / Notebook' };
+                const isLikelyLaptop = (maxDim > 0 && maxDim <= 1600) || touchPoints > 0;
+                return {
+                    device: isLikelyLaptop ? 'Notebook' : 'PC',
+                    detail: isLikelyLaptop ? 'Windows/Linux Notebook' : 'Windows/Linux PC'
+                };
+            }
+            return { device: 'PC', detail: 'Desktop Browser' };
+        }
+
+        function getCurrentDeviceInfo() {
+            const override = getDeviceOverride();
+            if (override && override !== 'auto' && DEVICE_META[override]) {
+                return { device: override, detail: `${override} (กำหนดเอง)` };
+            }
+            if (detectedDeviceCache) return detectedDeviceCache;
+            detectedDeviceCache = detectDeviceSync();
+            return detectedDeviceCache;
+        }
+
+        function loadAccessLogs() {
+            try {
+                const raw = localStorage.getItem(ACCESS_LOGS_KEY);
+                const parsed = raw ? JSON.parse(raw) : [];
+                return Array.isArray(parsed) ? parsed : [];
+            } catch (e) {
+                return [];
+            }
+        }
+
+        function saveAccessLogs(logs) {
+            try {
+                const trimmed = logs.slice(0, MAX_ACCESS_LOGS);
+                localStorage.setItem(ACCESS_LOGS_KEY, JSON.stringify(trimmed));
+            } catch (e) {}
+        }
+
+        function loadAttemptHistory() {
+            try {
+                const raw = localStorage.getItem(ATTEMPT_HISTORY_KEY);
+                const parsed = raw ? JSON.parse(raw) : [];
+                return Array.isArray(parsed) ? parsed : [];
+            } catch (e) {
+                return [];
+            }
+        }
+
+        function saveAttemptHistory(list) {
+            try {
+                const trimmed = list.slice(-MAX_ATTEMPT_HISTORY);
+                localStorage.setItem(ATTEMPT_HISTORY_KEY, JSON.stringify(trimmed));
+            } catch (e) {}
+        }
+
+        function initDeviceDetectionAndVisitLog() {
+            const info = getCurrentDeviceInfo();
+            let visitLogId = null;
+            try {
+                if (!sessionStorage.getItem('alex_visit_logged')) {
+                    const now = new Date();
+                    visitLogId = 'visit_' + Date.now() + '_' + Math.floor(Math.random() * 1000);
+                    const logs = loadAccessLogs();
+                    logs.unshift({
+                        id: visitLogId,
+                        ts: now.getTime(),
+                        dateKey: formatDateKey(now),
+                        dateStr: formatThaiDate(now),
+                        timeStr: formatTimeHMS(now),
+                        endTimeStr: formatTimeHMS(now),
+                        device: info.device,
+                        deviceDetail: info.detail,
+                        type: 'visit',
+                        grade: currentGrade,
+                        subjectId: null,
+                        subjectName: 'เปิดเข้าใช้งานเว็บแอป',
+                        mode: 'visit',
+                        tier: 'all',
+                        answered: 0,
+                        total: 0,
+                        correct: 0,
+                        wrong: 0,
+                        durationSec: 0,
+                        avgSecPerQ: 0,
+                        status: 'visit'
+                    });
+                    saveAccessLogs(logs);
+                    sessionStorage.setItem('alex_visit_logged', visitLogId);
+                } else {
+                    visitLogId = sessionStorage.getItem('alex_visit_logged');
+                }
+            } catch (e) {}
+
+            // Async Battery API refinement to better distinguish Notebook vs PC on Windows/Linux
+            if (getDeviceOverride() === 'auto' && (info.device === 'PC' || info.device === 'Notebook') && typeof navigator.getBattery === 'function') {
+                navigator.getBattery().then((bat) => {
+                    if (!bat) return;
+                    const hasBatterySignal = !bat.charging || (isFinite(bat.dischargingTime) && bat.dischargingTime > 0) || (bat.level < 1);
+                    if (hasBatterySignal && info.device !== 'Notebook') {
+                        detectedDeviceCache = { device: 'Notebook', detail: 'Notebook (ตรวจพบแบตเตอรี่)' };
+                        if (visitLogId) {
+                            const logs = loadAccessLogs();
+                            const idx = logs.findIndex(item => item.id === visitLogId);
+                            if (idx >= 0) {
+                                logs[idx].device = 'Notebook';
+                                logs[idx].deviceDetail = detectedDeviceCache.detail;
+                                saveAccessLogs(logs);
+                            }
+                        }
+                    }
+                }).catch(() => {});
+            }
+        }
+
+        function updateQuizTimerDisplay() {
+            const el = document.getElementById('quiz-timer-text');
+            if (el) el.innerText = `⏱️ ${formatDurationMMSS(quizElapsedSec)}`;
+        }
+
+        function startQuizTimer() {
+            stopQuizTimer();
+            updateQuizTimerDisplay();
+            quizTimerInterval = setInterval(() => {
+                if (document.hidden || !isInQuizView()) return;
+                quizElapsedSec++;
+                sessionElapsedSec++;
+                updateQuizTimerDisplay();
+            }, 1000);
+        }
+
+        function stopQuizTimer() {
+            if (quizTimerInterval) {
+                clearInterval(quizTimerInterval);
+                quizTimerInterval = null;
+            }
+        }
+
+        function startExamSessionLog() {
+            const now = new Date();
+            const info = getCurrentDeviceInfo();
+            const subj = SUBJECTS.find(s => s.id === currentSubjectId) || { name: currentSubjectId };
+            activeExamLogId = 'exam_' + Date.now() + '_' + Math.floor(Math.random() * 1000);
+            activeExamStartTimeStr = formatTimeHMS(now);
+            sessionElapsedSec = 0;
+            sessionAnsweredCount = 0;
+            sessionCorrectCount = 0;
+            sessionWrongCount = 0;
+
+            const logs = loadAccessLogs();
+            logs.unshift({
+                id: activeExamLogId,
+                ts: now.getTime(),
+                dateKey: formatDateKey(now),
+                dateStr: formatThaiDate(now),
+                timeStr: activeExamStartTimeStr,
+                endTimeStr: activeExamStartTimeStr,
+                device: info.device,
+                deviceDetail: info.detail,
+                type: 'exam',
+                grade: currentGrade,
+                subjectId: currentSubjectId,
+                subjectName: subj.name,
+                mode: currentMode,
+                tier: selectedTierFilter || 'all',
+                answered: 0,
+                total: currentQuestions.length,
+                correct: 0,
+                wrong: 0,
+                durationSec: 0,
+                avgSecPerQ: 0,
+                status: 'in_progress'
+            });
+            saveAccessLogs(logs);
+        }
+
+        function updateActiveExamSessionLog(status) {
+            if (!activeExamLogId) return;
+            const logs = loadAccessLogs();
+            const idx = logs.findIndex(item => item.id === activeExamLogId);
+            if (idx < 0) return;
+            const now = new Date();
+            const info = getCurrentDeviceInfo();
+            const dur = Math.max(sessionElapsedSec, status === 'completed' ? quizElapsedSec : sessionElapsedSec);
+            const ans = sessionAnsweredCount;
+            logs[idx].endTimeStr = formatTimeHMS(now);
+            logs[idx].device = info.device;
+            logs[idx].deviceDetail = info.detail;
+            logs[idx].answered = ans;
+            logs[idx].total = currentQuestions.length;
+            logs[idx].correct = sessionCorrectCount;
+            logs[idx].wrong = sessionWrongCount;
+            logs[idx].durationSec = dur;
+            logs[idx].avgSecPerQ = ans > 0 ? Math.round(dur / ans) : 0;
+            logs[idx].status = status;
+            saveAccessLogs(logs);
+        }
+
+        function recordQuestionAttempt(q, isCorrect, timeSec) {
+            const now = new Date();
+            const info = getCurrentDeviceInfo();
+            const list = loadAttemptHistory();
+            list.push({
+                ts: now.getTime(),
+                dateKey: formatDateKey(now),
+                grade: currentGrade,
+                subjectId: currentSubjectId,
+                qId: q.id,
+                topic: q.topic || 'ทั่วไป',
+                tier: q.tier || 'basic',
+                mode: currentMode,
+                correct: !!isCorrect,
+                timeSec: timeSec,
+                device: info.device
+            });
+            saveAttemptHistory(list);
+        }
+
+        function openAnalytics() {
+            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+            saveCurrentQuizBeforeLeave();
+            renderAnalyticsDashboard();
+            showView('view-analytics');
+        }
+
+        function selectAnalyticsGrade(gradeFilter) {
+            analyticsGradeFilter = gradeFilter;
+            renderAnalyticsDashboard();
+        }
+
+        function changeDeviceOverride() {
+            const sel = document.getElementById('device-override-select');
+            if (!sel) return;
+            const val = sel.value || 'auto';
+            try { localStorage.setItem(DEVICE_OVERRIDE_KEY, val); } catch (e) {}
+            detectedDeviceCache = null;
+            renderAnalyticsDashboard();
+            showSaveToast(`ตั้งค่าอุปกรณ์เครื่องนี้เป็น ${val === 'auto' ? 'ตรวจจับอัตโนมัติ' : val} เรียบร้อย`);
+        }
+
+        function jumpToSubjectFromAnalytics(subjectId, gradeId) {
+            if (BUILD_MODE === 'split' && gradeId && gradeId !== DEFAULT_GRADE) {
+                window.location.href = getGradeFileUrl(gradeId);
+                return;
+            }
+            if (gradeId) currentGrade = gradeId;
+            openSubjectHub(subjectId);
+        }
+
+        function renderAnalyticsDashboard() {
+            // 1. Device badge & override dropdown
+            const devInfo = getCurrentDeviceInfo();
+            const devMeta = DEVICE_META[devInfo.device] || DEVICE_META.PC;
+            const devBadge = document.getElementById('current-device-badge');
+            devBadge.innerText = `${devMeta.icon} ${devInfo.device} (${devInfo.detail})`;
+            devBadge.style.backgroundColor = devMeta.bg;
+            devBadge.style.color = devMeta.color;
+            document.getElementById('device-override-select').value = getDeviceOverride();
+
+            // 2. Grade filter pills
+            const gradeFilterBar = document.getElementById('analytics-grade-filter');
+            gradeFilterBar.innerHTML = '';
+            const gradeChoices = [{ id: 'all', label: 'ทุกชั้น (ป.1–ป.6)' }].concat(GRADES.map(g => ({ id: String(g.id), label: g.label })));
+            gradeChoices.forEach(item => {
+                const active = String(analyticsGradeFilter) === item.id;
+                const btn = document.createElement('button');
+                btn.className = active
+                    ? 'px-3.5 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-bold shadow-sm transition'
+                    : 'px-3.5 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition';
+                btn.innerText = item.label;
+                btn.onclick = () => selectAnalyticsGrade(item.id);
+                gradeFilterBar.appendChild(btn);
+            });
+
+            // 3. Load & filter datasets
+            const allLogs = loadAccessLogs();
+            const allAttempts = loadAttemptHistory();
+            const logs = analyticsGradeFilter === 'all'
+                ? allLogs
+                : allLogs.filter(l => String(l.grade) === String(analyticsGradeFilter));
+            const attempts = analyticsGradeFilter === 'all'
+                ? allAttempts
+                : allAttempts.filter(a => String(a.grade) === String(analyticsGradeFilter));
+
+            // 4. KPI cards
+            const visitCount = logs.filter(l => l.type === 'visit').length;
+            const examLogs = logs.filter(l => l.type === 'exam');
+            const totalAnswered = attempts.length;
+            const totalCorrect = attempts.filter(a => a.correct).length;
+            const totalWrong = totalAnswered - totalCorrect;
+            const overallAcc = totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : 0;
+            const totalExamSec = attempts.reduce((acc, a) => acc + (Number(a.timeSec) || 0), 0);
+            const avgSecPerQ = totalAnswered > 0 ? Math.round(totalExamSec / totalAnswered) : 0;
+
+            document.getElementById('kpi-sessions-val').innerText = `${logs.length} ครั้ง`;
+            document.getElementById('kpi-sessions-sub').innerText = `เปิดเว็บ ${visitCount} • ทำข้อสอบ ${examLogs.length}`;
+            document.getElementById('kpi-questions-val').innerText = `${totalAnswered} ข้อ`;
+            document.getElementById('kpi-questions-sub').innerText = `ถูก ${totalCorrect} • ผิด ${totalWrong}`;
+            document.getElementById('kpi-accuracy-val').innerText = `${overallAcc}%`;
+            document.getElementById('kpi-accuracy-sub').innerText = totalAnswered > 0
+                ? (overallAcc >= 85 ? 'ระดับยอดเยี่ยม (Gifted)' : (overallAcc >= 65 ? 'ระดับดี ควรเสริมจุดพลาด' : 'กำลังสร้างพื้นฐาน'))
+                : 'ยังไม่มีประวัติการตอบ';
+            document.getElementById('kpi-time-val').innerText = formatDurationThai(totalExamSec);
+            document.getElementById('kpi-time-sub').innerText = `เฉลี่ย ${avgSecPerQ} วินาที/ข้อ`;
+
+            // 5. Device breakdown
+            const devCounts = { iPad: 0, Tablet: 0, Notebook: 0, PC: 0, Mobile: 0 };
+            logs.forEach(l => {
+                if (devCounts[l.device] !== undefined) devCounts[l.device]++;
+                else devCounts.PC++;
+            });
+            document.getElementById('device-total-badge').innerText = `${logs.length} รายการ`;
+            const devGrid = document.getElementById('device-breakdown-grid');
+            devGrid.innerHTML = Object.keys(devCounts).map(dk => {
+                const dm = DEVICE_META[dk];
+                const cnt = devCounts[dk];
+                const pct = logs.length > 0 ? Math.round((cnt / logs.length) * 100) : 0;
+                return `
+                    <div class="rounded-2xl p-3 border" style="background-color:${dm.bg}; border-color:${dm.border};">
+                        <div class="flex items-center justify-between text-xs font-bold" style="color:${dm.color}">
+                            <span>${dm.icon} ${dm.label}</span>
+                            <span>${pct}%</span>
+                        </div>
+                        <div class="text-xl font-bold mt-1" style="color:${dm.color}">${cnt} ครั้ง</div>
+                        <div class="w-full h-1.5 bg-white/70 rounded-full overflow-hidden mt-1.5">
+                            <div class="h-full rounded-full" style="width:${pct}%; background-color:${dm.color};"></div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            // 6. Render Inline SVG Charts, Diagnostics & Log Table
+            renderSubjectStatsChart(attempts);
+            renderTierStatsChart(attempts);
+            renderDailyTrendChart(attempts, logs);
+            renderDiagnostics(attempts);
+            renderAccessLogTable();
+        }
+
+        function renderSubjectStatsChart(attempts) {
+            const container = document.getElementById('chart-subject-container');
+            const stats = SUBJECTS.map(subj => {
+                const items = attempts.filter(a => a.subjectId === subj.id);
+                const correct = items.filter(a => a.correct).length;
+                const wrong = items.length - correct;
+                const totalSec = items.reduce((s, a) => s + (Number(a.timeSec) || 0), 0);
+                const acc = items.length > 0 ? Math.round((correct / items.length) * 100) : 0;
+                const avgSec = items.length > 0 ? Math.round(totalSec / items.length) : 0;
+                return { subj, total: items.length, correct, wrong, acc, avgSec };
+            });
+
+            const maxTotal = Math.max(5, ...stats.map(s => s.total));
+            const width = 760;
+            const rowH = 38;
+            const padTop = 26;
+            const padLeft = 135;
+            const barMaxW = 395;
+            const height = padTop + stats.length * rowH + 20;
+
+            let gridLines = '';
+            for (let step = 0; step <= 4; step++) {
+                const gx = Math.round(padLeft + (barMaxW * step) / 4);
+                const val = Math.round((maxTotal * step) / 4);
+                gridLines += `<line x1="${gx}" y1="${padTop - 6}" x2="${gx}" y2="${height - 16}" stroke="#E2E8F0" stroke-dasharray="3,3" stroke-width="1"/>`;
+                gridLines += `<text x="${gx}" y="${padTop - 11}" text-anchor="middle" font-size="11" fill="#64748B" font-family="Prompt, sans-serif">${val} ข้อ</text>`;
+            }
+
+            const rowsSvg = stats.map((st, idx) => {
+                const y = padTop + idx * rowH;
+                const barY = y + 7;
+                const barH = 22;
+                const correctW = Math.round((st.correct / maxTotal) * barMaxW);
+                const wrongW = Math.round((st.wrong / maxTotal) * barMaxW);
+                const labelText = escapeHtml(st.subj.name);
+                const summaryText = st.total > 0
+                    ? `ถูก ${st.correct} / ผิด ${st.wrong} (${st.acc}% • ${st.avgSec}วิ/ข้อ)`
+                    : 'ยังไม่มีข้อมูลการทำ';
+                const accColor = st.total === 0 ? '#94A3B8' : (st.acc >= 85 ? '#047857' : (st.acc >= 60 ? '#B45309' : '#BE123C'));
+
+                const correctRect = correctW > 0
+                    ? `<rect x="${padLeft}" y="${barY}" width="${correctW}" height="${barH}" rx="6" fill="#10B981"/>`
+                    : '';
+                const wrongRx = correctW > 0 ? 0 : 6;
+                const wrongRect = wrongW > 0
+                    ? `<rect x="${padLeft + correctW}" y="${barY}" width="${wrongW}" height="${barH}" rx="${wrongRx}" fill="#F43F5E"/>`
+                    : '';
+
+                return `
+                    <rect x="0" y="${y}" width="${width}" height="${rowH}" fill="${idx % 2 === 0 ? '#FFFFFF' : '#F8FAFC'}" rx="6"/>
+                    <text x="${padLeft - 10}" y="${barY + 15}" text-anchor="end" font-size="13" font-weight="700" fill="#1E293B" font-family="Prompt, sans-serif">${labelText}</text>
+                    <rect x="${padLeft}" y="${barY}" width="${barMaxW}" height="${barH}" rx="6" fill="#F1F5F9"/>
+                    ${correctRect}
+                    ${wrongRect}
+                    <text x="${padLeft + barMaxW + 12}" y="${barY + 15}" font-size="12" font-weight="700" fill="${accColor}" font-family="Prompt, sans-serif">${escapeHtml(summaryText)}</text>
+                `;
+            }).join('');
+
+            container.innerHTML = `
+                <svg viewBox="0 0 ${width} ${height}" class="w-full min-w-[640px] h-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="กราฟสถิติแต่ละวิชา">
+                    ${gridLines}
+                    ${rowsSvg}
+                </svg>
+            `;
+        }
+
+        function renderTierStatsChart(attempts) {
+            const container = document.getElementById('chart-tier-container');
+            const tierList = TIERS.filter(t => t.id !== 'all');
+            const rows = tierList.map(t => {
+                const items = attempts.filter(a => (a.tier || 'basic') === t.id);
+                const correct = items.filter(a => a.correct).length;
+                const total = items.length;
+                const acc = total > 0 ? Math.round((correct / total) * 100) : 0;
+                const totalSec = items.reduce((s, a) => s + (Number(a.timeSec) || 0), 0);
+                const avgSec = total > 0 ? Math.round(totalSec / total) : 0;
+                return { tier: t, total, correct, wrong: total - correct, acc, avgSec };
+            });
+
+            const width = 520;
+            const height = 220;
+            const padLeft = 128;
+            const barMaxW = 225;
+            const rowH = 46;
+            const padTop = 22;
+
+            const barsSvg = rows.map((r, i) => {
+                const y = padTop + i * rowH;
+                const fillW = Math.round((r.acc / 100) * barMaxW);
+                const statLabel = r.total > 0
+                    ? `${r.acc}% (${r.correct}/${r.total}) • ${r.avgSec}วิ/ข้อ`
+                    : 'ยังไม่มีข้อมูล';
+                const fillRect = fillW > 0
+                    ? `<rect x="${padLeft}" y="${y + 5}" width="${fillW}" height="22" rx="7" fill="${r.tier.color}"/>`
+                    : '';
+                return `
+                    <text x="${padLeft - 10}" y="${y + 20}" text-anchor="end" font-size="12" font-weight="700" fill="${r.tier.color}" font-family="Prompt, sans-serif">${escapeHtml(r.tier.label)}</text>
+                    <rect x="${padLeft}" y="${y + 5}" width="${barMaxW}" height="22" rx="7" fill="${r.tier.bg}" stroke="${r.tier.border}" stroke-width="1"/>
+                    ${fillRect}
+                    <text x="${padLeft + barMaxW + 10}" y="${y + 20}" font-size="11.5" font-weight="700" fill="#334155" font-family="Prompt, sans-serif">${escapeHtml(statLabel)}</text>
+                `;
+            }).join('');
+
+            container.innerHTML = `
+                <svg viewBox="0 0 ${width} ${height}" class="w-full min-w-[420px] h-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="กราฟวิเคราะห์ 4 ระดับความยาก">
+                    <text x="${padLeft}" y="13" font-size="10.5" fill="#64748B" font-family="Prompt, sans-serif">0%</text>
+                    <text x="${padLeft + Math.round(barMaxW / 2)}" y="13" text-anchor="middle" font-size="10.5" fill="#64748B" font-family="Prompt, sans-serif">50%</text>
+                    <text x="${padLeft + barMaxW}" y="13" text-anchor="end" font-size="10.5" fill="#64748B" font-family="Prompt, sans-serif">100%</text>
+                    ${barsSvg}
+                </svg>
+            `;
+        }
+
+        function renderDailyTrendChart(attempts, logs) {
+            const container = document.getElementById('chart-daily-container');
+            const days = [];
+            const now = new Date();
+            for (let i = 6; i >= 0; i--) {
+                const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - i);
+                const key = formatDateKey(d);
+                const dayAttempts = attempts.filter(a => a.dateKey === key);
+                const daySec = dayAttempts.reduce((s, a) => s + (Number(a.timeSec) || 0), 0);
+                const dayMin = Math.round((daySec / 60) * 10) / 10;
+                days.push({
+                    key,
+                    label: `${d.getDate()}/${d.getMonth() + 1}`,
+                    questions: dayAttempts.length,
+                    correct: dayAttempts.filter(a => a.correct).length,
+                    minutes: dayMin,
+                    visits: logs.filter(l => l.dateKey === key).length
+                });
+            }
+
+            const maxQ = Math.max(5, ...days.map(d => d.questions));
+            const width = 520;
+            const height = 220;
+            const chartTop = 28;
+            const chartBottom = 172;
+            const chartH = chartBottom - chartTop;
+            const slotW = Math.floor((width - 56) / 7);
+            const startX = 34;
+
+            const barsSvg = days.map((d, idx) => {
+                const cx = startX + idx * slotW + Math.floor(slotW / 2);
+                const barW = 30;
+                const totalH = d.questions > 0 ? Math.max(10, Math.round((d.questions / maxQ) * chartH)) : 0;
+                const corrH = d.questions > 0 ? Math.round((d.correct / d.questions) * totalH) : 0;
+                const wrongH = totalH - corrH;
+                const barX = cx - Math.floor(barW / 2);
+                const topY = chartBottom - totalH;
+
+                const corrRect = corrH > 0
+                    ? `<rect x="${barX}" y="${chartBottom - corrH}" width="${barW}" height="${corrH}" rx="5" fill="#0EA5E9"/>`
+                    : '';
+                const wrongRect = wrongH > 0
+                    ? `<rect x="${barX}" y="${topY}" width="${barW}" height="${wrongH}" rx="5" fill="#FB7185"/>`
+                    : '';
+
+                return `
+                    <rect x="${barX}" y="${chartTop}" width="${barW}" height="${chartH}" rx="6" fill="#F1F5F9"/>
+                    ${corrRect}
+                    ${wrongRect}
+                    <text x="${cx}" y="${Math.max(15, topY - 6)}" text-anchor="middle" font-size="11" font-weight="700" fill="#1E293B" font-family="Prompt, sans-serif">${d.questions > 0 ? d.questions + ' ข้อ' : '-'}</text>
+                    <text x="${cx}" y="${chartBottom + 17}" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155" font-family="Prompt, sans-serif">${d.label}</text>
+                    <text x="${cx}" y="${chartBottom + 33}" text-anchor="middle" font-size="10" fill="#64748B" font-family="Prompt, sans-serif">${d.minutes > 0 ? d.minutes + ' น.' : '0 น.'}</text>
+                `;
+            }).join('');
+
+            container.innerHTML = `
+                <svg viewBox="0 0 ${width} ${height}" class="w-full min-w-[420px] h-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="กราฟฝึกทำข้อสอบรายวัน 7 วันล่าสุด">
+                    <line x1="20" y1="${chartBottom}" x2="${width - 20}" y2="${chartBottom}" stroke="#CBD5E1" stroke-width="1.5"/>
+                    ${barsSvg}
+                </svg>
+            `;
+        }
+
+        function renderDiagnostics(attempts) {
+            const bannerEl = document.getElementById('diagnostic-time-banner');
+            const fixEl = document.getElementById('diag-fix-list');
+            const reinEl = document.getElementById('diag-reinforce-list');
+            const extEl = document.getElementById('diag-extend-list');
+
+            if (!attempts.length) {
+                bannerEl.innerHTML = '💡 <strong>ยังไม่มีข้อมูลวิเคราะห์:</strong> ให้น้อง Alex ลองทำข้อสอบสัก 5–10 ข้อ ระบบจะวิเคราะห์ทันทีว่าหัวข้อไหนต้องแก้ หัวข้อไหนต้องเสริมความเร็ว และหัวข้อไหนพร้อมต่อยอดสู่ระดับแข่งขันครับ';
+                document.getElementById('diag-fix-count').innerText = '0';
+                document.getElementById('diag-reinforce-count').innerText = '0';
+                document.getElementById('diag-extend-count').innerText = '0';
+                fixEl.innerHTML = '<div class="text-xs text-slate-500 bg-white/80 rounded-xl p-3">ยังไม่มีหัวข้อที่ต้องแก้ไข</div>';
+                reinEl.innerHTML = '<div class="text-xs text-slate-500 bg-white/80 rounded-xl p-3">ยังไม่มีหัวข้อที่ต้องเสริม</div>';
+                extEl.innerHTML = '<div class="text-xs text-slate-500 bg-white/80 rounded-xl p-3">ยังไม่มีข้อมูลจุดแข็ง</div>';
+                return;
+            }
+
+            // Analyze solving speed vs errors
+            const wrongItems = attempts.filter(a => !a.correct);
+            const fastWrongs = wrongItems.filter(a => (a.timeSec || 0) <= 8).length;
+            const slowItems = attempts.filter(a => (a.timeSec || 0) >= 45).length;
+            const avgSecAll = Math.round(attempts.reduce((s, a) => s + (a.timeSec || 0), 0) / attempts.length);
+
+            let speedAdvice = `⏱️ <strong>วิเคราะห์จังหวะเวลาทำข้อสอบ:</strong> ความเร็วเฉลี่ยอยู่ที่ <strong>${avgSecAll} วินาที/ข้อ</strong> `;
+            if (wrongItems.length >= 2 && fastWrongs / wrongItems.length >= 0.45) {
+                speedAdvice += `— พบว่าข้อที่ตอบผิดจำนวน <strong>${fastWrongs}/${wrongItems.length} ข้อ</strong> ตอบเร็วเกินไป (≤ 8 วินาที) แสดงว่าอาจรีบอ่านโจทย์และพลาดจุดหลอก แนะนำให้ฝึกขีดเส้นใต้คำสำคัญก่อนเลือกคำตอบครับ`;
+            } else if (slowItems / attempts.length >= 0.35) {
+                speedAdvice += `— มีข้อที่ใช้เวลานาน (≥ 45 วินาที) อยู่ <strong>${slowItems} ข้อ</strong> แนะนำให้ฝึกจับเวลาแบบสปีดทีละ 10 ข้อเพื่อเตรียมพร้อมสนามสอบ ASMO / TEDET ครับ`;
+            } else {
+                speedAdvice += `— จังหวะการอ่านและคิดวิเคราะห์สมดุลดีมาก! รักษาความรอบคอบแบบนี้ไว้ครับ 🌟`;
+            }
+            bannerEl.innerHTML = speedAdvice;
+
+            // Group by subject + topic
+            const topicMap = {};
+            attempts.forEach(a => {
+                const key = `${a.grade}_${a.subjectId}_${a.topic || 'ทั่วไป'}`;
+                if (!topicMap[key]) {
+                    topicMap[key] = {
+                        grade: a.grade,
+                        subjectId: a.subjectId,
+                        topic: a.topic || 'ทั่วไป',
+                        total: 0,
+                        correct: 0,
+                        totalSec: 0,
+                        hardOrNat: 0
+                    };
+                }
+                topicMap[key].total++;
+                if (a.correct) topicMap[key].correct++;
+                topicMap[key].totalSec += (Number(a.timeSec) || 0);
+                if (a.tier === 'hard' || a.tier === 'national') topicMap[key].hardOrNat++;
+            });
+
+            const groups = Object.values(topicMap).map(g => {
+                const subj = SUBJECTS.find(s => s.id === g.subjectId) || { name: g.subjectId, icon: '📘' };
+                const acc = Math.round((g.correct / g.total) * 100);
+                const avgSec = Math.round(g.totalSec / g.total);
+                return { ...g, subj, acc, avgSec, wrong: g.total - g.correct };
+            });
+
+            const fixList = groups
+                .filter(g => g.acc < 60 || (g.wrong >= 2 && g.acc < 70))
+                .sort((a, b) => a.acc - b.acc || b.wrong - a.wrong);
+
+            const reinforceList = groups
+                .filter(g => !fixList.includes(g) && (g.acc < 85 || g.avgSec > 45))
+                .sort((a, b) => a.acc - b.acc || b.avgSec - a.avgSec);
+
+            const extendList = groups
+                .filter(g => !fixList.includes(g) && !reinforceList.includes(g) && g.acc >= 85)
+                .sort((a, b) => b.total - a.total || b.acc - a.acc);
+
+            document.getElementById('diag-fix-count').innerText = String(fixList.length);
+            document.getElementById('diag-reinforce-count').innerText = String(reinforceList.length);
+            document.getElementById('diag-extend-count').innerText = String(extendList.length);
+
+            const renderDiagCard = (g, advice, badgeColor) => `
+                <div class="bg-white rounded-xl p-3 border border-slate-200/80 shadow-xs space-y-1.5">
+                    <div class="flex items-start justify-between gap-2">
+                        <div class="text-xs font-bold text-slate-800">${g.subj.icon} ${escapeHtml(g.subj.name)} ป.${g.grade}</div>
+                        <span class="text-[11px] font-bold px-2 py-0.5 rounded-full shrink-0" style="${badgeColor}">${g.acc}% (${g.correct}/${g.total})</span>
+                    </div>
+                    <div class="text-xs font-semibold text-indigo-700">${escapeHtml(g.topic)}</div>
+                    <div class="text-[11px] text-slate-600 leading-relaxed">${advice}</div>
+                    <div class="flex items-center justify-between pt-1">
+                        <span class="text-[11px] text-slate-400">⏱️ เฉลี่ย ${g.avgSec} วิ/ข้อ</span>
+                        <button onclick="jumpToSubjectFromAnalytics('${g.subjectId}', ${g.grade})" class="text-[11px] font-bold text-sky-700 hover:text-sky-900 underline">ไปฝึกวิชานี้ →</button>
+                    </div>
+                </div>
+            `;
+
+            fixEl.innerHTML = fixList.length
+                ? fixList.slice(0, 6).map(g => renderDiagCard(
+                    g,
+                    g.avgSec <= 10
+                        ? 'ตอบผิดเร็วเกินไป แนะนำให้อ่านสรุปบทเรียน (Visual Summary) และเช็กจุดหลอกลุง Mater ก่อนตอบซ้ำ'
+                        : 'พื้นฐานแนวคิดยังไม่นิ่ง แนะนำให้ทบทวนบทเรียน Visual Summary แล้วกดทำแบบฝึกหัดท้ายบทซ้ำจนเกิน 80%',
+                    'background:#FFE4E6;color:#9F1239;'
+                )).join('')
+                : '<div class="text-xs text-emerald-700 bg-white/80 rounded-xl p-3 font-semibold">🎉 เยี่ยมมาก! ยังไม่มีหัวข้อวิกฤตที่ต่ำกว่า 60%</div>';
+
+            reinEl.innerHTML = reinforceList.length
+                ? reinforceList.slice(0, 6).map(g => renderDiagCard(
+                    g,
+                    g.avgSec > 45
+                        ? `เข้าใจหลักการแล้วแต่ใช้เวลานาน (${g.avgSec} วิ/ข้อ) แนะนำให้ฝึกทำซ้ำจับเวลาให้เหลือต่ำกว่า 30 วิ/ข้อ`
+                        : 'มาถูกทางแล้ว! เสริมความแม่นด้วยโหมด "ทบทวนเฉพาะข้อที่ตอบผิด" และฝึกแยกเงื่อนไขโจทย์ระดับปานกลาง–ยาก',
+                    'background:#FEF3C7;color:#92400E;'
+                )).join('')
+                : '<div class="text-xs text-slate-500 bg-white/80 rounded-xl p-3">ยังไม่มีหัวข้อในกลุ่มเสริมความแม่น</div>';
+
+            extendEl.innerHTML = extendList.length
+                ? extendList.slice(0, 6).map(g => renderDiagCard(
+                    g,
+                    g.hardOrNat > 0
+                        ? 'แข็งแกร่งมากระดับแข่งขัน! แนะนำให้ลองข้ามไปท้าทายโจทย์ระดับชั้นถัดไปหรือจำลองสอบจับเวลาชุดเต็ม'
+                        : 'แม่นยำสูงมาก! แนะนำให้กดตัวกรองเลือกเฉพาะระดับ "ยากมาก (Gifted)" และ "แข่งขันระดับประเทศ" เพื่อต่อยอด',
+                    'background:#DCFCE7;color:#166534;'
+                )).join('')
+                : '<div class="text-xs text-slate-500 bg-white/80 rounded-xl p-3">ทำข้อสอบเพิ่มเพื่อค้นหาจุดแข็งของน้อง Alex</div>';
+        }
+
+        function renderAccessLogTable() {
+            const tbody = document.getElementById('access-log-tbody');
+            const typeFilter = document.getElementById('log-filter-type').value || 'all';
+            const deviceFilter = document.getElementById('log-filter-device').value || 'all';
+
+            let logs = loadAccessLogs();
+            if (analyticsGradeFilter !== 'all') {
+                logs = logs.filter(l => String(l.grade) === String(analyticsGradeFilter));
+            }
+            if (typeFilter !== 'all') {
+                logs = logs.filter(l => l.type === typeFilter);
+            }
+            if (deviceFilter !== 'all') {
+                logs = logs.filter(l => l.device === deviceFilter);
+            }
+
+            if (!logs.length) {
+                tbody.innerHTML = `
+                    <tr>
+                        <td colspan="7" class="py-8 text-center text-slate-400 font-medium">
+                            ยังไม่มีประวัติการเข้าใช้งานตามตัวกรองที่เลือก
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            const statusBadge = (st) => {
+                if (st === 'completed') return '<span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800">✅ จบชุด</span>';
+                if (st === 'paused') return '<span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800">⏸️ หยุดพัก</span>';
+                if (st === 'in_progress') return '<span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-sky-100 text-sky-800">📝 กำลังทำ</span>';
+                return '<span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-slate-100 text-slate-600">👋 เข้าเปิดเว็บ</span>';
+            };
+
+            const modeLabel = (m) => {
+                if (m === 'mock') return 'ข้อสอบเสมือนจริง';
+                if (m === 'lesson') return 'แบบฝึกหัดท้ายบท';
+                if (m === 'review') return 'ทบทวนข้อที่ผิด';
+                return 'เปิดแอป';
+            };
+
+            tbody.innerHTML = logs.slice(0, 100).map(l => {
+                const dm = DEVICE_META[l.device] || DEVICE_META.PC;
+                const timeRange = (l.endTimeStr && l.endTimeStr !== l.timeStr)
+                    ? `${l.timeStr} – ${l.endTimeStr}`
+                    : l.timeStr;
+                const scoreHtml = l.type === 'exam'
+                    ? `<span class="font-bold text-emerald-700">ถูก ${l.correct}</span> / <span class="font-bold text-rose-600">ผิด ${l.wrong}</span> <span class="text-slate-400 text-[11px]">(${l.answered}/${l.total})</span>`
+                    : '<span class="text-slate-400">—</span>';
+                const durHtml = l.type === 'exam'
+                    ? `<div class="font-semibold text-slate-700">${formatDurationThai(l.durationSec)}</div><div class="text-[11px] text-slate-400">${l.avgSecPerQ ? 'เฉลี่ย ' + l.avgSecPerQ + ' วิ/ข้อ' : ''}</div>`
+                    : '<span class="text-slate-400">—</span>';
+                const activityHtml = l.type === 'exam'
+                    ? `<div class="font-bold text-slate-800">${escapeHtml(l.subjectName)} (ป.${l.grade})</div><div class="text-[11px] text-slate-500">${modeLabel(l.mode)}</div>`
+                    : `<div class="font-semibold text-slate-700">${escapeHtml(l.subjectName)}</div><div class="text-[11px] text-slate-400">ป.${l.grade}</div>`;
+
+                return `
+                    <tr class="hover:bg-slate-50/80 transition">
+                        <td class="py-3 px-3.5 whitespace-nowrap font-semibold text-slate-700">${escapeHtml(l.dateStr)}</td>
+                        <td class="py-3 px-3.5 whitespace-nowrap text-slate-600 font-mono text-xs">${escapeHtml(timeRange)}</td>
+                        <td class="py-3 px-3.5 whitespace-nowrap">
+                            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold" style="background:${dm.bg}; color:${dm.color};">${dm.icon} ${escapeHtml(l.device)}</span>
+                        </td>
+                        <td class="py-3 px-3.5">${activityHtml}</td>
+                        <td class="py-3 px-3.5 whitespace-nowrap">${scoreHtml}</td>
+                        <td class="py-3 px-3.5 whitespace-nowrap">${durHtml}</td>
+                        <td class="py-3 px-3.5 whitespace-nowrap">${statusBadge(l.status)}</td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function exportAnalyticsCsv() {
+            const logs = loadAccessLogs();
+            if (!logs.length) {
+                showSaveToast('ยังไม่มีข้อมูลประวัติสำหรับส่งออกครับ');
+                return;
+            }
+            const headers = ['วันที่', 'เวลาเริ่ม', 'เวลาจบ', 'อุปกรณ์', 'รายละเอียดอุปกรณ์', 'ประเภท', 'ระดับชั้น', 'วิชา', 'โหมด', 'ทำแล้ว', 'ข้อทั้งหมด', 'ถูก', 'ผิด', 'เวลาที่ใช้(วินาที)', 'เฉลี่ยต่อข้อ(วินาที)', 'สถานะ'];
+            const csvSafe = (v) => '"' + String(v === null || v === undefined ? '' : v).split('"').join('""') + '"';
+            const lines = [headers.map(csvSafe).join(',')];
+            logs.forEach(l => {
+                lines.push([
+                    l.dateStr, l.timeStr, l.endTimeStr || l.timeStr, l.device, l.deviceDetail || '',
+                    l.type, 'ป.' + l.grade, l.subjectName, l.mode, l.answered, l.total,
+                    l.correct, l.wrong, l.durationSec || 0, l.avgSecPerQ || 0, l.status
+                ].map(csvSafe).join(','));
+            });
+            const blob = new Blob(['\uFEFF' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `alex_study_log_${formatDateKey(new Date())}.csv`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+            showSaveToast('ดาวน์โหลดไฟล์รายงาน CSV เรียบร้อยแล้ว 📥');
+        }
+
+        function clearAnalyticsData() {
+            if (!confirm('ต้องการล้างประวัติการเข้าใช้งาน (Log) และสถิติกราฟทั้งหมดบนเครื่องนี้ใช่ไหมครับ? (รหัส PIN และข้อสอบที่หยุดค้างไว้จะไม่ถูกลบ)')) {
+                return;
+            }
+            try {
+                localStorage.removeItem(ACCESS_LOGS_KEY);
+                localStorage.removeItem(ATTEMPT_HISTORY_KEY);
+                sessionStorage.removeItem('alex_visit_logged');
+            } catch (e) {}
+            initDeviceDetectionAndVisitLog();
+            renderAnalyticsDashboard();
+            showSaveToast('ล้างข้อมูลสถิติและ Log เรียบร้อยแล้ว');
         }
 
         // Register Offline Service Worker when served over HTTP/HTTPS (GitHub Pages Web App)
