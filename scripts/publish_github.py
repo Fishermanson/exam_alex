@@ -42,13 +42,18 @@ def main():
 
     diff_res = run_git(["diff", "--cached", "--quiet"])
     has_changes = diff_res.returncode != 0
+    ahead_res = run_git(["rev-list", "--count", "origin/main..main"])
+    local_ahead = int((ahead_res.stdout or "0").strip() or "0") if ahead_res.returncode == 0 else 0
+
     if has_changes:
         commit_res = run_git(["commit", "-m", args.message])
         if commit_res.returncode != 0:
             print("git commit failed:", commit_res.stderr or commit_res.stdout, file=sys.stderr)
             sys.exit(commit_res.returncode)
         print(commit_res.stdout.strip())
+        local_ahead += 1
 
+    if local_ahead > 0:
         push_main = run_git(["push", "origin", "main"])
         if push_main.returncode != 0:
             print("git push origin main failed:", push_main.stderr or push_main.stdout, file=sys.stderr)
