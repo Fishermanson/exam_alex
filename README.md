@@ -33,10 +33,10 @@
 
 | วิชา | ป.1 | ป.2 | ป.3 | ป.4 | ป.5 | ป.6 | รวมเป้าหมาย |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **คณิตศาสตร์ (`math`)** *(เกิน 100 ได้)* | 50 / 150+ | 0 / 150+ | 0 / 150+ | 0 / 125+ | 0 / 125+ | 0 / 150+ | **850+ ข้อ** |
-| **วิทยาศาสตร์ (`sci`)** *(เกิน 100 ได้)* | 25 / 125+ | 0 / 125+ | 0 / 150+ | 0 / 125+ | 0 / 150+ | 0 / 150+ | **825+ ข้อ** |
-| **อีก 7 วิชา** *(อังกฤษ, ไทย, สังคม, ประวัติ, การงาน, สุขศึกษา, จีน)* | 5 / 700 | 0 / 700 | 0 / 700 | 0 / 700 | 0 / 700 | 0 / 700 | **4,200 ข้อ** |
-| **รวมรายชั้น** | **80 / 975+** | **0 / 975+** | **0 / 1,000+** | **0 / 950+** | **0 / 975+** | **0 / 1,000+** | **5,875+ ข้อ** |
+| **คณิตศาสตร์ (`math`)** *(เกิน 100 ได้)* | **75 / 150+** | 0 / 150+ | 0 / 150+ | 0 / 125+ | 0 / 125+ | 0 / 150+ | **850+ ข้อ** |
+| **วิทยาศาสตร์ (`sci`)** *(เกิน 100 ได้)* | **25 / 125+** | 0 / 125+ | 0 / 150+ | 0 / 125+ | 0 / 150+ | 0 / 150+ | **825+ ข้อ** |
+| **อีก 7 วิชา** *(อังกฤษ, ไทย, สังคม, ประวัติ, การงาน, สุขศึกษา, จีน)* | **5 / 700** | 0 / 700 | 0 / 700 | 0 / 700 | 0 / 700 | 0 / 700 | **4,200 ข้อ** |
+| **รวมรายชั้น** | **105 / 975+** | **0 / 975+** | **0 / 1,000+** | **0 / 950+** | **0 / 975+** | **0 / 1,000+** | **5,875+ ข้อ** |
 
 > อ้างอิงคลังเนื้อหาจาก `Asmopss_Asmo`, `Tiktok_Math` (251 หัวข้อ), `Tiktok_Alex` (79 หัวข้อ) และ Google Drive `Sciencebysine` (ป.1–ป.6 + ต่อยอด ม.1–ม.3 จภ.)
 
@@ -59,15 +59,19 @@ alex-gifted-tutor/
 │   ├── build_site.py         # คอมไพล์ dist/ + PWA icons/manifest/sw.js + QA
 │   ├── publish_github.py     # Push main และ Deploy dist/ ขึ้น gh-pages
 │   ├── sync_drive.py         # อัปเดตไฟล์ขึ้น Google Drive (Exam_html)
-│   └── notify_telegram.py    # ส่งสรุปความคืบหน้าเข้า Telegram
+│   ├── notify_telegram.py    # ส่งสรุปความคืบหน้าเข้า Telegram
+│   └── auto_publish_and_notify.ps1 # รันอัตโนมัติผ่าน Windows Task Scheduler (นอก Sandbox)
 └── dist/                     # ไฟล์เว็บพร้อมใช้งาน (index.html, grade1..6.html, PWA)
 ```
 
 ---
 
-## ระบบอัตโนมัติ (Automated Exam Builder Pipeline)
-- **ตารางรันอัตโนมัติ:** **`Alex Gifted Exam Builder`** รันทุกวันเวลา **`07:00` และ `19:00` (`Asia/Bangkok`)** รอบละ **25 ข้อ**
-- **ขั้นตอนอัตโนมัติ:** เลือกคิวจาก `exam_queue.json` → สร้างบทเรียน/ข้อสอบพร้อม Inline SVG → `validate_bank.py` → `build_site.py` → `publish_github.py` (อัปเดต Web App บน iPad อัตโนมัติ) → `sync_drive.py` (Google Drive) → `notify_telegram.py` (Telegram)
+## ระบบอัตโนมัติแบบ 100% Unattended (ไม่ต้องกดรันเอง)
+ทำงานร่วมกัน 2 ส่วนทุกวัน (`Asia/Bangkok`):
+1. **`07:00` / `19:00` — Antigravity Scheduled Automation (`Alex Gifted Exam Builder`):**
+   เลือกคิวจาก `exam_queue.json` → สร้างข้อสอบเพิ่ม 25 ข้อ + บทเรียน Visual Summary + Inline SVG → รัน `validate_bank.py` → `build_site.py` → `sync_drive.py` (อัปเดต Google Drive `Exam_html`)
+2. **`07:15` / `19:15` — Windows Task Scheduler (`AlexGiftedAutoPublish`):**
+   รัน `scripts/auto_publish_and_notify.ps1` นอก Sandbox เพื่อตรวจจับไฟล์ใหม่ใน `data/`, `dist/`, `exam_queue.json` → รัน `publish_github.py` (Push `main` + Deploy `gh-pages` อัปเดต Web App บน iPad) → รัน `notify_telegram.py` (ส่งแจ้งเตือนเข้า Telegram) พร้อมบันทึก Log ที่ `auto_publish.log`
 
 ### คำสั่งรันด้วยตนเอง (Manual Commands)
 ```powershell

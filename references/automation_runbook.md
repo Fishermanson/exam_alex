@@ -46,4 +46,4 @@ python d:\Antigravity_project\alex-gifted-tutor\scripts\notify_telegram.py --id 
 ```
 - หาก `validate_bank.py` แจ้ง Error ใด ๆ ต้องแก้ไขให้ผ่าน 100% ก่อนรัน `build_site.py`
 - `publish_github.py` จะ commit และ push ขึ้น `origin main` เพื่อให้ GitHub Actions อัปเดต Web App ที่ `https://fishermanson.github.io/exam_alex/` ให้อัตโนมัติ (iPad จะเห็นข้อสอบใหม่ทันทีที่เปิดแอป!)
-- `sync_drive.py` จะตรวจสอบชื่อไฟล์ในโฟลเดอร์ `Exam_html` บน Google Drive อัตโนมัติ: ถ้ามีไฟล์ชื่อเดิมอยู่แล้วจะใช้ `gdrive mutate update` (อัปเดตทับไฟล์เดิม ลิงก์เดิมไม่เปลี่ยน ไม่สร้างไฟล์ซ้ำ) ถ้ายังไม่มีจะใช้ `gdrive mutate upload`
+- **หมายเหตุสำหรับ Scheduled Run (Sandbox):** หาก `publish_github.py` หรือ `notify_telegram.py` ถูกรันในโหมด Sandbox แล้วติดสิทธิ์ `.git/index.lock` หรือ `HTTP 403` ให้บันทึกและจบขั้นตอน Build + Google Drive Sync ตามปกติ — ระบบ **Windows Task Scheduler (`AlexGiftedAutoPublish`)** จะตรวจจับไฟล์ใหม่และรัน `publish_github.py` + `notify_telegram.py` ให้อัตโนมัติทุกวันเวลา `07:15` และ `19:15` (15 นาทีหลังจบรอบ) โดยที่คุณพ่อไม่ต้องกดรันเองครับ!
