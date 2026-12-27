@@ -440,7 +440,7 @@
            ========================================================= */
         const DEFAULT_GRADE = 1;
         const BUILD_MODE = "split";
-        const GRADE_COUNTS = {"1_eng": 2, "1_history": 2, "1_math": 50, "1_sci": 25, "1_thai": 1};
+        const GRADE_COUNTS = {"1_eng": 2, "1_history": 2, "1_math": 75, "1_sci": 25, "1_thai": 1};
         const GRADE_TARGETS = {"1_math": 150, "1_sci": 125, "1_eng": 100, "1_thai": 100, "1_social": 100, "1_history": 100, "1_career": 100, "1_health": 100, "1_chinese": 100, "2_math": 150, "2_sci": 125, "2_eng": 100, "2_thai": 100, "2_social": 100, "2_history": 100, "2_career": 100, "2_health": 100, "2_chinese": 100, "3_math": 150, "3_sci": 150, "3_eng": 100, "3_thai": 100, "3_social": 100, "3_history": 100, "3_career": 100, "3_health": 100, "3_chinese": 100, "4_math": 125, "4_sci": 125, "4_eng": 100, "4_thai": 100, "4_social": 100, "4_history": 100, "4_career": 100, "4_health": 100, "4_chinese": 100, "5_math": 125, "5_sci": 150, "5_eng": 100, "5_thai": 100, "5_social": 100, "5_history": 100, "5_career": 100, "5_health": 100, "5_chinese": 100, "6_math": 150, "6_sci": 150, "6_eng": 100, "6_thai": 100, "6_social": 100, "6_history": 100, "6_career": 100, "6_health": 100, "6_chinese": 100};
 
         const GRADES = [
@@ -1837,6 +1837,573 @@
         "3. หุ่นยนต์ตัวละ 4 ก้อน จากที่เหลือ 8 ก้อน สร้างได้ 2 ตัว (4 + 4 = 8)"
       ],
       "trap": "ระวังตอบ 4 ตัว (เอา 16 ÷ 4 โดยลืมหักแบตเตอรี่ที่ใช้ทำรถ 4 คันก่อน) นะครับ!"
+    },
+    {
+      "id": 51,
+      "tier": "basic",
+      "tierLabel": "พื้นฐาน",
+      "source": "Tiktok_Math (1EX-P1-1-NWR)",
+      "lessonId": 1,
+      "topic": "การอ่านและเปรียบเทียบจำนวนนับ 0–100",
+      "q": "ครูให้น้อง Alex หยิบบัตรจำนวนที่มีค่า 'มากกว่าเจ็ดสิบแปด แต่น้อยกว่าแปดสิบสาม' และมี 'หลักหน่วยเป็นเลข 0' จากภาพต้องหยิบบัตรใบใด?",
+      "svg": "<svg viewBox=\"0 0 380 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"14\" y=\"16\" width=\"80\" height=\"68\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <text x=\"54\" y=\"46\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#1E40AF\">78</text>\n            <text x=\"54\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3B82F6\">เจ็ดสิบแปด</text>\n            <rect x=\"106\" y=\"16\" width=\"80\" height=\"68\" rx=\"10\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/>\n            <text x=\"146\" y=\"46\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#854D0E\">80</text>\n            <text x=\"146\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" fill=\"#A16207\">แปดสิบ</text>\n            <rect x=\"198\" y=\"16\" width=\"80\" height=\"68\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <text x=\"238\" y=\"46\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#1E40AF\">82</text>\n            <text x=\"238\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3B82F6\">แปดสิบสอง</text>\n            <rect x=\"290\" y=\"16\" width=\"80\" height=\"68\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <text x=\"330\" y=\"46\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#1E40AF\">70</text>\n            <text x=\"330\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" fill=\"#3B82F6\">เจ็ดสิบ</text>\n        </svg>",
+      "options": [
+        "78 (เจ็ดสิบแปด)",
+        "70 (เจ็ดสิบ)",
+        "82 (แปดสิบสอง)",
+        "80 (แปดสิบ)"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. จำนวนที่มากกว่า 78 แต่น้อยกว่า 83 ได้แก่ 79, 80, 81, 82",
+        "2. ดูเงื่อนไขที่สอง: 'หลักหน่วยเป็นเลข 0' ในกลุ่มนี้มีเพียงจำนวนเดียวคือ 80 (แปดสิบ)"
+      ],
+      "trap": "ตัวลวง 70 มีหลักหน่วยเป็น 0 จริง แต่น้อยกว่า 78 ส่วน 82 อยู่ระหว่าง 78–83 แต่หลักหน่วยเป็น 2 ไม่ใช่ 0 ต้องเช็กให้ครบทั้ง 2 เงื่อนไข!"
+    },
+    {
+      "id": 52,
+      "tier": "basic",
+      "tierLabel": "พื้นฐาน",
+      "source": "Tiktok_Math (1EX-P1-5-ASR)",
+      "lessonId": 1,
+      "topic": "ความสัมพันธ์ของการบวกและการลบ (Fact Families)",
+      "q": "จากสามเหลี่ยมครอบครัวตัวเลข (Fact Family) ที่มีเลข 15, 9 และ 6 ประโยคสัญลักษณ์ข้อใด 'ไม่ถูกต้อง'?",
+      "svg": "<svg viewBox=\"0 0 360 120\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <polygon points=\"180,14 95,104 265,104\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"3\"/>\n            <circle cx=\"180\" cy=\"34\" r=\"18\" fill=\"#2563EB\"/>\n            <text x=\"180\" y=\"40\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"white\">15</text>\n            <circle cx=\"118\" cy=\"92\" r=\"17\" fill=\"#10B981\"/>\n            <text x=\"118\" y=\"98\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"white\">9</text>\n            <circle cx=\"242\" cy=\"92\" r=\"17\" fill=\"#F59E0B\"/>\n            <text x=\"242\" y=\"98\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"white\">6</text>\n            <text x=\"180\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">Fact Family</text>\n        </svg>",
+      "options": [
+        "15 - 6 = 9",
+        "9 + 6 = 15",
+        "9 - 6 = 15",
+        "15 - 9 = 6"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. ในครอบครัวตัวเลข 15 (ส่วนรวม), 9 และ 6 (ส่วนย่อย): 9 + 6 = 15 และ 6 + 9 = 15",
+        "2. ประโยคการลบต้องเริ่มจากตัวเลขมากที่สุด (15): 15 - 9 = 6 และ 15 - 6 = 9",
+        "3. ดังนั้น 9 - 6 = 15 จึงไม่ถูกต้อง (9 - 6 ได้ 3 ไม่ใช่ 15)"
+      ],
+      "trap": "อ่านคำถามให้ดี โจทย์ถามหาข้อที่ 'ไม่ถูกต้อง'! และจำไว้ว่าตัวตั้งในการลบของ Fact Family ต้องเป็นส่วนรวม (15) เสมอ"
+    },
+    {
+      "id": 53,
+      "tier": "basic",
+      "tierLabel": "พื้นฐาน",
+      "source": "Tiktok_Math (1EX-P1-11-POS)",
+      "lessonId": 2,
+      "topic": "ตำแหน่ง ทิศทาง และอันดับที่",
+      "q": "สัตว์ 5 ตัวเข้าแถวหน้าเส้นชัยด้านซ้ายสุด (ดูภาพ) สัตว์ตัวที่อยู่ 'ถัดจากอันดับที่ 2 ไปทางขวา 2 ตำแหน่ง' คือตัวใด?",
+      "svg": "<svg viewBox=\"0 0 380 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <line x1=\"22\" y1=\"12\" x2=\"22\" y2=\"82\" stroke=\"#DC2626\" stroke-width=\"4\" stroke-dasharray=\"6 3\"/>\n            <text x=\"22\" y=\"92\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#DC2626\">เส้นชัย</text>\n            <rect x=\"40\" y=\"20\" width=\"60\" height=\"52\" rx=\"8\" fill=\"#FEE2E2\" stroke=\"#EF4444\" stroke-width=\"2\"/>\n            <text x=\"70\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#991B1B\">อันดับ 1</text>\n            <text x=\"70\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#7F1D1D\">กระต่าย</text>\n            <rect x=\"108\" y=\"20\" width=\"60\" height=\"52\" rx=\"8\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/>\n            <text x=\"138\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#854D0E\">อันดับ 2</text>\n            <text x=\"138\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#713F12\">เต่า</text>\n            <rect x=\"176\" y=\"20\" width=\"60\" height=\"52\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <text x=\"206\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">อันดับ 3</text>\n            <text x=\"206\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E3A8A\">สุนัข</text>\n            <rect x=\"244\" y=\"20\" width=\"60\" height=\"52\" rx=\"8\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/>\n            <text x=\"274\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#166534\">อันดับ 4</text>\n            <text x=\"274\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#14532D\">แมว</text>\n            <rect x=\"312\" y=\"20\" width=\"60\" height=\"52\" rx=\"8\" fill=\"#F3E8FF\" stroke=\"#9333EA\" stroke-width=\"2\"/>\n            <text x=\"342\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#6B21A8\">อันดับ 5</text>\n            <text x=\"342\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#581C87\">เป็ด</text>\n        </svg>",
+      "options": [
+        "สุนัข (อันดับ 3)",
+        "แมว (อันดับ 4)",
+        "เต่า (อันดับ 2)",
+        "เป็ด (อันดับ 5)"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. เริ่มต้นที่อันดับที่ 2 ซึ่งก็คือ 'เต่า'",
+        "2. นับไปทางขวา 2 ตำแหน่ง: อันดับ 2 + 2 = อันดับ 4",
+        "3. สัตว์ในอันดับที่ 4 คือ 'แมว'"
+      ],
+      "trap": "ระวังนับผิดเป็นสุนัข (ขยับแค่ 1 ตำแหน่ง) หรือสับสนทิศซ้ายกับขวาครับ!"
+    },
+    {
+      "id": 54,
+      "tier": "basic",
+      "tierLabel": "พื้นฐาน",
+      "source": "Tiktok_Math (1EX-P1-12-NSU)",
+      "lessonId": 3,
+      "topic": "การวัดความยาวด้วยหน่วยที่ไม่ใช่หน่วยมาตรฐาน",
+      "q": "อเล็กซ์ใช้คลิปหนีบกระดาษขนาดเท่ากันวัดสิ่งของ: แปรงสีฟันยาว 5 คลิป และดินสอยาว 8 คลิป ดินสอยาวกว่าแปรงสีฟันกี่คลิป?",
+      "svg": "<svg viewBox=\"0 0 380 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <text x=\"16\" y=\"34\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">แปรงสีฟัน:</text>\n            <g fill=\"none\" stroke=\"#2563EB\" stroke-width=\"3\">\n                <rect x=\"100\" y=\"20\" width=\"28\" height=\"14\" rx=\"7\"/><rect x=\"130\" y=\"20\" width=\"28\" height=\"14\" rx=\"7\"/>\n                <rect x=\"160\" y=\"20\" width=\"28\" height=\"14\" rx=\"7\"/><rect x=\"190\" y=\"20\" width=\"28\" height=\"14\" rx=\"7\"/>\n                <rect x=\"220\" y=\"20\" width=\"28\" height=\"14\" rx=\"7\"/>\n            </g>\n            <text x=\"264\" y=\"32\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">(5 คลิป)</text>\n            <text x=\"16\" y=\"76\" font-size=\"13\" font-weight=\"bold\" fill=\"#047857\">ดินสอ:</text>\n            <g fill=\"none\" stroke=\"#16A34A\" stroke-width=\"3\">\n                <rect x=\"100\" y=\"62\" width=\"28\" height=\"14\" rx=\"7\"/><rect x=\"130\" y=\"62\" width=\"28\" height=\"14\" rx=\"7\"/>\n                <rect x=\"160\" y=\"62\" width=\"28\" height=\"14\" rx=\"7\"/><rect x=\"190\" y=\"62\" width=\"28\" height=\"14\" rx=\"7\"/>\n                <rect x=\"220\" y=\"62\" width=\"28\" height=\"14\" rx=\"7\"/><rect x=\"250\" y=\"62\" width=\"28\" height=\"14\" rx=\"7\"/>\n                <rect x=\"280\" y=\"62\" width=\"28\" height=\"14\" rx=\"7\"/><rect x=\"310\" y=\"62\" width=\"28\" height=\"14\" rx=\"7\"/>\n            </g>\n            <text x=\"348\" y=\"74\" font-size=\"12\" font-weight=\"bold\" fill=\"#047857\">(8)</text>\n        </svg>",
+      "options": [
+        "3 คลิป",
+        "13 คลิป",
+        "5 คลิป",
+        "4 คลิป"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. ดินสอยาว 8 คลิป, แปรงสีฟันยาว 5 คลิป (ใช้คลิปขนาดเท่ากันจึงเทียบกันได้ทันที)",
+        "2. หาความยาวที่ต่างกัน: 8 - 5 = 3 คลิป"
+      ],
+      "trap": "ตัวลวง 13 คลิปคือเผลอนำมาบวกกัน (8 + 5) โจทย์ถามว่า 'ยาวกว่ากันกี่คลิป' ต้องใช้การลบครับ!"
+    },
+    {
+      "id": 55,
+      "tier": "basic",
+      "tierLabel": "พื้นฐาน",
+      "source": "Tiktok_Math (1EX-P1-15-SHP)",
+      "lessonId": 4,
+      "topic": "รูปเรขาคณิต 3 มิติ (หน้าตัดและการกลิ้ง)",
+      "q": "อเล็กซ์ทดลองวางรูปทรง 3 มิติ 4 ชนิดบนโต๊ะเอียง ชนิดใดมี 'หน้าเรียบเป็นรูปวงกลม 2 หน้า' และสามารถ 'กลิ้งได้' เมื่อวางนอน?",
+      "svg": "<svg viewBox=\"0 0 380 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"16\" y=\"22\" width=\"56\" height=\"44\" fill=\"#93C5FD\" stroke=\"#1D4ED8\" stroke-width=\"2\"/>\n            <text x=\"44\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1E40AF\">สี่เหลี่ยม</text>\n            <g transform=\"translate(105,14)\">\n                <ellipse cx=\"32\" cy=\"12\" rx=\"24\" ry=\"8\" fill=\"#86EFAC\" stroke=\"#15803D\" stroke-width=\"2\"/>\n                <rect x=\"8\" y=\"12\" width=\"48\" height=\"44\" fill=\"#4ADE80\" stroke=\"none\"/>\n                <line x1=\"8\" y1=\"12\" x2=\"8\" y2=\"56\" stroke=\"#15803D\" stroke-width=\"2\"/>\n                <line x1=\"56\" y1=\"12\" x2=\"56\" y2=\"56\" stroke=\"#15803D\" stroke-width=\"2\"/>\n                <ellipse cx=\"32\" cy=\"56\" rx=\"24\" ry=\"8\" fill=\"#22C55E\" stroke=\"#15803D\" stroke-width=\"2\"/>\n            </g>\n            <text x=\"137\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#15803D\">ทรงกระบอก</text>\n            <g transform=\"translate(200,14)\">\n                <polygon points=\"32,4 8,54 56,54\" fill=\"#FDE047\" stroke=\"#CA8A04\" stroke-width=\"2\"/>\n                <ellipse cx=\"32\" cy=\"54\" rx=\"24\" ry=\"7\" fill=\"#FACC15\" stroke=\"#CA8A04\" stroke-width=\"2\"/>\n            </g>\n            <text x=\"232\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#A16207\">กรวย</text>\n            <circle cx=\"325\" cy=\"44\" r=\"26\" fill=\"#FCA5A5\" stroke=\"#DC2626\" stroke-width=\"2\"/>\n            <ellipse cx=\"325\" cy=\"44\" rx=\"26\" ry=\"9\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"1.5\" stroke-dasharray=\"4 2\"/>\n            <text x=\"325\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#991B1B\">ทรงกลม</text>\n        </svg>",
+      "options": [
+        "ทรงสี่เหลี่ยมมุมฉาก",
+        "ทรงกลม",
+        "กรวย",
+        "ทรงกระบอก"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. ทรงกลมกลิ้งได้แต่ไม่มีหน้าเรียบ, กรวยมีหน้าเรียบวงกลมเพียง 1 หน้า (ที่ฐาน)",
+        "2. ทรงสี่เหลี่ยมมุมฉากมีหน้าเรียบแต่กลิ้งไม่ได้",
+        "3. ทรงกระบอกมีหน้าตัดวงกลม 2 หน้า (ด้านบนและด้านล่าง) และกลิ้งได้เมื่อวางนอน"
+      ],
+      "trap": "ระวังสับสนกับ 'กรวย' ที่มีฐานวงกลมเพียง 1 หน้า และ 'ทรงกลม' ที่ไม่มีหน้าเรียบเลยครับ"
+    },
+    {
+      "id": 56,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Tiktok_Math (1EX-P1-19-REG)",
+      "lessonId": 1,
+      "topic": "การบวกและลบไม่เกิน 100 แบบมีทดและมีกระจาย",
+      "q": "ฟาร์มเก็บไข่ไก่ตอนเช้าได้ 48 ฟอง ตอนบ่ายเก็บได้อีก 37 ฟอง แต่ทำแตกไป 19 ฟอง ฟาร์มจะเหลือไข่ไก่ที่ดีกี่ฟอง?",
+      "svg": "<svg viewBox=\"0 0 380 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"14\" y=\"18\" width=\"94\" height=\"58\" rx=\"10\" fill=\"#FEF9C3\" stroke=\"#CA8A04\" stroke-width=\"2\"/>\n            <text x=\"61\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#854D0E\">เช้า</text>\n            <text x=\"61\" y=\"64\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#854D0E\">48 ฟอง</text>\n            <text x=\"122\" y=\"53\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#16A34A\">+</text>\n            <rect x=\"136\" y=\"18\" width=\"94\" height=\"58\" rx=\"10\" fill=\"#FEF9C3\" stroke=\"#CA8A04\" stroke-width=\"2\"/>\n            <text x=\"183\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#854D0E\">บ่าย</text>\n            <text x=\"183\" y=\"64\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#854D0E\">37 ฟอง</text>\n            <text x=\"245\" y=\"53\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#DC2626\">-</text>\n            <rect x=\"260\" y=\"18\" width=\"104\" height=\"58\" rx=\"10\" fill=\"#FEE2E2\" stroke=\"#DC2626\" stroke-width=\"2\"/>\n            <text x=\"312\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#991B1B\">แตก 19 ฟอง</text>\n            <text x=\"312\" y=\"64\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#DC2626\">เหลือ = ?</text>\n        </svg>",
+      "options": [
+        "56 ฟอง",
+        "85 ฟอง",
+        "66 ฟอง",
+        "76 ฟอง"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. รวมไข่ที่เก็บได้ทั้งหมด (บวกมีทด): 48 + 37 = 85 ฟอง (8+7=15 ใส่ 5 ทด 1)",
+        "2. หักไข่ที่แตกออก (ลบมีกระจาย): 85 - 19 = 66 ฟอง (ยืมหลักสิบ 15-9=6, 7-1=6)"
+      ],
+      "trap": "ระวังตัวลวง 85 ฟอง (ยังไม่ได้ลบไข่ที่แตก) และ 76 ฟอง (ลืมหัก 1 ที่ยืมไปจากหลักสิบของ 85) ครับ!"
+    },
+    {
+      "id": 57,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Tiktok_Math (1EX-P1-22-TIM)",
+      "lessonId": 3,
+      "topic": "นาฬิกาช่วงกลางคืนและเวลาข้ามเที่ยงคืน",
+      "q": "ดูหน้าปัดนาฬิกาในตอนกลางคืน (เข็มสั้นชี้เลข 9 เข็มยาวชี้เลข 12 หรือ 21:00 น.) ถ้าน้อง Alex เข้านอนตอนนี้แล้วนอนหลับเป็นเวลา 10 ชั่วโมง จะตื่นนอนตอนกี่นาฬิกา?",
+      "svg": "<svg viewBox=\"0 0 380 115\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <circle cx=\"95\" cy=\"58\" r=\"46\" fill=\"#0F172A\" stroke=\"#60A5FA\" stroke-width=\"4\"/>\n            <g font-size=\"11\" font-weight=\"bold\" fill=\"#F8FAFC\" text-anchor=\"middle\">\n                <text x=\"95\" y=\"25\">12</text><text x=\"130\" y=\"62\">3</text><text x=\"95\" y=\"98\">6</text><text x=\"60\" y=\"62\">9</text>\n            </g>\n            <line x1=\"95\" y1=\"58\" x2=\"95\" y2=\"29\" stroke=\"#F8FAFC\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n            <line x1=\"95\" y1=\"58\" x2=\"68\" y2=\"58\" stroke=\"#FACC15\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>\n            <circle cx=\"95\" cy=\"58\" r=\"4\" fill=\"#FACC15\"/>\n            <text x=\"255\" y=\"42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#1E3A8A\">เข้านอน: 21:00 น. (3 ทุ่ม)</text>\n            <text x=\"255\" y=\"66\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#16A34A\">+ นอนหลับ 10 ชั่วโมง</text>\n            <text x=\"255\" y=\"90\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#DC2626\">ตื่นนอน = ? (ตอนเช้า)</text>\n        </svg>",
+      "options": [
+        "06:00 น. (6 นาฬิกา)",
+        "07:00 น. (7 นาฬิกา)",
+        "08:00 น. (8 นาฬิกา)",
+        "19:00 น. (1 ทุ่ม)"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. จาก 21:00 น. ไปถึงเที่ยงคืน (24:00 น.) ใช้เวลา 24 - 21 = 3 ชั่วโมง",
+        "2. ยังเหลือเวลานอนอีก 10 - 3 = 7 ชั่วโมงหลังเที่ยงคืน",
+        "3. ดังนั้นจะตื่นนอนเวลา 07:00 น. (7 นาฬิกาตอนเช้า)"
+      ],
+      "trap": "อย่านับนิ้วพลาดเป็น 06:00 น. หรือเอา 9 + 10 = 19 นาฬิกา นะครับ นาฬิกาวนรอบที่เลข 12 หรือ 24:00 น.!"
+    },
+    {
+      "id": 58,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Tiktok_Math (1EX-P1-24-MNY)",
+      "lessonId": 3,
+      "topic": "เงินเหรียญและธนบัตรไทย (รวมเงินและทอน)",
+      "q": "อเล็กซ์มีธนบัตร 20 บาท 1 ใบ เหรียญ 10 บาท 1 เหรียญ และเหรียญ 5 บาท 2 เหรียญ ถ้านำไปซื้อชุดตัวต่อราคา 32 บาท จะเหลือเงินกี่บาท?",
+      "svg": "<svg viewBox=\"0 0 380 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"16\" y=\"20\" width=\"90\" height=\"46\" rx=\"6\" fill=\"#BBF7D0\" stroke=\"#15803D\" stroke-width=\"2.5\"/>\n            <text x=\"61\" y=\"49\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#14532D\">20 บาท</text>\n            <circle cx=\"144\" cy=\"43\" r=\"22\" fill=\"#E2E8F0\" stroke=\"#475569\" stroke-width=\"2.5\"/>\n            <text x=\"144\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0F172A\">10</text>\n            <circle cx=\"198\" cy=\"43\" r=\"18\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/>\n            <text x=\"198\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#854D0E\">5</text>\n            <circle cx=\"242\" cy=\"43\" r=\"18\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/>\n            <text x=\"242\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#854D0E\">5</text>\n            <rect x=\"278\" y=\"18\" width=\"88\" height=\"54\" rx=\"10\" fill=\"#FEE2E2\" stroke=\"#DC2626\" stroke-width=\"2\"/>\n            <text x=\"322\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#991B1B\">ซื้อของ 32 บ.</text>\n            <text x=\"322\" y=\"60\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#DC2626\">เหลือ ? บาท</text>\n        </svg>",
+      "options": [
+        "8 บาท",
+        "3 บาท",
+        "18 บาท",
+        "12 บาท"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. รวมเงินที่มีทั้งหมด: 20 + 10 + 5 + 5 = 40 บาท",
+        "2. ซื้อชุดตัวต่อ 32 บาท จะเหลือเงิน 40 - 32 = 8 บาท"
+      ],
+      "trap": "ระวังนับเหรียญ 5 บาทเพียงเหรียญเดียว (ได้ 35 - 32 = 3 บาท) หรือลบเลขผิดเป็น 12 บาทครับ!"
+    },
+    {
+      "id": 59,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Tiktok_Math (1EX-P1-25-MWP)",
+      "lessonId": 3,
+      "topic": "โจทย์ปัญหาความยาวและการแปลงหน่วย",
+      "q": "ริบบิ้นสีแดงยาว 1 เมตร 20 เซนติเมตร (1 เมตร = 100 เซนติเมตร) ตัดแบ่งไปผูกกล่องของขวัญ 45 เซนติเมตร จะเหลือริบบิ้นยาวกี่เซนติเมตร?",
+      "svg": "<svg viewBox=\"0 0 380 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <text x=\"190\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">ความยาวเดิม: 1 เมตร 20 เซนติเมตร (= 120 ซม.)</text>\n            <rect x=\"20\" y=\"32\" width=\"130\" height=\"36\" rx=\"6\" fill=\"#FCA5A5\" stroke=\"#DC2626\" stroke-width=\"2\"/>\n            <text x=\"85\" y=\"55\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#7F1D1D\">ตัดไปใช้ 45 ซม.</text>\n            <rect x=\"150\" y=\"32\" width=\"210\" height=\"36\" rx=\"6\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/>\n            <text x=\"255\" y=\"55\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#166534\">เหลือ = ? เซนติเมตร</text>\n        </svg>",
+      "options": [
+        "65 เซนติเมตร",
+        "85 เซนติเมตร",
+        "25 เซนติเมตร",
+        "75 เซนติเมตร"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. แปลงหน่วยให้เป็นเซนติเมตรทั้งหมดก่อน: 1 เมตร 20 ซม. = 100 + 20 = 120 ซม.",
+        "2. ตัดไปใช้ 45 ซม. เหลือริบบิ้น 120 - 45 = 75 เซนติเมตร"
+      ],
+      "trap": "ห้ามเอา 45 - 20 = 25 โดยลืมเปลี่ยน 1 เมตรเป็น 100 เซนติเมตร และระวังลบยืมหลักสิบผิดเป็น 85 นะครับ!"
+    },
+    {
+      "id": 60,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Tiktok_Math (1EX-P1-20-MAS)",
+      "lessonId": 1,
+      "topic": "บวกลบระคน 3 จำนวนในตารางคะแนน",
+      "q": "ในการแข่งขันเกมคณิตศาสตร์ 3 รอบ อเล็กซ์ได้คะแนนรวม 45 คะแนน (ดูตาราง) รอบที่ 3 อเล็กซ์ทำได้กี่คะแนน?",
+      "svg": "<svg viewBox=\"0 0 380 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"20\" y=\"14\" width=\"340\" height=\"68\" rx=\"8\" fill=\"white\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <line x1=\"20\" y1=\"44\" x2=\"360\" y2=\"44\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n            <line x1=\"105\" y1=\"14\" x2=\"105\" y2=\"82\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n            <line x1=\"190\" y1=\"14\" x2=\"190\" y2=\"82\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n            <line x1=\"275\" y1=\"14\" x2=\"275\" y2=\"82\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n            <g font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1E40AF\">\n                <text x=\"62\" y=\"34\">รอบที่ 1</text><text x=\"147\" y=\"34\">รอบที่ 2</text><text x=\"232\" y=\"34\">รอบที่ 3</text><text x=\"317\" y=\"34\" fill=\"#16A34A\">รวม</text>\n            </g>\n            <g font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0F172A\">\n                <text x=\"62\" y=\"68\">18</text><text x=\"147\" y=\"68\">14</text><text x=\"232\" y=\"68\" fill=\"#DC2626\">?</text><text x=\"317\" y=\"68\" fill=\"#166534\">45</text>\n            </g>\n        </svg>",
+      "options": [
+        "14 คะแนน",
+        "32 คะแนน",
+        "13 คะแนน",
+        "23 คะแนน"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. รวมคะแนนรอบที่ 1 และรอบที่ 2 ก่อน: 18 + 14 = 32 คะแนน",
+        "2. นำคะแนนรวมทั้งหมดลบออก: 45 - 32 = 13 คะแนน"
+      ],
+      "trap": "ตัวลวง 32 คะแนนคือผลรวมของ 2 รอบแรกเท่านั้น ยังไม่ใช่คะแนนรอบที่ 3 ครับ!"
+    },
+    {
+      "id": 61,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Asmopss_Asmo (Alex_Math_G1_day2.html)",
+      "lessonId": 1,
+      "topic": "การเติมเครื่องหมาย + และ - ให้สมการเป็นจริง",
+      "q": "ต้องเติมเครื่องหมาย `+` หรือ `-` ลงในวงกลมทั้งสองตามลำดับ เพื่อให้ประโยคสัญลักษณ์เป็นจริง: 15 ○ 6 ○ 4 = 13",
+      "svg": "<svg viewBox=\"0 0 380 85\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"22\" y=\"20\" width=\"50\" height=\"44\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <text x=\"47\" y=\"49\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#1E40AF\">15</text>\n            <circle cx=\"98\" cy=\"42\" r=\"18\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/>\n            <text x=\"98\" y=\"48\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#854D0E\">?</text>\n            <rect x=\"124\" y=\"20\" width=\"46\" height=\"44\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <text x=\"147\" y=\"49\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#1E40AF\">6</text>\n            <circle cx=\"196\" cy=\"42\" r=\"18\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/>\n            <text x=\"196\" y=\"48\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#854D0E\">?</text>\n            <rect x=\"222\" y=\"20\" width=\"46\" height=\"44\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <text x=\"245\" y=\"49\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#1E40AF\">4</text>\n            <text x=\"288\" y=\"50\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#16A34A\">=</text>\n            <rect x=\"308\" y=\"20\" width=\"52\" height=\"44\" rx=\"8\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2.5\"/>\n            <text x=\"334\" y=\"49\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#166534\">13</text>\n        </svg>",
+      "options": [
+        "+ และ -",
+        "- และ +",
+        "+ และ +",
+        "- และ -"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. ทดลองเติม - และ + จากซ้ายไปขวา: 15 - 6 = 9, แล้ว 9 + 4 = 13 (ถูกต้อง!)",
+        "2. ตรวจตัวเลือกอื่น: 15 + 6 - 4 = 17, 15 + 6 + 4 = 25, 15 - 6 - 4 = 5"
+      ],
+      "trap": "ต้องคำนวณจากซ้ายไปขวาตามลำดับ และตรวจผลลัพธ์ขั้นสุดท้ายให้ตรงกับ 13 ครับ"
+    },
+    {
+      "id": 62,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Tiktok_Math (1EX-P1-26-SMD)",
+      "lessonId": 1,
+      "topic": "Bar Model เปรียบเทียบ 3 คน",
+      "q": "ต้นกล้ามีสติกเกอร์ 14 ดวง น้ำใสมีน้อยกว่าต้นกล้า 5 ดวง และภูผามีมากกว่าน้ำใส 7 ดวง ภูผามีสติกเกอร์กี่ดวง?",
+      "svg": "<svg viewBox=\"0 0 380 110\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <text x=\"14\" y=\"30\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">ต้นกล้า:</text>\n            <rect x=\"74\" y=\"14\" width=\"180\" height=\"24\" rx=\"5\" fill=\"#93C5FD\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <text x=\"164\" y=\"31\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E3A8A\">14 ดวง</text>\n            <text x=\"14\" y=\"64\" font-size=\"12\" font-weight=\"bold\" fill=\"#B45309\">น้ำใส:</text>\n            <rect x=\"74\" y=\"48\" width=\"116\" height=\"24\" rx=\"5\" fill=\"#FDE047\" stroke=\"#CA8A04\" stroke-width=\"2\"/>\n            <text x=\"132\" y=\"65\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#854D0E\">น้อยกว่าต้นกล้า 5</text>\n            <text x=\"14\" y=\"98\" font-size=\"12\" font-weight=\"bold\" fill=\"#047857\">ภูผา:</text>\n            <rect x=\"74\" y=\"82\" width=\"116\" height=\"24\" rx=\"5\" fill=\"#A7F3D0\" stroke=\"#059669\" stroke-width=\"2\"/>\n            <rect x=\"190\" y=\"82\" width=\"90\" height=\"24\" rx=\"5\" fill=\"#4ADE80\" stroke=\"#16A34A\" stroke-width=\"2\"/>\n            <text x=\"235\" y=\"99\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#14532D\">+ 7 ดวง</text>\n            <text x=\"325\" y=\"99\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">ภูผา = ?</text>\n        </svg>",
+      "options": [
+        "16 ดวง",
+        "9 ดวง",
+        "21 ดวง",
+        "12 ดวง"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. หาจำนวนสติกเกอร์ของน้ำใสก่อน: 14 - 5 = 9 ดวง",
+        "2. ภูผามีมากกว่าน้ำใส 7 ดวง: 9 + 7 = 16 ดวง"
+      ],
+      "trap": "ระวังเอา 14 + 7 = 21 ดวง เพราะภูผามีมากกว่า 'น้ำใส' ไม่ใช่มากกว่า 'ต้นกล้า' นะครับ!"
+    },
+    {
+      "id": 63,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Tiktok_Math (1EX-P1-23-CAL)",
+      "lessonId": 3,
+      "topic": "ปฏิทินและการนับวัน (รวมวันแรกและวันสุดท้าย)",
+      "q": "ค่ายวิทยาศาสตร์จัดขึ้นตั้งแต่วันที่ 12 ถึงวันที่ 16 พฤษภาคม (รวมทั้งวันแรกและวันสุดท้าย) ค่ายนี้จัดทั้งหมดกี่วัน?",
+      "svg": "<svg viewBox=\"0 0 380 85\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"14\" y=\"20\" width=\"46\" height=\"46\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#94A3B8\" stroke-width=\"1.5\"/>\n            <text x=\"37\" y=\"49\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#64748B\">11</text>\n            <g fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2.5\">\n                <rect x=\"66\" y=\"20\" width=\"46\" height=\"46\" rx=\"8\"/><rect x=\"118\" y=\"20\" width=\"46\" height=\"46\" rx=\"8\"/>\n                <rect x=\"170\" y=\"20\" width=\"46\" height=\"46\" rx=\"8\"/><rect x=\"222\" y=\"20\" width=\"46\" height=\"46\" rx=\"8\"/>\n                <rect x=\"274\" y=\"20\" width=\"46\" height=\"46\" rx=\"8\"/>\n            </g>\n            <g font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#166534\">\n                <text x=\"89\" y=\"49\">12</text><text x=\"141\" y=\"49\">13</text><text x=\"193\" y=\"49\">14</text>\n                <text x=\"245\" y=\"49\">15</text><text x=\"297\" y=\"49\">16</text>\n            </g>\n            <rect x=\"326\" y=\"20\" width=\"44\" height=\"46\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#94A3B8\" stroke-width=\"1.5\"/>\n            <text x=\"348\" y=\"49\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#64748B\">17</text>\n        </svg>",
+      "options": [
+        "3 วัน",
+        "4 วัน",
+        "6 วัน",
+        "5 วัน"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. นับวันที่เข้าค่ายทีละวัน: วันที่ 12, 13, 14, 15, 16",
+        "2. หรือใช้สูตรนับรวมหัว-ท้าย: (16 - 12) + 1 = 5 วัน"
+      ],
+      "trap": "กับดักคลาสสิก! เด็กส่วนใหญ่เอา 16 - 12 = 4 วัน แต่นั่นลืมนับวันแรก (วันที่ 12) เข้าไปด้วยครับ!"
+    },
+    {
+      "id": 64,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-29-ARR)",
+      "lessonId": 2,
+      "topic": "การจัดเรียงบัตรตัวเลข 3 หลัก (Permutation)",
+      "q": "มีบัตรตัวเลข 3 ใบคือ 2, 5, 8 ถ้านำมาเรียงเป็น 'จำนวนสามหลัก' โดยใช้บัตรไม่ซ้ำกัน จะสร้างจำนวนที่แตกต่างกันได้ทั้งหมดกี่จำนวน?",
+      "svg": "<svg viewBox=\"0 0 380 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"20\" y=\"22\" width=\"44\" height=\"54\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/>\n            <text x=\"42\" y=\"57\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#1E40AF\">2</text>\n            <rect x=\"74\" y=\"22\" width=\"44\" height=\"54\" rx=\"8\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2.5\"/>\n            <text x=\"96\" y=\"57\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#166534\">5</text>\n            <rect x=\"128\" y=\"22\" width=\"44\" height=\"54\" rx=\"8\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/>\n            <text x=\"150\" y=\"57\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#854D0E\">8</text>\n            <text x=\"200\" y=\"56\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#64748B\">➔</text>\n            <rect x=\"225\" y=\"18\" width=\"136\" height=\"62\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"2\"/>\n            <text x=\"293\" y=\"44\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#334155\">[ ? ] [ ? ] [ ? ]</text>\n            <text x=\"293\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">เรียงได้กี่จำนวน?</text>\n        </svg>",
+      "options": [
+        "4 จำนวน",
+        "3 จำนวน",
+        "6 จำนวน",
+        "9 จำนวน"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. ขึ้นต้นด้วย 2 ได้ 2 แบบ: 258, 285",
+        "2. ขึ้นต้นด้วย 5 ได้ 2 แบบ: 528, 582",
+        "3. ขึ้นต้นด้วย 8 ได้ 2 แบบ: 825, 852",
+        "4. รวมทั้งหมด = 2 + 2 + 2 = 6 จำนวน"
+      ],
+      "trap": "การสลับลำดับบัตรใบเดิมถือเป็นจำนวนใหม่ (เช่น 258 ต่างจาก 285) อย่าลืมสลับตัวเลขสองหลักท้ายด้วยนะครับ!"
+    },
+    {
+      "id": 65,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-31-MSS)",
+      "lessonId": 5,
+      "topic": "ปริศนา Sudoku 4×4",
+      "q": "ในตาราง Sudoku 4×4 นี้ แต่ละแถว แนวตั้ง และกรอบสี่เหลี่ยม 2×2 ต้องมีเลข 1, 2, 3, 4 ไม่ซ้ำกัน เลขในช่องสีเหลือง (?) คือเลขใด?",
+      "svg": "<svg viewBox=\"0 0 360 132\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <g transform=\"translate(116,8)\">\n                <rect x=\"0\" y=\"0\" width=\"128\" height=\"112\" fill=\"#EFF6FF\" stroke=\"#1E3A8A\" stroke-width=\"3\"/>\n                <rect x=\"64\" y=\"56\" width=\"32\" height=\"28\" fill=\"#FEF08A\"/>\n                <g stroke=\"#94A3B8\" stroke-width=\"1\">\n                    <line x1=\"32\" y1=\"0\" x2=\"32\" y2=\"112\"/><line x1=\"96\" y1=\"0\" x2=\"96\" y2=\"112\"/>\n                    <line x1=\"0\" y1=\"28\" x2=\"128\" y2=\"28\"/><line x1=\"0\" y1=\"84\" x2=\"128\" y2=\"84\"/>\n                </g>\n                <line x1=\"64\" y1=\"0\" x2=\"64\" y2=\"112\" stroke=\"#1E3A8A\" stroke-width=\"2.5\"/>\n                <line x1=\"0\" y1=\"56\" x2=\"128\" y2=\"56\" stroke=\"#1E3A8A\" stroke-width=\"2.5\"/>\n                <g font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1E293B\">\n                    <text x=\"16\" y=\"20\">1</text><text x=\"48\" y=\"20\">2</text><text x=\"80\" y=\"20\">3</text><text x=\"112\" y=\"20\">4</text>\n                    <text x=\"16\" y=\"48\">3</text><text x=\"48\" y=\"48\">4</text><text x=\"80\" y=\"48\">1</text><text x=\"112\" y=\"48\">2</text>\n                    <text x=\"16\" y=\"76\">2</text><text x=\"48\" y=\"76\">1</text><text x=\"80\" y=\"76\" fill=\"#B45309\">?</text><text x=\"112\" y=\"76\">3</text>\n                    <text x=\"16\" y=\"104\">4</text><text x=\"48\" y=\"104\">3</text><text x=\"80\" y=\"104\">2</text><text x=\"112\" y=\"104\">1</text>\n                </g>\n            </g>\n        </svg>",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. ดูแถวแนวนอนที่ 3: มีเลข 2, 1, ?, 3 ขาดเลข 4",
+        "2. ตรวจเช็กแนวตั้งที่ 3 (มี 3, 1, ?, 2) และกรอบ 2×2 ขวาล่าง (มี ?, 3, 2, 1) ทุกทางขาดเลข 4 ตรงกันเป๊ะ!"
+      ],
+      "trap": "ตรวจให้ครบทั้ง 3 กฎของ Sudoku: แนวนอน แนวตั้ง และกรอบย่อย 2×2 ต้องไม่มีเลขซ้ำเลยครับ"
+    },
+    {
+      "id": 66,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-46-DIG)",
+      "lessonId": 1,
+      "topic": "ปริศนาเลขโดดมากที่สุดและน้อยที่สุด (กับดักเลข 0)",
+      "q": "มีบัตรตัวเลข 3 ใบคือ 0, 4, 7 ถ้านำบัตร 2 ใบมาสร้างเป็นจำนวนสองหลักที่ 'มากที่สุด' และ 'น้อยที่สุด' (ห้ามใช้เลข 0 นำหน้า) ผลต่างของสองจำนวนนี้เป็นเท่าไร?",
+      "svg": "<svg viewBox=\"0 0 380 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"20\" y=\"20\" width=\"42\" height=\"52\" rx=\"8\" fill=\"#FEE2E2\" stroke=\"#DC2626\" stroke-width=\"2\"/>\n            <text x=\"41\" y=\"53\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#991B1B\">0</text>\n            <rect x=\"70\" y=\"20\" width=\"42\" height=\"52\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <text x=\"91\" y=\"53\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#1E40AF\">4</text>\n            <rect x=\"120\" y=\"20\" width=\"42\" height=\"52\" rx=\"8\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/>\n            <text x=\"141\" y=\"53\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#166534\">7</text>\n            <text x=\"275\" y=\"42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#1E40AF\">มากที่สุด - น้อยที่สุด</text>\n            <text x=\"275\" y=\"66\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#DC2626\">(ห้าม 0 นำหน้า) = ?</text>\n        </svg>",
+      "options": [
+        "34",
+        "27",
+        "70",
+        "30"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. จำนวนสองหลักที่มากที่สุดจาก {0, 4, 7} คือ 74",
+        "2. จำนวนสองหลักที่น้อยที่สุด (ห้าม 0 นำหน้า จึงใช้ 4 เป็นหลักสิบ แล้วใช้ 0 เป็นหลักหน่วย) คือ 40",
+        "3. ผลต่าง = 74 - 40 = 34"
+      ],
+      "trap": "กับดัก 2 ชั้น! ห้ามสร้าง 04 (ไม่ใช่เลขสองหลักจริง) และอย่าลืมใช้เลข 0 ในหลักหน่วยเพื่อทำให้น้อยสุดเป็น 40 ไม่ใช่ 47!"
+    },
+    {
+      "id": 67,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-48-GAM)",
+      "lessonId": 5,
+      "topic": "เกมกลยุทธ์หยิบเหรียญ (Winning Strategy)",
+      "q": "มีเหรียญบนโต๊ะ 7 เหรียญ อเล็กซ์กับมีนาผลัดกันหยิบคนละ 1 หรือ 2 เหรียญ ใครหยิบเหรียญสุดท้ายได้เป็นผู้ชนะ ถ้าอเล็กซ์เริ่มก่อน ควรหยิบกี่เหรียญในตาแรกเพื่อให้ 'ชนะแน่นอน'?",
+      "svg": "<svg viewBox=\"0 0 380 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <g fill=\"#FACC15\" stroke=\"#B45309\" stroke-width=\"2\">\n                <circle cx=\"44\" cy=\"40\" r=\"16\"/><circle cx=\"92\" cy=\"40\" r=\"16\"/><circle cx=\"140\" cy=\"40\" r=\"16\"/>\n                <circle cx=\"188\" cy=\"40\" r=\"16\"/><circle cx=\"236\" cy=\"40\" r=\"16\"/><circle cx=\"284\" cy=\"40\" r=\"16\"/>\n                <circle cx=\"332\" cy=\"40\" r=\"16\"/>\n            </g>\n            <g font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#78350F\">\n                <text x=\"44\" y=\"45\">1</text><text x=\"92\" y=\"45\">2</text><text x=\"140\" y=\"45\">3</text>\n                <text x=\"188\" y=\"45\">4</text><text x=\"236\" y=\"45\">5</text><text x=\"284\" y=\"45\">6</text>\n                <text x=\"332\" y=\"45\">7</text>\n            </g>\n            <text x=\"190\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563EB\">จุดปลอดภัย: ทำให้เหลือ 6 หรือ 3 เหรียญในตาของอีกฝ่าย!</text>\n        </svg>",
+      "options": [
+        "ใครเริ่มก่อนก็แพ้เสมอ",
+        "หยิบ 2 เหรียญ",
+        "หยิบ 3 เหรียญ",
+        "หยิบ 1 เหรียญ"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. คิดย้อนกลับ: ถ้าส่งต่อให้อีกฝ่ายเหลือ 3 เหรียญ เราจะชนะแน่นอน (อีกฝ่ายหยิบ 1 เราหยิบ 2, อีกฝ่ายหยิบ 2 เราหยิบ 1)",
+        "2. จุดปลอดภัยถัดขึ้นมาคือ 6 เหรียญ (เพื่อบังคับให้ลงมาเหลือ 3 เหรียญในรอบถัดไป)",
+        "3. จาก 7 เหรียญ อเล็กซ์ต้องหยิบ 1 เหรียญเพื่อทิ้งไว้ 6 เหรียญ แล้วเล่นจับคู่บวก 3 กับมีนาจนชนะ!"
+      ],
+      "trap": "ถ้าอเล็กซ์เผลอหยิบ 2 เหรียญ จะเหลือ 5 เหรียญ ซึ่งมีนาสามารถหยิบ 2 เหรียญให้เหลือ 3 และชนะอเล็กซ์แทน!"
+    },
+    {
+      "id": 68,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-50-SCI2) • วิทย์พลังสิบ",
+      "lessonId": 3,
+      "topic": "วิทย์-คณิตบูรณาการ: กราฟความยาวเงาและเวลา",
+      "q": "ในกิจกรรมวิทย์พลังสิบ น้อง Alex วัดเงาเสาธง (ดูกราฟแท่ง): เวลา 08:00 น. เงายาว 40 ซม., เวลา 10:00 น. เงายาว 20 ซม., และเวลา 12:00 น. เงายาว 2 ซม. จาก 08:00 น. ถึง 12:00 น. เงาสั้นลงทั้งหมดกี่เซนติเมตร?",
+      "svg": "<svg viewBox=\"0 0 380 110\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <line x1=\"40\" y1=\"84\" x2=\"340\" y2=\"84\" stroke=\"#475569\" stroke-width=\"2\"/>\n            <rect x=\"70\" y=\"20\" width=\"54\" height=\"64\" rx=\"4\" fill=\"#3B82F6\"/>\n            <text x=\"97\" y=\"15\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">40 ซม.</text>\n            <text x=\"97\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">08:00 น.</text>\n            <rect x=\"165\" y=\"52\" width=\"54\" height=\"32\" rx=\"4\" fill=\"#10B981\"/>\n            <text x=\"192\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#047857\">20 ซม.</text>\n            <text x=\"192\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">10:00 น.</text>\n            <rect x=\"260\" y=\"79\" width=\"54\" height=\"5\" rx=\"2\" fill=\"#F59E0B\"/>\n            <text x=\"287\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#B45309\">2 ซม.</text>\n            <text x=\"287\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">12:00 น.</text>\n        </svg>",
+      "options": [
+        "18 ซม.",
+        "20 ซม.",
+        "38 ซม.",
+        "22 ซม."
+      ],
+      "answer": 2,
+      "steps": [
+        "1. อ่านค่าจากกราฟตามเวลาที่โจทย์ถาม: เวลา 08:00 น. เงายาว 40 ซม. และเวลา 12:00 น. เงายาว 2 ซม.",
+        "2. หาความยาวที่ลดลง: 40 - 2 = 38 เซนติเมตร"
+      ],
+      "trap": "ระวังสับสนเอาช่วง 08:00–10:00 (40 - 20 = 20) หรือ 10:00–12:00 (20 - 2 = 18) มาตอบ โจทย์ถามตั้งแต่ 08:00 ถึง 12:00 ครับ!"
+    },
+    {
+      "id": 69,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-41-MPT)",
+      "lessonId": 2,
+      "topic": "แบบรูปตัวเลขสองมิติ (คู่อันดับ)",
+      "q": "สังเกตแบบรูปคู่อันดับ: (1, 10), (2, 20), (3, 30), (?, ?) คู่ถัดไปที่ถูกต้องคือข้อใด?",
+      "svg": "<svg viewBox=\"0 0 380 90\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"14\" y=\"24\" width=\"76\" height=\"42\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <text x=\"52\" y=\"51\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1E40AF\">(1, 10)</text>\n            <rect x=\"104\" y=\"24\" width=\"76\" height=\"42\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <text x=\"142\" y=\"51\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1E40AF\">(2, 20)</text>\n            <rect x=\"194\" y=\"24\" width=\"76\" height=\"42\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <text x=\"232\" y=\"51\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1E40AF\">(3, 30)</text>\n            <rect x=\"284\" y=\"24\" width=\"82\" height=\"42\" rx=\"8\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/>\n            <text x=\"325\" y=\"51\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#854D0E\">(?, ?)</text>\n        </svg>",
+      "options": [
+        "(4, 35)",
+        "(4, 40)",
+        "(5, 40)",
+        "(3, 40)"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. สังเกตตัวเลขตัวหน้า: 1, 2, 3 (เพิ่มขึ้นทีละ 1) → ตัวถัดไปคือ 4",
+        "2. สังเกตตัวเลขตัวหลัง: 10, 20, 30 (เพิ่มขึ้นทีละ 10) → ตัวถัดไปคือ 40",
+        "3. ดังนั้นคู่อันดับถัดไปคือ (4, 40)"
+      ],
+      "trap": "แยกคิดกฎของตัวหน้ากับตัวหลังทีละตัว จะไม่สับสนระหว่างเพิ่มทีละ 1 กับทีละ 10 ครับ!"
+    },
+    {
+      "id": 70,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-35-GCT)",
+      "lessonId": 4,
+      "topic": "การนับรูปสี่เหลี่ยมจัตุรัสซ้อนทับในตาราง 2×2",
+      "q": "จากภาพตารางสี่เหลี่ยมจัตุรัสขนาด 2×2 ที่แบ่งเป็นช่องเล็กเท่า ๆ กัน 4 ช่อง จะนับ 'รูปสี่เหลี่ยมจัตุรัส' ขนาดต่าง ๆ ได้ทั้งหมดกี่รูป?",
+      "svg": "<svg viewBox=\"0 0 360 115\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"135\" y=\"12\" width=\"90\" height=\"90\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"3\"/>\n            <line x1=\"180\" y1=\"12\" x2=\"180\" y2=\"102\" stroke=\"#2563EB\" stroke-width=\"2.5\"/>\n            <line x1=\"135\" y1=\"57\" x2=\"225\" y2=\"57\" stroke=\"#2563EB\" stroke-width=\"2.5\"/>\n            <g font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1D4ED8\">\n                <text x=\"157\" y=\"40\">1</text><text x=\"202\" y=\"40\">2</text>\n                <text x=\"157\" y=\"85\">3</text><text x=\"202\" y=\"85\">4</text>\n            </g>\n            <text x=\"295\" y=\"62\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">จัตุรัส = ? รูป</text>\n        </svg>",
+      "options": [
+        "5 รูป",
+        "4 รูป",
+        "6 รูป",
+        "9 รูป"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. นับสี่เหลี่ยมจัตุรัสขนาด 1×1 (ช่องเล็ก): มี 4 รูป (ช่อง 1, 2, 3, 4)",
+        "2. นับสี่เหลี่ยมจัตุรัสขนาด 2×2 (รูปใหญ่คลุมทั้ง 4 ช่อง): มี 1 รูป",
+        "3. รวมทั้งหมด = 4 + 1 = 5 รูป (หมายเหตุ: ช่องคู่ 1+2 เป็นสี่เหลี่ยมผืนผ้า ไม่ใช่จัตุรัส)"
+      ],
+      "trap": "ระวัง 2 กับดัก! ตอบ 4 คือลืมนับรูปใหญ่ 2×2 และตอบ 9 คือเผลอนับสี่เหลี่ยมผืนผ้าเข้ามาด้วยครับ"
+    },
+    {
+      "id": 71,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "Kangaroo Math P1–2 (Bilingual)",
+      "lessonId": 4,
+      "topic": "Kangaroo Math: Paper Folding & Two Holes",
+      "q": "A square paper is folded in half once, and 2 round holes are punched away from the fold line as shown. When unfolded, how many holes will the paper have?\n(พับกระดาษสี่เหลี่ยมจัตุรัสครึ่งหนึ่ง 1 ครั้ง แล้วเจาะรูกลม 2 รูห่างจากรอยพับดังภาพ เมื่อคลี่กระดาษออกจะมีรูทั้งหมดกี่รู?)",
+      "svg": "<svg viewBox=\"0 0 380 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"45\" y=\"14\" width=\"76\" height=\"76\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/>\n            <line x1=\"45\" y1=\"14\" x2=\"45\" y2=\"90\" stroke=\"#DC2626\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/>\n            <circle cx=\"88\" cy=\"36\" r=\"9\" fill=\"white\" stroke=\"#DC2626\" stroke-width=\"2\"/>\n            <circle cx=\"88\" cy=\"68\" r=\"9\" fill=\"white\" stroke=\"#DC2626\" stroke-width=\"2\"/>\n            <text x=\"83\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#DC2626\">รอยพับซ้าย</text>\n            <text x=\"168\" y=\"58\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#64748B\">➔ คลี่ออก</text>\n            <rect x=\"218\" y=\"14\" width=\"136\" height=\"76\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2.5\"/>\n            <line x1=\"286\" y1=\"14\" x2=\"286\" y2=\"90\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n            <text x=\"286\" y=\"58\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"bold\" fill=\"#1E40AF\">? รู</text>\n        </svg>",
+      "options": [
+        "6 holes (6 รู)",
+        "2 holes (2 รู)",
+        "3 holes (3 รู)",
+        "4 holes (4 รู)"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. พับกระดาษครึ่งหนึ่ง 1 ครั้ง ทำให้กระดาษซ้อนกันอยู่ 2 ชั้น",
+        "2. เจาะรู 2 รูห่างจากรอยพับ (ไม่ติดรอยพับ) ทะลุทั้ง 2 ชั้น",
+        "3. เมื่อคลี่ออก รอยพับเหมือนกระจกเงา จะได้รูฝั่งซ้าย 2 รู และฝั่งขวา 2 รู รวมเป็น 2 + 2 = 4 รู!"
+      ],
+      "trap": "จำให้ดี: ถ้ารูอยู่ห่างจากรอยพับ จำนวนรูจะคูณ 2 แต่ถ้าตัดติดรอยพับ (ข้อ 34) จะคลี่รวมเป็นรูเดียวครับ!"
+    },
+    {
+      "id": 72,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "ASMO / TMC Primary 1 (Bilingual)",
+      "lessonId": 5,
+      "topic": "ASMO/TMC: Symbol Sum Grid 2×2",
+      "q": "In this 2×2 grid, each symbol stands for a number. Row 1: ★ + ★ = 12. Column 1: ★ + ♥ = 10. Row 2: ♥ + ◆ = 9. What is ★ + ◆?\n(ในตาราง 2×2 แถวบน ★ + ★ = 12, หลักซ้าย ★ + ♥ = 10, แถวล่าง ♥ + ◆ = 9 จงหาค่าของ ★ + ◆)",
+      "svg": "<svg viewBox=\"0 0 360 118\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"75\" y=\"10\" width=\"120\" height=\"80\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2.5\"/>\n            <line x1=\"135\" y1=\"10\" x2=\"135\" y2=\"90\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <line x1=\"75\" y1=\"50\" x2=\"195\" y2=\"50\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <g font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\">\n                <text x=\"105\" y=\"38\" fill=\"#EAB308\">★</text><text x=\"165\" y=\"38\" fill=\"#EAB308\">★</text>\n                <text x=\"105\" y=\"78\" fill=\"#EF4444\">♥</text><text x=\"165\" y=\"78\" fill=\"#10B981\">◆</text>\n            </g>\n            <text x=\"235\" y=\"38\" font-size=\"16\" font-weight=\"bold\" fill=\"#1E40AF\">= 12</text>\n            <text x=\"235\" y=\"78\" font-size=\"16\" font-weight=\"bold\" fill=\"#1E40AF\">= 9</text>\n            <text x=\"105\" y=\"110\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#DC2626\">รวม = 10</text>\n            <text x=\"310\" y=\"58\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#7C3AED\">★ + ◆ = ?</text>\n        </svg>",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "15"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. แถวบน: ★ + ★ = 12 → ดังนั้น ★ = 6",
+        "2. หลักซ้าย: 6 + ♥ = 10 → ดังนั้น ♥ = 4",
+        "3. แถวล่าง: 4 + ◆ = 9 → ดังนั้น ◆ = 5",
+        "4. คำตอบที่ถาม: ★ + ◆ = 6 + 5 = 11"
+      ],
+      "trap": "ระวังตอบผลบวกที่มีอยู่แล้ว (10 หรือ 9) หรือบวกทั้ง 3 สัญลักษณ์ (6+4+5=15) เช็กตัวที่โจทย์ถามให้แม่นครับ!"
+    },
+    {
+      "id": 73,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "สสวท. / TEDET ป.1–2",
+      "lessonId": 2,
+      "topic": "สสวท./TEDET: ตรรกะตำแหน่งที่นั่ง 4 คน",
+      "q": "เด็ก 4 คน (เอ, บี, ซี, ดี) นั่งเรียงหน้ากระดานจากซ้ายไปขวา: (1) บีนั่งอยู่ขวาสุด (2) ดีไม่ได้นั่งซ้ายสุด (3) ดีนั่งติดกับด้านซ้ายของเอ ถามว่าใครนั่งอยู่ที่ 'ตำแหน่งที่ 3 จากซ้าย'?",
+      "svg": "<svg viewBox=\"0 0 380 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"20\" y=\"20\" width=\"76\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#64748B\" stroke-width=\"2\"/>\n            <text x=\"58\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">ที่ 1 (ซ้ายสุด)</text>\n            <text x=\"58\" y=\"62\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#64748B\">?</text>\n            <rect x=\"108\" y=\"20\" width=\"76\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#64748B\" stroke-width=\"2\"/>\n            <text x=\"146\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">ที่ 2</text>\n            <text x=\"146\" y=\"62\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#64748B\">?</text>\n            <rect x=\"196\" y=\"20\" width=\"76\" height=\"52\" rx=\"8\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/>\n            <text x=\"234\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#854D0E\">ที่ 3 (ถาม)</text>\n            <text x=\"234\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#B45309\">?</text>\n            <rect x=\"284\" y=\"20\" width=\"76\" height=\"52\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <text x=\"322\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">ที่ 4 (ขวาสุด)</text>\n            <text x=\"322\" y=\"62\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#1E3A8A\">บี</text>\n        </svg>",
+      "options": [
+        "ดี",
+        "เอ",
+        "ซี",
+        "บี"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. บีนั่งขวาสุด (ที่ 4) → เหลือที่ 1, 2, 3",
+        "2. ดีนั่งติดด้านซ้ายของเอ แปลว่าต้องนั่งคู่กันเป็น [ดี][เอ] ในที่ว่าง 1-2 หรือ 2-3",
+        "3. แต่เงื่อนไข (2) บอกว่าดีไม่ได้นั่งซ้ายสุด (ที่ 1) ดังนั้นคู่ [ดี][เอ] ต้องอยู่ที่ 2 และ 3",
+        "4. ลำดับจากซ้ายไปขวาคือ [ซี][ดี][เอ][บี] → ตำแหน่งที่ 3 คือ 'เอ'"
+      ],
+      "trap": "อ่านคำว่า 'ดีนั่งติดกับด้านซ้ายของเอ' ให้ดี แปลว่าดีอยู่ซ้าย เออยู่ขวา ไม่ใช่เออยู่ซ้ายนะครับ!"
+    },
+    {
+      "id": 74,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "ASMOPSS / สสวท. Primary 1 (Bilingual)",
+      "lessonId": 5,
+      "topic": "ASMOPSS: Worst-Case Pigeonhole 3 Colors",
+      "q": "A box has 4 red balls, 3 blue balls, and 2 yellow balls. Without looking, at least how many balls must Alex pick to be SURE of getting 2 balls of the SAME color?\n(ในกล่องมีลูกบอลแดง 4 ลูก น้ำเงิน 3 ลูก เหลือง 2 ลูก ถ้าหลับตาหยิบ ต้องหยิบอย่างน้อยกี่ลูกจึงจะได้สีเดียวกัน 2 ลูกแน่นอน?)",
+      "svg": "<svg viewBox=\"0 0 380 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"20\" y=\"14\" width=\"210\" height=\"68\" rx=\"12\" fill=\"#334155\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n            <text x=\"125\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#F8FAFC\">กล่องทึบ (มี 3 สี)</text>\n            <g fill=\"#EF4444\"><circle cx=\"48\" cy=\"58\" r=\"9\"/><circle cx=\"70\" cy=\"58\" r=\"9\"/><circle cx=\"92\" cy=\"58\" r=\"9\"/><circle cx=\"114\" cy=\"58\" r=\"9\"/></g>\n            <g fill=\"#3B82F6\"><circle cx=\"140\" cy=\"58\" r=\"9\"/><circle cx=\"162\" cy=\"58\" r=\"9\"/><circle cx=\"184\" cy=\"58\" r=\"9\"/></g>\n            <g fill=\"#FACC15\"><circle cx=\"208\" cy=\"58\" r=\"9\"/><circle cx=\"208\" cy=\"38\" r=\"8\"/></g>\n            <text x=\"305\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">แดง 4 • น้ำเงิน 3</text>\n            <text x=\"305\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">เหลือง 2</text>\n            <text x=\"305\" y=\"74\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">สีซ้ำ = อย่างน้อย ? ลูก</text>\n        </svg>",
+      "options": [
+        "4 balls (4 ลูก)",
+        "3 balls (3 ลูก)",
+        "2 balls (2 ลูก)",
+        "5 balls (5 ลูก)"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. คิดกรณีโชคร้ายที่สุด (Worst-Case): หยิบ 3 ลูกแรกได้คนละสีหมดเลย (แดง 1 + น้ำเงิน 1 + เหลือง 1)",
+        "2. พอหยิบลูกที่ 4 ไม่ว่าจะได้สีแดง น้ำเงิน หรือเหลือง ก็จะซ้ำกับ 1 ใน 3 สีที่หยิบมาก่อนหน้าแน่นอน!",
+        "3. ดังนั้นคำตอบคือ 4 ลูก (จำนวนสี 3 + 1 = 4)"
+      ],
+      "trap": "ห้ามตอบ 3 ลูก! เพราะการหยิบ 3 ลูกอาจได้ แดง-น้ำเงิน-เหลือง อย่างละ 1 ลูก ยังไม่ซ้ำสีกันครับ"
+    },
+    {
+      "id": 75,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "วิทย์พลังสิบระดับประเทศ (Bilingual STEM)",
+      "lessonId": 5,
+      "topic": "วิทย์พลังสิบ: การชั่งมวลสารผสมในห้องทดลอง",
+      "q": "In a Science Lab: 1 empty beaker weighs 100 g. Filled with 100 mL of water, the beaker + water weighs 200 g. If Alex drops a 35 g marble into that beaker of water, what will the scale read?\n(บีกเกอร์เปล่าหนัก 100 กรัม เมื่อใส่น้ำ 100 มล. ชั่งรวมได้ 200 กรัม ถ้าหย่อนลูกแก้วหนัก 35 กรัมลงไปในบีกเกอร์ที่มีน้ำนั้น เครื่องชั่งจะอ่านค่าได้กี่กรัม?)",
+      "svg": "<svg viewBox=\"0 0 380 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n            <rect x=\"18\" y=\"16\" width=\"96\" height=\"72\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#64748B\" stroke-width=\"2\"/>\n            <text x=\"66\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#334155\">บีกเกอร์เปล่า</text>\n            <text x=\"66\" y=\"68\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0F172A\">100 g</text>\n            <rect x=\"132\" y=\"16\" width=\"106\" height=\"72\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n            <text x=\"185\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">บีกเกอร์ + น้ำ</text>\n            <text x=\"185\" y=\"68\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1D4ED8\">200 g</text>\n            <rect x=\"256\" y=\"16\" width=\"108\" height=\"72\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2.5\"/>\n            <text x=\"310\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#92400E\">+ ลูกแก้ว 35 g</text>\n            <text x=\"310\" y=\"68\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#DC2626\">= ? g</text>\n        </svg>",
+      "options": [
+        "335 g (335 กรัม)",
+        "135 g (135 กรัม)",
+        "200 g (200 กรัม)",
+        "235 g (235 กรัม)"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. บีกเกอร์รวมกับน้ำหนักอยู่แล้ว 200 กรัม (ไม่ต้องบวก 100 กรัมของบีกเกอร์เปล่าซ้ำอีก)",
+        "2. เมื่อหย่อนลูกแก้วหนัก 35 กรัมลงไปโดยน้ำไม่ล้น น้ำหนักรวมบนตาชั่งจะเพิ่มขึ้น 35 กรัม",
+        "3. เครื่องชั่งอ่านค่าได้ 200 + 35 = 235 กรัม"
+      ],
+      "trap": "ระวัง 2 กับดัก: เอา 100 + 200 + 35 = 335 กรัม (นับบีกเกอร์เปล่าซ้ำ!) หรือคิดว่าลูกแก้วจมในน้ำแล้วตาชั่งไม่เพิ่มน้ำหนัก (200 กรัม)"
     }
   ],
   "1_sci": [
