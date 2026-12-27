@@ -17,7 +17,7 @@
       "subject_th": "คณิตศาสตร์",
       "data_file": "data/p1/math.json",
       "target_questions": 150,
-      "current_questions": 75,
+      "current_questions": 100,
       "current_lessons": 5,
       "status": "in_progress",
       "source_hints": [
@@ -27,12 +27,12 @@
         "references/curriculum_p1_p3.md"
       ],
       "tier_counts": {
-        "basic": 15,
-        "medium": 23,
-        "hard": 22,
-        "national": 15
+        "basic": 20,
+        "medium": 30,
+        "hard": 30,
+        "national": 20
       },
-      "last_updated": "2026-12-27 08:33:03",
+      "last_updated": "2026-12-27 19:03:31",
       "tier_targets": {
         "basic": 30,
         "medium": 45,
@@ -61,7 +61,7 @@
         "basic": 10,
         "medium": 15
       },
-      "last_updated": "2026-12-27 08:33:03",
+      "last_updated": "2026-12-27 19:03:31",
       "tier_targets": {
         "basic": 25,
         "medium": 35,
@@ -88,7 +88,7 @@
         "medium": 1,
         "hard": 1
       },
-      "last_updated": "2026-12-27 08:33:03",
+      "last_updated": "2026-12-27 19:03:31",
       "tier_targets": {
         "basic": 20,
         "medium": 30,
@@ -114,7 +114,7 @@
       "tier_counts": {
         "medium": 1
       },
-      "last_updated": "2026-12-27 08:33:03",
+      "last_updated": "2026-12-27 19:03:31",
       "tier_targets": {
         "basic": 20,
         "medium": 30,
@@ -163,7 +163,7 @@
         "medium": 1,
         "basic": 1
       },
-      "last_updated": "2026-12-27 08:33:03",
+      "last_updated": "2026-12-27 19:03:31",
       "tier_targets": {
         "basic": 20,
         "medium": 30,
