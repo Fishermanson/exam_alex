@@ -1,6 +1,10 @@
-$WorkDir = "d:\Antigravity_project\alex-gifted-tutor"
+﻿$WorkDir = "d:\Antigravity_project\alex-gifted-tutor"
 $LogFile = Join-Path $WorkDir "auto_publish.log"
 $PythonExe = "python"
+
+[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+$OutputEncoding = [System.Text.Encoding]::UTF8
+$env:PYTHONIOENCODING = "utf-8"
 
 function Write-Log($msg) {
     $ts = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
@@ -20,25 +24,32 @@ Write-Log "Changes detected:"
 $status | ForEach-Object { Write-Log "  $_" }
 
 # Detect latest updated item from exam_queue.json (most recent last_updated)
-$infoJson = & $PythonExe -c "
+$pyCode = @'
 import json
-with open(r'd:\Antigravity_project\alex-gifted-tutor\exam_queue.json', encoding='utf-8') as f:
+with open(r"d:\Antigravity_project\alex-gifted-tutor\exam_queue.json", encoding="utf-8") as f:
     q = json.load(f)
-items = [it for it in q.get('items', []) if it.get('last_updated')]
-items.sort(key=lambda x: x.get('last_updated', ''), reverse=True)
+items = [it for it in q.get("items", []) if it.get("last_updated")]
+items.sort(key=lambda x: x.get("last_updated", ""), reverse=True)
 if items:
     it = items[0]
-    print(json.dumps({'id': it['id'], 'subject': f\"{it['subject_th']} ป.{it['grade']}\", 'after': it['current_questions'], 'target': it['target_questions']}, ensure_ascii=False))
+    print(json.dumps({
+        "id": it["id"],
+        "subject": f"{it['subject_th']} ป.{it['grade']}",
+        "after": it["current_questions"],
+        "target": it["target_questions"],
+    }, ensure_ascii=False))
 else:
-    print('{}')
-" 2>&1
+    print("{}")
+'@
+
+$infoJson = $pyCode | & $PythonExe - 2>&1
 
 $itemId = ""
 $subjectLabel = ""
 $afterCount = 0
 $targetCount = 100
 try {
-    $meta = $infoJson | ConvertFrom-Json
+    $meta = ($infoJson -join "`n") | ConvertFrom-Json
     if ($meta.id) {
         $itemId = $meta.id
         $subjectLabel = $meta.subject
@@ -61,9 +72,9 @@ if ($pubCode -ne 0) {
     exit $pubCode
 }
 
-Write-Log "Running notify_telegram.py..."
+Write-Log "Running notify_telegram.py (item=$itemId, after=$afterCount/$targetCount)..."
 if ($itemId -and $afterCount -gt 0) {
-    $tgOut = & $PythonExe "d:\Antigravity_project\alex-gifted-tutor\scripts\notify_telegram.py" --id $itemId --subject $subjectLabel --after $afterCount --note "อัปเดตและ Push ขึ้น GitHub Pages + Google Drive อัตโนมัติเรียบร้อย!" 2>&1
+    $tgOut = & $PythonExe "d:\Antigravity_project\alex-gifted-tutor\scripts\notify_telegram.py" --id $itemId --subject $subjectLabel --after $afterCount --target $targetCount --note "อัปเดตและ Push ขึ้น GitHub Pages + Google Drive อัตโนมัติเรียบร้อย!" 2>&1
 } else {
     $tgOut = & $PythonExe "d:\Antigravity_project\alex-gifted-tutor\scripts\notify_telegram.py" --note "อัปเดตและ Push ขึ้น GitHub Pages + Google Drive อัตโนมัติเรียบร้อย!" 2>&1
 }

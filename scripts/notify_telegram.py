@@ -81,6 +81,10 @@ def send_telegram_message(text: str) -> dict:
 
 
 def main():
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    if hasattr(sys.stderr, "reconfigure"):
+        sys.stderr.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser(description="Send Telegram update for Alex Gifted Exam Builder.")
     parser.add_argument("--id", default="", help="Updated queue item ID (e.g. P1-SCI)")
     parser.add_argument("--subject", default="", help="Subject name in Thai (e.g. วิทยาศาสตร์ ป.1)")
