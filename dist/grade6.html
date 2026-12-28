@@ -340,6 +340,10 @@
                 </div>
             </div>
             <div class="flex items-center gap-1.5 sm:gap-2">
+                <button id="cloud-sync-btn" onclick="openCloudSyncModal()" class="tactile-btn px-3 py-2 rounded-2xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border-2 border-emerald-200 border-b-emerald-300 text-xs sm:text-sm font-bold flex items-center gap-1.5" title="ซิงค์ความคืบหน้าข้ามเครื่อง (คอม ↔ iPad) ด้วย Firebase Cloud Sync">
+                    <span id="cloud-sync-icon">☁️</span>
+                    <span id="cloud-sync-label" class="hidden sm:inline">ซิงค์ Cloud</span>
+                </button>
                 <button id="analytics-btn" onclick="openAnalytics()" class="tactile-btn px-3.5 py-2 rounded-2xl bg-sky-50 hover:bg-sky-100 text-sky-800 border-2 border-sky-200 border-b-sky-300 text-xs sm:text-sm font-bold flex items-center gap-1.5" title="ดูสถิติ กราฟ วิเคราะห์ปัญหา และ Log การเข้าใช้งาน">
                     <span>📊</span>
                     <span class="hidden sm:inline">สถิติ &amp; Log</span>
@@ -915,6 +919,65 @@
         </div>
     </div>
 
+    <!-- Cloud Sync Modal (Firebase Realtime DB + Export/Import JSON) -->
+    <div id="cloud-sync-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-sky-950/55 backdrop-blur-sm p-4">
+        <div class="tactile-card rounded-[32px] p-6 sm:p-7 max-w-lg w-full border-4 border-emerald-300 space-y-4 animate-slide-up max-h-[90vh] overflow-y-auto">
+            <div class="flex items-center justify-between gap-2">
+                <h3 class="font-display text-xl sm:text-2xl font-bold text-sky-950 flex items-center gap-2">
+                    <span>☁️</span><span>Cloud Sync ข้ามเครื่อง (คอม ↔ iPad)</span>
+                </h3>
+                <button type="button" onclick="closeCloudSyncModal()" class="tactile-btn px-3 py-1.5 rounded-xl bg-white hover:bg-sky-50 text-sky-800 border-2 border-sky-200 text-xs font-bold">ปิด</button>
+            </div>
+
+            <div id="cloud-sync-status-box" class="rounded-2xl bg-sky-50 border-2 border-sky-200 px-4 py-3 text-sm font-semibold text-sky-900">
+                สถานะ: ยังไม่ได้ตั้งค่า Firebase (บันทึกเฉพาะเครื่องนี้)
+            </div>
+
+            <div class="space-y-3 text-left">
+                <div>
+                    <label for="cloud-db-url" class="block text-xs font-bold text-sky-900 mb-1">Firebase Realtime Database URL</label>
+                    <input id="cloud-db-url" type="url" placeholder="https://your-project-default-rtdb.asia-southeast1.firebasedatabase.app" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-sky-200 focus:border-emerald-400 text-sm font-mono bg-white text-slate-800" />
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label for="cloud-profile-id" class="block text-xs font-bold text-sky-900 mb-1">Profile ID (ใช้ชื่อเดียวกันทั้งคอม &amp; iPad)</label>
+                        <input id="cloud-profile-id" type="text" placeholder="alex-main" class="w-full px-3.5 py-2 rounded-xl border-2 border-sky-200 focus:border-emerald-400 text-sm font-mono bg-white text-slate-800" />
+                    </div>
+                    <div>
+                        <label for="cloud-auth-token" class="block text-xs font-bold text-sky-900 mb-1">Database Secret / Token (ถ้ามี)</label>
+                        <input id="cloud-auth-token" type="password" placeholder="เว้นว่างได้หากใช้ Test Mode" class="w-full px-3.5 py-2 rounded-xl border-2 border-sky-200 focus:border-emerald-400 text-sm font-mono bg-white text-slate-800" />
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-2 pt-1">
+                    <button id="cloud-save-connect-btn" type="button" onclick="saveAndConnectCloudSync()" class="tactile-btn bg-emerald-500 hover:bg-emerald-600 text-white border-2 border-emerald-500 border-b-emerald-700 font-bold text-sm py-2.5 px-4 rounded-2xl">💾 บันทึก &amp; เชื่อมต่อ</button>
+                    <button id="cloud-push-btn" type="button" onclick="pushProgressToCloud(true)" class="tactile-btn bg-sky-500 hover:bg-sky-600 text-white border-2 border-sky-500 border-b-sky-700 font-bold text-sm py-2.5 px-4 rounded-2xl">⬆️ อัปโหลดขึ้น Cloud</button>
+                    <button id="cloud-pull-btn" type="button" onclick="pullProgressFromCloud(true)" class="tactile-btn bg-indigo-500 hover:bg-indigo-600 text-white border-2 border-indigo-500 border-b-indigo-700 font-bold text-sm py-2.5 px-4 rounded-2xl">⬇️ ดึงจาก Cloud</button>
+                </div>
+            </div>
+
+            <div class="border-t-2 border-sky-100 pt-3 space-y-2 text-left">
+                <div class="text-xs font-bold text-sky-900">🔄 ซิงค์ด่วนแบบไม่ต้องใช้ Firebase (Export / Import)</div>
+                <div class="flex flex-wrap gap-2">
+                    <button type="button" onclick="exportProgressJsonFile()" class="tactile-btn bg-white hover:bg-sky-50 text-sky-800 border-2 border-sky-200 border-b-sky-300 font-bold text-xs py-2 px-3 rounded-xl">📤 ดาวน์โหลดไฟล์ .json</button>
+                    <button type="button" onclick="triggerImportProgressFile()" class="tactile-btn bg-white hover:bg-sky-50 text-sky-800 border-2 border-sky-200 border-b-sky-300 font-bold text-xs py-2 px-3 rounded-xl">📂 นำเข้าไฟล์ .json</button>
+                    <button type="button" onclick="copySyncCodeToClipboard()" class="tactile-btn bg-amber-100 hover:bg-amber-200 text-amber-900 border-2 border-amber-300 border-b-amber-400 font-bold text-xs py-2 px-3 rounded-xl">📋 คัดลอกรหัสซิงค์</button>
+                    <button type="button" onclick="disconnectCloudSync()" class="tactile-btn bg-rose-50 hover:bg-rose-100 text-rose-700 border-2 border-rose-200 font-bold text-xs py-2 px-3 rounded-xl">ตัดการเชื่อมต่อ</button>
+                </div>
+                <input id="cloud-import-file" type="file" accept=".json,application/json" class="hidden" onchange="handleImportProgressFile(event)" />
+            </div>
+
+            <details class="rounded-2xl bg-sky-50/80 border border-sky-200 px-3.5 py-2.5 text-left text-xs text-sky-900 space-y-1">
+                <summary class="font-bold cursor-pointer">วิธีสร้าง Firebase ฟรีใน 3 นาที</summary>
+                <ol class="list-decimal pl-5 space-y-1 pt-1.5 leading-relaxed">
+                    <li>เข้า <strong>console.firebase.google.com</strong> แล้วกด <strong>Create a project</strong></li>
+                    <li>ไปที่เมนู <strong>Build &rarr; Realtime Database &rarr; Create Database</strong> (เลือก Singapore <code>asia-southeast1</code>)</li>
+                    <li>เลือกโหมด <strong>Test mode</strong> (หรือตั้ง Rules ให้เขียน/อ่านได้เฉพาะ <code>/profiles/alex-main</code>)</li>
+                    <li>คัดลอก URL ด้านบนสุด (ลงท้ายด้วย <code>.firebasedatabase.app</code>) มาวางในช่องด้านบน แล้วกด <strong>บันทึก &amp; เชื่อมต่อ</strong> ทั้งในคอมและ iPad</li>
+                </ol>
+            </details>
+        </div>
+    </div>
+
     <!-- Pause Saved Toast -->
     <div id="save-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-sky-950/95 text-white px-5 py-3 rounded-2xl shadow-xl text-sm sm:text-base font-semibold flex items-center gap-2 border-2 border-sky-400/50">
         <span>💾</span>
@@ -1319,6 +1382,7 @@
             } else if (idxToSave > 0 || answeredCnt > 0) {
                 saveLastSessionPointer(currentGrade, currentSubjectId, currentMode, selectedTierFilter, currentLessonId);
             }
+            scheduleCloudPush();
         }
 
         function loadProgress(grade, subjectId, mode, tier = 'all', lessonId = null) {
@@ -1348,6 +1412,7 @@
             if (last && last.grade === grade && last.subjectId === subjectId) {
                 try { localStorage.removeItem(LAST_SESSION_KEY); } catch (e) {}
             }
+            scheduleCloudPush();
         }
 
         function openResetSubjectModal(subjectId, ev) {
@@ -3184,9 +3249,253 @@
             saveCurrentQuizBeforeLeave();
         });
 
+        /* =========================================================
+           CLOUD SYNC (FIREBASE REALTIME DB REST + JSON EXPORT/IMPORT)
+           ========================================================= */
+        const CLOUD_SYNC_CONFIG_KEY = 'alex_cloud_sync_config';
+        let cloudPushTimer = null;
+        let cloudSyncState = 'off'; // off | syncing | ok | error
+
+        function getCloudSyncConfig() {
+            try {
+                const raw = localStorage.getItem(CLOUD_SYNC_CONFIG_KEY);
+                return raw ? JSON.parse(raw) : { dbUrl: '', profileId: 'alex-main', authToken: '' };
+            } catch (e) {
+                return { dbUrl: '', profileId: 'alex-main', authToken: '' };
+            }
+        }
+
+        function saveCloudSyncConfig(cfg) {
+            try { localStorage.setItem(CLOUD_SYNC_CONFIG_KEY, JSON.stringify(cfg)); } catch (e) {}
+        }
+
+        function normalizeDbUrl(url) {
+            return String(url || '').trim().replace(/\/+$/, '');
+        }
+
+        function buildCloudEndpoint(cfg) {
+            const base = normalizeDbUrl(cfg.dbUrl);
+            if (!base) return '';
+            const safeProfile = String(cfg.profileId || 'alex-main').trim().replace(/[^a-zA-Z0-9_-]/g, '') || 'alex-main';
+            const token = String(cfg.authToken || '').trim();
+            return `${base}/profiles/${encodeURIComponent(safeProfile)}.json${token ? `?auth=${encodeURIComponent(token)}` : ''}`;
+        }
+
+        function collectSyncPayload() {
+            const progress = {};
+            try {
+                for (let i = 0; i < localStorage.length; i++) {
+                    const k = localStorage.key(i);
+                    if (k && k.startsWith('alex_p') && k !== PIN_UNLOCK_STORAGE_KEY) {
+                        progress[k] = localStorage.getItem(k);
+                    }
+                }
+            } catch (e) {}
+            return {
+                version: 1,
+                updatedAt: Date.now(),
+                progress: progress,
+                lastSession: loadLastSessionPointer(),
+                attemptHistory: (() => { try { return JSON.parse(localStorage.getItem(ATTEMPT_HISTORY_KEY) || '[]'); } catch (e) { return []; } })()
+            };
+        }
+
+        function applySyncPayload(payload) {
+            if (!payload || typeof payload !== 'object') return 0;
+            let count = 0;
+            if (payload.progress && typeof payload.progress === 'object') {
+                Object.keys(payload.progress).forEach(k => {
+                    if (k.startsWith('alex_p') && typeof payload.progress[k] === 'string') {
+                        try {
+                            localStorage.setItem(k, payload.progress[k]);
+                            count++;
+                        } catch (e) {}
+                    }
+                });
+            }
+            if (payload.lastSession) {
+                try { localStorage.setItem(LAST_SESSION_KEY, JSON.stringify(payload.lastSession)); } catch (e) {}
+            }
+            if (Array.isArray(payload.attemptHistory)) {
+                try { localStorage.setItem(ATTEMPT_HISTORY_KEY, JSON.stringify(payload.attemptHistory)); } catch (e) {}
+            }
+            return count;
+        }
+
+        function updateCloudSyncBadge(state, message) {
+            cloudSyncState = state;
+            const icon = document.getElementById('cloud-sync-icon');
+            const label = document.getElementById('cloud-sync-label');
+            const box = document.getElementById('cloud-sync-status-box');
+            const btn = document.getElementById('cloud-sync-btn');
+            const map = {
+                off: { icon: '☁️', label: 'ซิงค์ Cloud', cls: 'bg-sky-50 hover:bg-sky-100 text-sky-800 border-sky-200 border-b-sky-300' },
+                syncing: { icon: '⏳', label: 'กำลังซิงค์...', cls: 'bg-amber-50 hover:bg-amber-100 text-amber-800 border-amber-300 border-b-amber-400' },
+                ok: { icon: '✅', label: 'ซิงค์แล้ว', cls: 'bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border-emerald-300 border-b-emerald-400' },
+                error: { icon: '⚠️', label: 'Offline', cls: 'bg-rose-50 hover:bg-rose-100 text-rose-700 border-rose-300 border-b-rose-400' }
+            };
+            const st = map[state] || map.off;
+            if (icon) icon.innerText = st.icon;
+            if (label) label.innerText = st.label;
+            if (btn) btn.className = `tactile-btn px-3 py-2 rounded-2xl border-2 text-xs sm:text-sm font-bold flex items-center gap-1.5 ${st.cls}`;
+            if (box && message) box.innerText = `สถานะ: ${message}`;
+        }
+
+        function openCloudSyncModal() {
+            const cfg = getCloudSyncConfig();
+            const urlInp = document.getElementById('cloud-db-url');
+            const profInp = document.getElementById('cloud-profile-id');
+            const tokInp = document.getElementById('cloud-auth-token');
+            if (urlInp) urlInp.value = cfg.dbUrl || '';
+            if (profInp) profInp.value = cfg.profileId || 'alex-main';
+            if (tokInp) tokInp.value = cfg.authToken || '';
+            if (!cfg.dbUrl) {
+                updateCloudSyncBadge('off', 'ยังไม่ได้ตั้งค่า Firebase (บันทึกเฉพาะเครื่องนี้)');
+            }
+            document.getElementById('cloud-sync-modal').classList.remove('hidden');
+        }
+
+        function closeCloudSyncModal() {
+            document.getElementById('cloud-sync-modal').classList.add('hidden');
+        }
+
+        async function saveAndConnectCloudSync() {
+            const cfg = {
+                dbUrl: normalizeDbUrl(document.getElementById('cloud-db-url').value),
+                profileId: (document.getElementById('cloud-profile-id').value || 'alex-main').trim(),
+                authToken: (document.getElementById('cloud-auth-token').value || '').trim()
+            };
+            saveCloudSyncConfig(cfg);
+            if (!cfg.dbUrl) {
+                updateCloudSyncBadge('off', 'ยังไม่ได้ระบุ Firebase URL (บันทึกเฉพาะเครื่องนี้)');
+                return;
+            }
+            const ok = await pullProgressFromCloud(true);
+            if (!ok) {
+                await pushProgressToCloud(true);
+            }
+        }
+
+        function disconnectCloudSync() {
+            saveCloudSyncConfig({ dbUrl: '', profileId: 'alex-main', authToken: '' });
+            const urlInp = document.getElementById('cloud-db-url');
+            if (urlInp) urlInp.value = '';
+            updateCloudSyncBadge('off', 'ตัดการเชื่อมต่อแล้ว (บันทึกเฉพาะเครื่องนี้)');
+            showSaveToast('ตัดการเชื่อมต่อ Cloud Sync แล้ว');
+        }
+
+        function scheduleCloudPush() {
+            const cfg = getCloudSyncConfig();
+            if (!cfg.dbUrl) return;
+            clearTimeout(cloudPushTimer);
+            cloudPushTimer = setTimeout(() => { pushProgressToCloud(false); }, 900);
+        }
+
+        async function pushProgressToCloud(showToastMsg = false) {
+            const cfg = getCloudSyncConfig();
+            const endpoint = buildCloudEndpoint(cfg);
+            if (!endpoint) return false;
+            updateCloudSyncBadge('syncing', 'กำลังอัปโหลดความคืบหน้าขึ้น Firebase...');
+            try {
+                const payload = collectSyncPayload();
+                const res = await fetch(endpoint, {
+                    method: 'PUT',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const tStr = new Date().toLocaleTimeString('th-TH', { hour12: false });
+                updateCloudSyncBadge('ok', `อัปโหลดสำเร็จ (${tStr}) • Profile: ${cfg.profileId}`);
+                if (showToastMsg) showSaveToast('อัปโหลดความคืบหน้าขึ้น Cloud เรียบร้อยแล้ว');
+                return true;
+            } catch (e) {
+                updateCloudSyncBadge('error', `เชื่อมต่อ Cloud ไม่สำเร็จ (${e.message || 'Offline'}) — ยังเล่นต่อได้ปกติ`);
+                return false;
+            }
+        }
+
+        async function pullProgressFromCloud(showToastMsg = false) {
+            const cfg = getCloudSyncConfig();
+            const endpoint = buildCloudEndpoint(cfg);
+            if (!endpoint) return false;
+            updateCloudSyncBadge('syncing', 'กำลังดึงความคืบหน้าล่าสุดจาก Firebase...');
+            try {
+                const res = await fetch(endpoint, { method: 'GET' });
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+                if (data && data.progress) {
+                    const cnt = applySyncPayload(data);
+                    renderDashboard();
+                    const tStr = new Date().toLocaleTimeString('th-TH', { hour12: false });
+                    updateCloudSyncBadge('ok', `ซิงค์สำเร็จ ${cnt} ชุด (${tStr}) • Profile: ${cfg.profileId}`);
+                    if (showToastMsg) showSaveToast(`ดึงข้อมูลจาก Cloud สำเร็จ (${cnt} รายการ)`);
+                    return true;
+                }
+                updateCloudSyncBadge('ok', `เชื่อมต่อสำเร็จ (ยังไม่มีข้อมูลบน Cloud สำหรับ ${cfg.profileId})`);
+                return false;
+            } catch (e) {
+                updateCloudSyncBadge('error', `ดึงข้อมูลไม่สำเร็จ (${e.message || 'Offline'}) — ใช้ข้อมูลในเครื่อง`);
+                return false;
+            }
+        }
+
+        function exportProgressJsonFile() {
+            const payload = collectSyncPayload();
+            const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `alex-tutor-progress-${new Date().toISOString().slice(0, 10)}.json`;
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            URL.revokeObjectURL(url);
+            showSaveToast('ดาวน์โหลดไฟล์ความคืบหน้า .json แล้ว');
+        }
+
+        function triggerImportProgressFile() {
+            const inp = document.getElementById('cloud-import-file');
+            if (inp) inp.click();
+        }
+
+        function handleImportProgressFile(ev) {
+            const file = ev.target.files && ev.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = () => {
+                try {
+                    const payload = JSON.parse(String(reader.result || '{}'));
+                    const cnt = applySyncPayload(payload);
+                    renderDashboard();
+                    showSaveToast(`นำเข้าความคืบหน้าสำเร็จ (${cnt} รายการ)`);
+                    updateCloudSyncBadge('ok', `นำเข้าไฟล์สำเร็จ ${cnt} ชุด`);
+                } catch (e) {
+                    showSaveToast('ไฟล์ .json ไม่ถูกต้อง');
+                }
+            };
+            reader.readAsText(file);
+            ev.target.value = '';
+        }
+
+        function copySyncCodeToClipboard() {
+            const payload = collectSyncPayload();
+            const jsonStr = JSON.stringify(payload);
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(jsonStr).then(() => {
+                    showSaveToast('คัดลอกรหัสซิงค์แล้ว นำไปวาง/Import ในอีกเครื่องได้ทันที');
+                }).catch(() => {});
+            }
+        }
+
         window.addEventListener('DOMContentLoaded', () => {
             renderDashboard();
             showView('view-dashboard');
+            const cfg = getCloudSyncConfig();
+            if (cfg.dbUrl) {
+                pullProgressFromCloud(false);
+            } else {
+                updateCloudSyncBadge('off', 'ยังไม่ได้ตั้งค่า Firebase (บันทึกเฉพาะเครื่องนี้)');
+            }
             if (isPinUnlocked()) {
                 document.getElementById('pin-lock-screen').classList.add('hidden');
                 runPostUnlockChecks();

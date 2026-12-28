@@ -37,6 +37,16 @@
   - แสดงกราฟ **Inline SVG 100% Offline**: กราฟสถิติถูก/ผิดครบ 9 วิชา, กราฟความแม่นยำ & สปีดแยก 4 ระดับความยาก และกราฟเวลาฝึกฝนรายวัน 7 วันล่าสุด
   - ระบบวิเคราะห์ปัญหาอัตโนมัติแยก 3 กลุ่ม: **🔴 ต้องรีบแก้ไข (Fix Now)**, **🟡 ควรเสริมความแม่น/สปีด (Reinforce)**, **🟢 จุดแข็ง & ต่อยอดเพิ่มเติม (Extend)** พร้อมปุ่มส่งออกรายงาน **CSV**
 - **Offline-First 100% & Offline CSS Fallback:** ใช้ Inline SVG, Web Audio API, Pure-JS Canvas Confetti และปรับปรุง CSS Fallback ครบถ้วน ให้แสดงผลสวยงามสมบูรณ์แม้เปิดใช้งานแบบไม่มีอินเทอร์เน็ต
+- **Cloud Sync ข้ามเครื่อง (`☁️ ซิงค์ Cloud` — คอม ↔ iPad):** เชื่อมต่อ **Firebase Realtime Database** (แผนฟรี) เพื่อซิงค์ความคืบหน้า คะแนน และข้อที่ทำไปแล้วข้ามเครื่องแบบอัตโนมัติ (ทำในคอมถึงข้อ 10 เปิด iPad ต่อข้อ 11 ได้ทันที) พร้อมปุ่ม **Export / Import ไฟล์ `.json`** และ **คัดลอกรหัสซิงค์** สำหรับใช้งานทันทีโดยไม่ต้องตั้งค่า Cloud
+
+---
+
+## วิธีเปิดใช้งาน Cloud Sync ข้ามเครื่อง (Firebase ฟรีใน 3 นาที)
+1. เข้า [console.firebase.google.com](https://console.firebase.google.com/) แล้วกด **Create a project**
+2. ไปที่เมนู **Build → Realtime Database → Create Database** (แนะนำเลือก Region Singapore `asia-southeast1`)
+3. เลือกโหมด **Test mode** (หรือตั้ง Rules ให้เขียน/อ่านเฉพาะ `/profiles/alex-main`)
+4. คัดลอก URL ด้านบนสุด (ลงท้ายด้วย `.firebasedatabase.app`)
+5. เปิดเว็บ **https://fishermanson.github.io/exam_alex/** → กดปุ่ม **`☁️ ซิงค์ Cloud`** ด้านบนขวา → วาง URL และตั้งชื่อ **Profile ID** (เช่น `alex-main`) ให้ตรงกันทั้งบนคอมและ iPad → กด **`💾 บันทึก & เชื่อมต่อ`**
 
 ---
 
