@@ -17,9 +17,9 @@
       "subject_th": "คณิตศาสตร์",
       "data_file": "data/p1/math.json",
       "target_questions": 150,
-      "current_questions": 125,
+      "current_questions": 150,
       "current_lessons": 5,
-      "status": "in_progress",
+      "status": "done",
       "source_hints": [
         "Tiktok_Math ป.1 (54 หัวข้อ) + Asmopss_Asmo Math (130 ข้อ)",
         "Tiktok_Math (ป.1 curriculum_queue.json)",
@@ -29,10 +29,10 @@
       "tier_counts": {
         "basic": 30,
         "medium": 45,
-        "hard": 30,
-        "national": 20
+        "hard": 45,
+        "national": 30
       },
-      "last_updated": "2026-12-28 13:42:10",
+      "last_updated": "2026-12-28 19:03:26",
       "tier_targets": {
         "basic": 30,
         "medium": 45,
@@ -61,7 +61,7 @@
         "basic": 10,
         "medium": 15
       },
-      "last_updated": "2026-12-28 13:42:10",
+      "last_updated": "2026-12-28 19:03:26",
       "tier_targets": {
         "basic": 25,
         "medium": 35,
@@ -88,7 +88,7 @@
         "medium": 1,
         "hard": 1
       },
-      "last_updated": "2026-12-28 13:42:10",
+      "last_updated": "2026-12-28 19:03:26",
       "tier_targets": {
         "basic": 20,
         "medium": 30,
@@ -114,7 +114,7 @@
       "tier_counts": {
         "medium": 1
       },
-      "last_updated": "2026-12-28 13:42:10",
+      "last_updated": "2026-12-28 19:03:26",
       "tier_targets": {
         "basic": 20,
         "medium": 30,
@@ -163,7 +163,7 @@
         "medium": 1,
         "basic": 1
       },
-      "last_updated": "2026-12-28 13:42:10",
+      "last_updated": "2026-12-28 19:03:26",
       "tier_targets": {
         "basic": 20,
         "medium": 30,

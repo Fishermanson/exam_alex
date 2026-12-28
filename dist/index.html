@@ -1034,7 +1034,7 @@
            ========================================================= */
         const DEFAULT_GRADE = 1;
         const BUILD_MODE = "split";
-        const GRADE_COUNTS = {"1_eng": 2, "1_history": 2, "1_math": 125, "1_sci": 25, "1_thai": 1};
+        const GRADE_COUNTS = {"1_eng": 2, "1_history": 2, "1_math": 150, "1_sci": 25, "1_thai": 1};
         const GRADE_TARGETS = {"1_math": 150, "1_sci": 125, "1_eng": 100, "1_thai": 100, "1_social": 100, "1_history": 100, "1_career": 100, "1_health": 100, "1_chinese": 100, "2_math": 150, "2_sci": 125, "2_eng": 100, "2_thai": 100, "2_social": 100, "2_history": 100, "2_career": 100, "2_health": 100, "2_chinese": 100, "3_math": 150, "3_sci": 150, "3_eng": 100, "3_thai": 100, "3_social": 100, "3_history": 100, "3_career": 100, "3_health": 100, "3_chinese": 100, "4_math": 125, "4_sci": 125, "4_eng": 100, "4_thai": 100, "4_social": 100, "4_history": 100, "4_career": 100, "4_health": 100, "4_chinese": 100, "5_math": 125, "5_sci": 150, "5_eng": 100, "5_thai": 100, "5_social": 100, "5_history": 100, "5_career": 100, "5_health": 100, "5_chinese": 100, "6_math": 150, "6_sci": 150, "6_eng": 100, "6_thai": 100, "6_social": 100, "6_history": 100, "6_career": 100, "6_health": 100, "6_chinese": 100};
 
         const GRADES = [
@@ -4144,6 +4144,591 @@
         "3. ดังนั้นคนที่ยืนเป็นอันดับที่ 2 (เตี้ยเป็นอันดับ 2) คือ 'เอก'"
       ],
       "trap": "ระวังเรียงกลับด้านจาก 'สูงไปเตี้ย' (จะได้ บี เป็นอันดับ 2) ต้องเช็กหัวโจทย์ว่าระบุ 'จากเตี้ยไปสูง' ครับ!"
+    },
+    {
+      "id": 126,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-28-CNT)",
+      "lessonId": 2,
+      "topic": "การนับอย่างเป็นระบบแบบมีเงื่อนไขต้องห้าม",
+      "q": "ร้านไอศกรีมมีไอศกรีม 3 รส (สตรอว์เบอร์รี ช็อกโกแลต วนิลา) และท็อปปิ้ง 3 แบบ (โอรีโอ้ เยลลี่ ช็อกชิป) ถ้าอเล็กซ์เลือกได้ 1 รส กับ 1 ท็อปปิ้ง แต่ 'ไม่กินรสวนิลาคู่กับเยลลี่' จะเลือกจับคู่ได้ทั้งหมดกี่แบบ?",
+      "svg": "<svg viewBox=\"0 0 380 115\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"14\" y=\"14\" width=\"142\" height=\"86\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <text x=\"85\" y=\"34\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">รสไอศกรีม (3)</text>\n  <text x=\"85\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" fill=\"#DB2777\">1. สตรอว์เบอร์รี</text>\n  <text x=\"85\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" fill=\"#78350F\">2. ช็อกโกแลต</text>\n  <text x=\"85\" y=\"90\" text-anchor=\"middle\" font-size=\"12\" fill=\"#D97706\">3. วนิลา</text>\n  <rect x=\"224\" y=\"14\" width=\"142\" height=\"86\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/>\n  <text x=\"295\" y=\"34\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#92400E\">ท็อปปิ้ง (3)</text>\n  <text x=\"295\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">A. โอรีโอ้</text>\n  <text x=\"295\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" fill=\"#16A34A\">B. เยลลี่</text>\n  <text x=\"295\" y=\"90\" text-anchor=\"middle\" font-size=\"12\" fill=\"#78350F\">C. ช็อกชิป</text>\n  <line x1=\"156\" y1=\"86\" x2=\"224\" y2=\"68\" stroke=\"#DC2626\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/>\n  <text x=\"190\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#DC2626\">ห้ามจับคู่!</text>\n</svg>",
+      "options": [
+        "8 แบบ",
+        "9 แบบ",
+        "6 แบบ",
+        "7 แบบ"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. จับคู่รสไอศกรีม 3 รส กับท็อปปิ้ง 3 แบบทั้งหมดก่อน: รสละ 3 แบบ × 3 รส = 3 + 3 + 3 = 9 แบบ",
+        "2. ตัดคู่ที่ห้ามออกคือ (วนิลา + เยลลี่) จำนวน 1 แบบ",
+        "3. เหลือวิธีที่เลือกได้ทั้งหมด = 9 - 1 = 8 แบบ"
+      ],
+      "trap": "ระวังเอา 3 + 3 = 6 แบบ หรือนับครบ 9 แบบโดยลืมหักคู่ต้องห้าม (วนิลา + เยลลี่) ออกนะครับ!"
+    },
+    {
+      "id": 127,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-29-ARR)",
+      "lessonId": 2,
+      "topic": "การจัดเรียงลำดับแบบมีเงื่อนไข (3 คน)",
+      "q": "อเล็กซ์ (A) บีม (B) และซี (C) ยืนเรียงแถวหน้ากระดานถ่ายรูป 3 ตำแหน่ง โดยมีเงื่อนไขว่า 'อเล็กซ์ต้องไม่ยืนซ้ายสุด' จะจัดแถวยืนได้ทั้งหมดกี่วิธี?",
+      "svg": "<svg viewBox=\"0 0 380 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"28\" y=\"18\" width=\"92\" height=\"58\" rx=\"10\" fill=\"#FEE2E2\" stroke=\"#DC2626\" stroke-width=\"2.5\"/>\n  <text x=\"74\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#991B1B\">ตำแหน่ง 1 (ซ้ายสุด)</text>\n  <text x=\"74\" y=\"64\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">ห้าม A ยืน!</text>\n  <rect x=\"144\" y=\"18\" width=\"92\" height=\"58\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">ตำแหน่ง 2</text>\n  <text x=\"190\" y=\"64\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#3B82F6\">?</text>\n  <rect x=\"260\" y=\"18\" width=\"92\" height=\"58\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <text x=\"306\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">ตำแหน่ง 3</text>\n  <text x=\"306\" y=\"64\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#3B82F6\">?</text>\n  <text x=\"190\" y=\"96\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">ตัวเลือกคน: A, B, C (สลับที่กันได้)</text>\n</svg>",
+      "options": [
+        "6 วิธี",
+        "3 วิธี",
+        "2 วิธี",
+        "4 วิธี"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. ตำแหน่งซ้ายสุดห้าม A ยืน ดังนั้นซ้ายสุดเป็นได้เฉพาะ B หรือ C",
+        "2. กรณี B อยู่ซ้ายสุด: อีก 2 คนจัดได้ 2 แบบ คือ (B-A-C) และ (B-C-A)",
+        "3. กรณี C อยู่ซ้ายสุด: อีก 2 คนจัดได้ 2 แบบ คือ (C-A-B) และ (C-B-A)",
+        "4. รวมวิธีทั้งหมด = 2 + 2 = 4 วิธี (หรือคิดจากทั้งหมด 6 วิธี ลบแบบที่ A อยู่ซ้ายสุด 2 วิธี)"
+      ],
+      "trap": "ระวังตอบ 6 วิธี (ลืมหักกรณีที่ A อยู่ซ้ายสุด) หรือตอบ 2 วิธี (นับแค่คนหน้าอย่างเดียวไม่สลับ 2 คนหลัง)!"
+    },
+    {
+      "id": 128,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-30-SYM)",
+      "lessonId": 5,
+      "topic": "ระบบสมการสัญลักษณ์ 3 ขั้นตอน",
+      "q": "กำหนดให้: ★ + ★ = 16, ★ + ♥ = 19, และ ♥ - ▲ = 4 จงหาค่าของ ★ + ▲ เท่ากับเท่าไร?",
+      "svg": "<svg viewBox=\"0 0 380 110\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"16\" y=\"12\" width=\"170\" height=\"86\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <text x=\"101\" y=\"36\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#1E40AF\">★ + ★ = 16</text>\n  <text x=\"101\" y=\"62\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#DB2777\">★ + ♥ = 19</text>\n  <text x=\"101\" y=\"86\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#059669\">♥ - ▲ = 4</text>\n  <rect x=\"204\" y=\"24\" width=\"160\" height=\"62\" rx=\"10\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/>\n  <text x=\"284\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#854D0E\">คำถาม:</text>\n  <text x=\"284\" y=\"74\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#DC2626\">★ + ▲ = ?</text>\n</svg>",
+      "options": [
+        "7",
+        "11",
+        "15",
+        "19"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. จาก ★ + ★ = 16 → ได้ ★ = 8 (เพราะ 8 + 8 = 16)",
+        "2. แทนค่า ★ = 8 ลงในบรรทัดที่ 2: 8 + ♥ = 19 → ได้ ♥ = 19 - 8 = 11",
+        "3. แทนค่า ♥ = 11 ลงในบรรทัดที่ 3: 11 - ▲ = 4 → ได้ ▲ = 11 - 4 = 7",
+        "4. ดังนั้น ★ + ▲ = 8 + 7 = 15"
+      ],
+      "trap": "ระวังตอบ 7 (ค่าของ ▲ อย่างเดียว) หรือ 11 (ค่าของ ♥) หรือเผลอบวก 11 + 4 = 15 สำหรับ ▲ จนทำผิดขั้นสุดท้ายครับ!"
+    },
+    {
+      "id": 129,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-31-MSS)",
+      "lessonId": 2,
+      "topic": "สามเหลี่ยมกล (Magic Triangle ผลรวมด้านละ 10)",
+      "q": "ใส่ตัวเลข 1, 2, 3, 4, 5, 6 ลงในวงกลมทั้ง 6 วงไม่ซ้ำกัน โดยให้ผลบวกของแต่ละด้าน (ด้านละ 3 วง) เท่ากับ 10 เท่ากันทุกด้าน จงหาค่าของ A + B",
+      "svg": "<svg viewBox=\"0 0 380 134\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <polygon points=\"150,20 75,110 225,110\" fill=\"none\" stroke=\"#2563EB\" stroke-width=\"3\"/>\n  <circle cx=\"150\" cy=\"20\" r=\"15\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#1E40AF\">1</text>\n  <circle cx=\"112\" cy=\"65\" r=\"15\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"112\" y=\"70\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#1E40AF\">6</text>\n  <circle cx=\"188\" cy=\"65\" r=\"15\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/><text x=\"188\" y=\"70\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#DC2626\">A</text>\n  <circle cx=\"75\" cy=\"110\" r=\"15\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"75\" y=\"115\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#1E40AF\">3</text>\n  <circle cx=\"150\" cy=\"110\" r=\"15\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/><text x=\"150\" y=\"115\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#DC2626\">B</text>\n  <circle cx=\"225\" cy=\"110\" r=\"15\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"225\" y=\"115\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#1E40AF\">5</text>\n  <rect x=\"255\" y=\"34\" width=\"112\" height=\"58\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <text x=\"311\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">ผลรวมด้านละ 10</text>\n  <text x=\"311\" y=\"78\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#DC2626\">A + B = ?</text>\n</svg>",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "5"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. ด้านขวา (มี 1, A, 5) ต้องรวมกันได้ 10: 1 + A + 5 = 10 → 6 + A = 10 → ดังนั้น A = 4",
+        "2. ด้านล่าง (มี 3, B, 5) ต้องรวมกันได้ 10: 3 + B + 5 = 10 → 8 + B = 10 → ดังนั้น B = 2",
+        "3. ตรวจสอบตัวเลขที่ใช้: 1, 2, 3, 4, 5, 6 ครบทุกตัวไม่ซ้ำกัน! จะได้ A + B = 4 + 2 = 6"
+      ],
+      "trap": "ระวังตอบแค่ค่า A = 4 หรือค่า B = 2 ตัวเดียว ต้องนำ A + B มารวมกันด้วยครับ!"
+    },
+    {
+      "id": 130,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-32-WKB)",
+      "lessonId": 5,
+      "topic": "การคิดย้อนกลับ 3 ขั้นตอน (แบ่งครึ่งและบวกลบ)",
+      "q": "มีนามีสติกเกอร์อยู่จำนวนหนึ่ง แบ่งให้น้องไป 5 ดวง จากนั้นคุณแม่ซื้อให้อีก 9 ดวง สุดท้ายมีนาแบ่งครึ่งให้เพื่อนไปเท่า ๆ กัน แล้วตัวเองเหลืออยู่ 10 ดวง ตอนเริ่มต้นมีนามีสติกเกอร์กี่ดวง?",
+      "svg": "<svg viewBox=\"0 0 380 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"12\" y=\"24\" width=\"58\" height=\"46\" rx=\"8\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/><text x=\"41\" y=\"53\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#DC2626\">?</text>\n  <text x=\"94\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">- 5</text><text x=\"94\" y=\"58\" text-anchor=\"middle\" font-size=\"15\" fill=\"#475569\">➔</text>\n  <rect x=\"116\" y=\"28\" width=\"38\" height=\"38\" rx=\"6\" fill=\"#F1F5F9\" stroke=\"#94A3B8\" stroke-width=\"1.5\"/>\n  <text x=\"178\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#16A34A\">+ 9</text><text x=\"178\" y=\"58\" text-anchor=\"middle\" font-size=\"15\" fill=\"#475569\">➔</text>\n  <rect x=\"200\" y=\"28\" width=\"38\" height=\"38\" rx=\"6\" fill=\"#F1F5F9\" stroke=\"#94A3B8\" stroke-width=\"1.5\"/>\n  <text x=\"266\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#7C3AED\">แบ่งครึ่ง</text><text x=\"266\" y=\"58\" text-anchor=\"middle\" font-size=\"15\" fill=\"#475569\">➔</text>\n  <rect x=\"296\" y=\"24\" width=\"70\" height=\"46\" rx=\"8\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"331\" y=\"53\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#166534\">10 ดวง</text>\n</svg>",
+      "options": [
+        "16 ดวง",
+        "6 ดวง",
+        "24 ดวง",
+        "14 ดวง"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. ย้อนกลับจากท้ายสุด: หลังแบ่งครึ่งแล้วเหลือ 10 ดวง แสดงว่าก่อนแบ่งครึ่งมี = 10 + 10 = 20 ดวง",
+        "2. ก่อนหน้านี้แม่ซื้อให้ 9 ดวง → ย้อนกลับโดยลบ 9: 20 - 9 = 11 ดวง",
+        "3. ก่อนหน้านี้อีกให้น้องไป 5 ดวง → ย้อนกลับโดยบวก 5: 11 + 5 = 16 ดวง (ตรวจ: 16 - 5 = 11, + 9 = 20, แบ่งครึ่ง = 10)"
+      ],
+      "trap": "ระวังคิดตรง ๆ โดยไม่กลับเครื่องหมาย (10 - 9 + 5 = 6) หรือลืมคูณ 2 ตอนย้อนกลับการแบ่งครึ่งครับ!"
+    },
+    {
+      "id": 131,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-33-BSC)",
+      "lessonId": 5,
+      "topic": "ตาชั่งสองแขนสมดุล 3 ขั้นตอน (น้ำหนักตัวเลข)",
+      "q": "ดูตาชั่งสมดุล 3 รูป: (1) หมี 1 ตัว หนักเท่ากับ รถ 2 คัน (2) รถ 1 คัน + ลูกบอล 1 ลูก = 90 กรัม (3) ลูกบอล 2 ลูก = 60 กรัม อยากทราบว่า 'หมี 1 ตัว' หนักกี่กรัม?",
+      "svg": "<svg viewBox=\"0 0 380 115\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"12\" y=\"14\" width=\"112\" height=\"86\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <text x=\"68\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">1. หมี = รถ+รถ</text>\n  <text x=\"68\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">ถาม: หมี = ? g</text>\n  <rect x=\"134\" y=\"14\" width=\"112\" height=\"86\" rx=\"8\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"48\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#92400E\">2. รถ + บอล</text>\n  <text x=\"190\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#B45309\">= 90 กรัม</text>\n  <rect x=\"256\" y=\"14\" width=\"112\" height=\"86\" rx=\"8\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/>\n  <text x=\"312\" y=\"48\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#166534\">3. บอล + บอล</text>\n  <text x=\"312\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#15803D\">= 60 กรัม</text>\n</svg>",
+      "options": [
+        "60 กรัม",
+        "30 กรัม",
+        "90 กรัม",
+        "120 กรัม"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. เริ่มจากรูปที่ 3: ลูกบอล 2 ลูก = 60 กรัม → ลูกบอล 1 ลูก = 30 กรัม (30 + 30 = 60)",
+        "2. แทนค่าลงในรูปที่ 2: รถ + 30 = 90 → รถ 1 คัน = 90 - 30 = 60 กรัม",
+        "3. แทนค่าลงในรูปที่ 1: หมี 1 ตัว = รถ 2 คัน = 60 + 60 = 120 กรัม"
+      ],
+      "trap": "หลายคนหยุดแค่ขั้นที่ 2 แล้วตอบ 60 กรัม (น้ำหนักของรถ 1 คัน) ลืมว่าหมี 1 ตัวเท่ากับรถถึง 2 คันครับ!"
+    },
+    {
+      "id": 132,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-34-BLC)",
+      "lessonId": 4,
+      "topic": "มิติสัมพันธ์ 3 มิติ: นับลูกบาศก์ซ้อน 3 ชั้น (รวมก้อนที่มองไม่เห็น)",
+      "q": "อเล็กซ์นำลูกบาศก์ขนาดเท่ากันมาวางซ้อนกันเป็น 6 กอง (แถวหลัง 3 กองสูง 2, 3, 1 ชั้น และแถวหน้า 3 กองสูง 1, 2, 1 ชั้น ดังภาพ) ต้องใช้ลูกบาศก์ทั้งหมดกี่ก้อน?",
+      "svg": "<svg viewBox=\"0 0 380 120\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"20\" y=\"14\" width=\"156\" height=\"92\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <text x=\"98\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">แผนผังความสูง (จำนวนชั้น)</text>\n  <g stroke=\"#1D4ED8\" stroke-width=\"2\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\">\n    <rect x=\"44\" y=\"42\" width=\"36\" height=\"26\" fill=\"#93C5FD\"/><text x=\"62\" y=\"60\" fill=\"#1E3A8A\">2</text>\n    <rect x=\"80\" y=\"42\" width=\"36\" height=\"26\" fill=\"#3B82F6\"/><text x=\"98\" y=\"60\" fill=\"white\">3</text>\n    <rect x=\"116\" y=\"42\" width=\"36\" height=\"26\" fill=\"#DBEAFE\"/><text x=\"134\" y=\"60\" fill=\"#1E3A8A\">1</text>\n    <rect x=\"44\" y=\"68\" width=\"36\" height=\"26\" fill=\"#DBEAFE\"/><text x=\"62\" y=\"86\" fill=\"#1E3A8A\">1</text>\n    <rect x=\"80\" y=\"68\" width=\"36\" height=\"26\" fill=\"#93C5FD\"/><text x=\"98\" y=\"86\" fill=\"#1E3A8A\">2</text>\n    <rect x=\"116\" y=\"68\" width=\"36\" height=\"26\" fill=\"#DBEAFE\"/><text x=\"134\" y=\"86\" fill=\"#1E3A8A\">1</text>\n  </g>\n  <g transform=\"translate(212,18)\" stroke=\"#065F46\" stroke-width=\"1.5\">\n    <rect x=\"0\" y=\"56\" width=\"26\" height=\"26\" fill=\"#6EE7B7\"/><rect x=\"0\" y=\"30\" width=\"26\" height=\"26\" fill=\"#34D399\"/>\n    <rect x=\"30\" y=\"56\" width=\"26\" height=\"26\" fill=\"#6EE7B7\"/><rect x=\"30\" y=\"30\" width=\"26\" height=\"26\" fill=\"#34D399\"/><rect x=\"30\" y=\"4\" width=\"26\" height=\"26\" fill=\"#10B981\"/>\n    <rect x=\"60\" y=\"56\" width=\"26\" height=\"26\" fill=\"#6EE7B7\"/>\n    <text x=\"125\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#065F46\" stroke=\"none\">แถวหลัง</text>\n    <text x=\"125\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\" stroke=\"none\">+ แถวหน้า</text>\n  </g>\n</svg>",
+      "options": [
+        "8 ก้อน",
+        "9 ก้อน",
+        "10 ก้อน",
+        "12 ก้อน"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. นับทีละแถว (รวมก้อนที่อยู่ด้านล่างใต้กองสูงด้วย):",
+        "2. แถวหลัง 3 กอง: 2 + 3 + 1 = 6 ก้อน",
+        "3. แถวหน้า 3 กอง: 1 + 2 + 1 = 4 ก้อน",
+        "4. รวมทั้งหมด = 6 + 4 = 10 ก้อน (หรือนับทีละชั้น: ชั้นล่าง 6 + ชั้นกลาง 3 + ชั้นบน 1 = 10 ก้อน)"
+      ],
+      "trap": "ระวังนับเฉพาะหน้าลูกบาศก์ที่มองเห็นจากด้านหน้า (2+3+1+1 = 7 ก้อน) โดยลืมก้อนที่ซ่อนอยู่ด้านหลังของชั้น 1 และชั้น 2 ครับ!"
+    },
+    {
+      "id": 133,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-35-GCT)",
+      "lessonId": 4,
+      "topic": "การนับรูปสามเหลี่ยมซ้อนทับในสี่เหลี่ยมมีเส้นทแยงมุม",
+      "q": "ในรูปสี่เหลี่ยมที่มีเส้นทแยงมุม 2 เส้นตัดกันตรงกลางดังภาพ มี 'รูปสามเหลี่ยม' ซ่อนอยู่ทั้งหมดกี่รูป?",
+      "svg": "<svg viewBox=\"0 0 380 115\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"65\" y=\"14\" width=\"90\" height=\"90\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"3\"/>\n  <line x1=\"65\" y1=\"14\" x2=\"155\" y2=\"104\" stroke=\"#2563EB\" stroke-width=\"2.5\"/>\n  <line x1=\"155\" y1=\"14\" x2=\"65\" y2=\"104\" stroke=\"#2563EB\" stroke-width=\"2.5\"/>\n  <g font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\" text-anchor=\"middle\">\n    <text x=\"110\" y=\"34\">1</text><text x=\"136\" y=\"63\">2</text><text x=\"110\" y=\"92\">3</text><text x=\"84\" y=\"63\">4</text>\n  </g>\n  <rect x=\"195\" y=\"24\" width=\"165\" height=\"68\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/>\n  <text x=\"277\" y=\"49\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#92400E\">นับรูปสามเหลี่ยมทั้งหมด</text>\n  <text x=\"277\" y=\"72\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">(ชิ้นเล็ก + ชิ้นคู่รวมกัน!)</text>\n</svg>",
+      "options": [
+        "4 รูป",
+        "8 รูป",
+        "6 รูป",
+        "9 รูป"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. นับสามเหลี่ยมขนาด 1 ชิ้น (ชิ้นเล็ก): มี 4 รูป คือ หมายเลข 1, 2, 3, 4",
+        "2. นับสามเหลี่ยมขนาด 2 ชิ้นต่อกัน: (1+2), (2+3), (3+4), (4+1) รวม 4 รูป",
+        "3. สามเหลี่ยมขนาด 3 หรือ 4 ชิ้นไม่มี → รวมทั้งหมด = 4 + 4 = 8 รูป"
+      ],
+      "trap": "เกือบทุกคนรีบตอบ 4 รูป (นับเฉพาะชิ้นเล็ก) หรือ 5 รูป โดยลืมนับสามเหลี่ยมขนาดใหญ่ที่เกิดจาก 2 ชิ้นติดกันครับ!"
+    },
+    {
+      "id": 134,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-36-SPF)",
+      "lessonId": 4,
+      "topic": "การพับกระดาษ 2 ครั้งและตัดมุมตรงกลาง",
+      "q": "อเล็กซ์พับกระดาษสี่เหลี่ยมจัตุรัสจากซ้ายไปขวา 1 ครั้ง แล้วพับจากบนลงล่างอีก 1 ครั้ง จากนั้นตัดมุมที่เป็น 'จุดกึ่งกลางของแผ่นกระดาษเดิม' ออกเป็นรูปสามเหลี่ยมเล็ก ๆ เมื่อคลี่กระดาษออกเต็มแผ่น รูตรงกลางจะเป็นรูปอะไร?",
+      "svg": "<svg viewBox=\"0 0 380 110\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"20\" y=\"16\" width=\"76\" height=\"76\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"92\" stroke=\"#DC2626\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"20\" y1=\"54\" x2=\"96\" y2=\"54\" stroke=\"#DC2626\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"58\" cy=\"54\" r=\"4\" fill=\"#DC2626\"/>\n  <text x=\"58\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1E40AF\">พับ 2 ครั้ง</text>\n  <text x=\"122\" y=\"58\" text-anchor=\"middle\" font-size=\"18\" fill=\"#475569\">➔</text>\n  <rect x=\"148\" y=\"28\" width=\"54\" height=\"54\" fill=\"#93C5FD\" stroke=\"#1D4ED8\" stroke-width=\"2\"/>\n  <polygon points=\"148,28 172,28 148,52\" fill=\"#FEE2E2\" stroke=\"#DC2626\" stroke-width=\"2\"/>\n  <text x=\"175\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#DC2626\">ตัดมุมซ้ายบน (จุดกลาง)</text>\n  <text x=\"234\" y=\"58\" text-anchor=\"middle\" font-size=\"18\" fill=\"#475569\">➔</text>\n  <rect x=\"260\" y=\"16\" width=\"76\" height=\"76\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2\"/>\n  <text x=\"298\" y=\"60\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#DC2626\">?</text>\n  <text x=\"298\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#854D0E\">คลี่ออกมาเป็นรูปใด?</text>\n</svg>",
+      "options": [
+        "รูรูปสี่เหลี่ยมข้าวหลามตัด 1 รูตรงกลาง",
+        "รูรูปวงกลม 1 รูตรงกลาง",
+        "รูรูปสามเหลี่ยม 4 รูที่มุมทั้ง 4",
+        "รูรูปสี่เหลี่ยมจัตุรัส 4 รูแยกกัน"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. มุมซ้ายบนของกระดาษที่พับแล้ว คือ 'จุดศูนย์กลาง' ของแผ่นกระดาษใหญ่",
+        "2. เมื่อคลี่ออก 1 ครั้ง สามเหลี่ยมที่ตัดไปจะเปิดคู่กับเงาของมันเป็นสามเหลี่ยมที่ใหญ่ขึ้น",
+        "3. เมื่อคลี่ออกเต็มแผ่นทั้ง 4 ส่วน สามเหลี่ยมทั้ง 4 ชิ้นจะมาชนกันตรงกลางพอดี กลายเป็นรูรูปสี่เหลี่ยมข้าวหลามตัด (ขนมเปียกปูน) 1 รูตรงกลางครับ"
+      ],
+      "trap": "ระวังคิดว่าตัดมุมแล้วจะได้รูสามเหลี่ยม 4 รูแยกกัน หรือได้วงกลม เพราะเราตัดด้วยเส้นตรงเป็นสามเหลี่ยมครับ!"
+    },
+    {
+      "id": 135,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-37-GPM)",
+      "lessonId": 4,
+      "topic": "เส้นทางหุ่นยนต์บนตารางกริด (Coding Grid)",
+      "q": "หุ่นยนต์เริ่มต้นที่ช่อง (A, 1) โดยหันหน้าไปทางขวา ทำตามคำสั่ง: (1) เดินหน้า 2 ช่อง (2) เลี้ยวขวา (3) เดินหน้า 2 ช่อง (4) เลี้ยวซ้าย (5) เดินหน้า 1 ช่อง หุ่นยนต์จะหยุดที่ช่องใด?",
+      "svg": "<svg viewBox=\"0 0 380 128\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g stroke=\"#94A3B8\" stroke-width=\"1.5\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\">\n    <text x=\"58\" y=\"16\" fill=\"#1E40AF\">A</text><text x=\"94\" y=\"16\" fill=\"#1E40AF\">B</text><text x=\"130\" y=\"16\" fill=\"#1E40AF\">C</text><text x=\"166\" y=\"16\" fill=\"#1E40AF\">D</text>\n    <text x=\"26\" y=\"38\" fill=\"#1E40AF\">1</text><text x=\"26\" y=\"64\" fill=\"#1E40AF\">2</text><text x=\"26\" y=\"90\" fill=\"#1E40AF\">3</text><text x=\"26\" y=\"116\" fill=\"#1E40AF\">4</text>\n    <rect x=\"40\" y=\"22\" width=\"36\" height=\"26\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"58\" y=\"40\" fill=\"#166534\">🤖➔</text>\n    <rect x=\"76\" y=\"22\" width=\"36\" height=\"26\" fill=\"#F8FAFC\"/><rect x=\"112\" y=\"22\" width=\"36\" height=\"26\" fill=\"#F8FAFC\"/><rect x=\"148\" y=\"22\" width=\"36\" height=\"26\" fill=\"#F8FAFC\"/>\n    <rect x=\"40\" y=\"48\" width=\"36\" height=\"26\" fill=\"#F8FAFC\"/><rect x=\"76\" y=\"48\" width=\"36\" height=\"26\" fill=\"#F8FAFC\"/><rect x=\"112\" y=\"48\" width=\"36\" height=\"26\" fill=\"#F8FAFC\"/><rect x=\"148\" y=\"48\" width=\"36\" height=\"26\" fill=\"#F8FAFC\"/>\n    <rect x=\"40\" y=\"74\" width=\"36\" height=\"26\" fill=\"#F8FAFC\"/><rect x=\"76\" y=\"74\" width=\"36\" height=\"26\" fill=\"#F8FAFC\"/><rect x=\"112\" y=\"74\" width=\"36\" height=\"26\" fill=\"#F8FAFC\"/><rect x=\"148\" y=\"74\" width=\"36\" height=\"26\" fill=\"#F8FAFC\"/>\n    <rect x=\"40\" y=\"100\" width=\"36\" height=\"22\" fill=\"#F8FAFC\"/><rect x=\"76\" y=\"100\" width=\"36\" height=\"22\" fill=\"#F8FAFC\"/><rect x=\"112\" y=\"100\" width=\"36\" height=\"22\" fill=\"#F8FAFC\"/><rect x=\"148\" y=\"100\" width=\"36\" height=\"22\" fill=\"#F8FAFC\"/>\n  </g>\n  <rect x=\"202\" y=\"18\" width=\"166\" height=\"96\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <text x=\"285\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">ชุดคำสั่งหุ่นยนต์:</text>\n  <text x=\"285\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">1. เดินหน้า 2 → 2. เลี้ยวขวา</text>\n  <text x=\"285\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">3. เดินหน้า 2 → 4. เลี้ยวซ้าย</text>\n  <text x=\"285\" y=\"92\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#DC2626\">5. เดินหน้า 1 → หยุดที่?</text>\n</svg>",
+      "options": [
+        "(B, 3)",
+        "(D, 2)",
+        "(C, 3)",
+        "(D, 3)"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. เริ่มที่ (A, 1) หันขวา → เดินหน้า 2 ช่อง มาถึง (C, 1)",
+        "2. เลี้ยวขวา: จากหันขวา จะเปลี่ยนเป็นหัน 'ลงล่าง' → เดินหน้า 2 ช่อง มาถึง (C, 3)",
+        "3. เลี้ยวซ้าย: เมื่อหุ่นยนต์หันหน้าลงล่าง มือซ้ายของหุ่นยนต์จะชี้ไปทาง 'ขวาของจอ'!",
+        "4. เดินหน้า 1 ช่องไปทางขวา: จาก (C, 3) ไปหยุดที่ (D, 3)"
+      ],
+      "trap": "กับดักทิศหุ่นยนต์! เมื่อหุ่นยนต์หันลงล่างแล้ว 'เลี้ยวซ้าย' จะเดินไปทางขวาของหน้าจอ (ไปที่ D) ไม่ใช่ทางซ้ายของหน้าจอ (B) ครับ!"
+    },
+    {
+      "id": 136,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-38-INT)",
+      "lessonId": 3,
+      "topic": "โจทย์ช่วงห่างรอบวงกลม (Circular Interval)",
+      "q": "รอบสระน้ำรูปวงกลมมีโคมไฟปักอยู่ 6 ดวงโดยรอบ โคมไฟที่อยู่ติดกันแต่ละคู่ห่างกัน 4 เมตร ระยะทางรอบสระน้ำนี้ยาวทั้งหมดกี่เมตร?",
+      "svg": "<svg viewBox=\"0 0 380 115\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle cx=\"115\" cy=\"58\" r=\"38\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"3\"/>\n  <g fill=\"#FACC15\" stroke=\"#B45309\" stroke-width=\"2\">\n    <circle cx=\"115\" cy=\"20\" r=\"7\"/><circle cx=\"148\" cy=\"39\" r=\"7\"/><circle cx=\"148\" cy=\"77\" r=\"7\"/>\n    <circle cx=\"115\" cy=\"96\" r=\"7\"/><circle cx=\"82\" cy=\"77\" r=\"7\"/><circle cx=\"82\" cy=\"39\" r=\"7\"/>\n  </g>\n  <text x=\"115\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">สระวงกลม</text>\n  <rect x=\"188\" y=\"20\" width=\"176\" height=\"74\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/>\n  <text x=\"276\" y=\"46\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#92400E\">โคมไฟ 6 ดวงรอบวง</text>\n  <text x=\"276\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#B45309\">ห่างกันช่องละ 4 เมตร</text>\n  <text x=\"276\" y=\"84\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">รอบสระยาว = ? เมตร</text>\n</svg>",
+      "options": [
+        "20 เมตร",
+        "28 เมตร",
+        "24 เมตร",
+        "10 เมตร"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. จุดสำคัญ: สระน้ำเป็น 'รูปวงกลม' ดวงสุดท้ายเชื่อมกลับมาที่ดวงแรกพอดี",
+        "2. ดังนั้นจำนวนช่องว่างระหว่างโคมไฟ 6 ดวง จะเท่ากับ 6 ช่องพอดี (ไม่ลบ 1 เหมือนเส้นตรง!)",
+        "3. ความยาวรอบสระ = 4 + 4 + 4 + 4 + 4 + 4 = 24 เมตร"
+      ],
+      "trap": "กับดักคลาสสิก! เด็กที่จำสูตรเส้นตรง (6 - 1 = 5 ช่อง) มักเผลอตอบ 5 × 4 = 20 เมตร แต่รอบวงกลมจำนวนช่อง = จำนวนต้นเสมอครับ!"
+    },
+    {
+      "id": 137,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-40-QPR)",
+      "lessonId": 2,
+      "topic": "การจัดแถวคอยที่มี 2 คน (นับจำนวนคนคั่นกลาง)",
+      "q": "ในแถวตอนเรียงหนึ่งที่มีเด็กทั้งหมด 15 คน อเล็กซ์ยืนอยู่เป็น 'คนที่ 5 นับจากข้างหน้า' และมีนายืนอยู่เป็น 'คนที่ 4 นับจากข้างหลัง' ระหว่างอเล็กซ์กับมีนามีเด็กยืนคั่นอยู่กี่คน?",
+      "svg": "<svg viewBox=\"0 0 380 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"16\" y=\"16\" width=\"348\" height=\"24\" rx=\"6\" fill=\"#2563EB\"/><text x=\"190\" y=\"32\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"white\">แถวทั้งหมด 15 คน</text>\n  <rect x=\"16\" y=\"48\" width=\"110\" height=\"34\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"71\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">หน้าถึงอเล็กซ์ (5)</text>\n  <rect x=\"130\" y=\"48\" width=\"136\" height=\"34\" rx=\"6\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2\"/><text x=\"198\" y=\"70\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">คั่นกลาง = ? คน</text>\n  <rect x=\"270\" y=\"48\" width=\"94\" height=\"34\" rx=\"6\" fill=\"#FCE7F3\" stroke=\"#DB2777\" stroke-width=\"2\"/><text x=\"317\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#9D174D\">มีนาถึงหลัง (4)</text>\n</svg>",
+      "options": [
+        "7 คน",
+        "6 คน",
+        "5 คน",
+        "8 คน"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. กลุ่มหน้าสุดจนถึงอเล็กซ์มี 5 คน และกลุ่มมีนาจนถึงหลังสุดมี 4 คน",
+        "2. รวมคนทั้งสองกลุ่มนี้ = 5 + 4 = 9 คน",
+        "3. ดังนั้นเด็กที่ยืนคั่นอยู่ตรงกลางระหว่างทั้งสองคน = 15 - 9 = 6 คน"
+      ],
+      "trap": "ระวังหาอันดับของมีนา (15 - 4 + 1 = คนที่ 12) แล้วเอา 12 - 5 = 7 คน เพราะ 12 - 5 จะนับรวมตัวมีนาเข้าไปด้วยอีก 1 คนครับ!"
+    },
+    {
+      "id": 138,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-41-MPT)",
+      "lessonId": 2,
+      "topic": "แบบรูปคู่อันดับและเครื่องจักรความสัมพันธ์",
+      "q": "สังเกตแบบรูปคู่อันดับจากเครื่องจักรตัวเลข: (2, 5), (4, 9), (6, 13), (8, A) ค่าของ A ในคู่ที่ 4 คือจำนวนใด?",
+      "svg": "<svg viewBox=\"0 0 380 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\">\n    <rect x=\"14\" y=\"22\" width=\"78\" height=\"48\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"53\" y=\"52\" fill=\"#1E40AF\">(2, 5)</text>\n    <rect x=\"104\" y=\"22\" width=\"78\" height=\"48\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"143\" y=\"52\" fill=\"#1E40AF\">(4, 9)</text>\n    <rect x=\"194\" y=\"22\" width=\"82\" height=\"48\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"235\" y=\"52\" fill=\"#1E40AF\">(6, 13)</text>\n    <rect x=\"288\" y=\"22\" width=\"78\" height=\"48\" rx=\"8\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/><text x=\"327\" y=\"52\" fill=\"#DC2626\">(8, A)</text>\n  </g>\n  <text x=\"190\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#16A34A\">สังเกตการเพิ่มของตัวหน้า (+2) และตัวหลัง (+?)</text>\n</svg>",
+      "options": [
+        "17",
+        "16",
+        "15",
+        "18"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. ตัวหน้าเพิ่มขึ้นทีละ 2: 2 → 4 → 6 → 8",
+        "2. ตัวหลังเพิ่มขึ้นทีละ 4: 5 → 9 (+4) → 13 (+4)",
+        "3. ดังนั้นตัวหลังถัดไป A = 13 + 4 = 17 (หรือสังเกตว่า ตัวหลัง = ตัวหน้า + ตัวหน้า + 1 คือ 8 + 8 + 1 = 17)"
+      ],
+      "trap": "ระวังคิดว่าตัวหลังเพิ่มทีละ 2 ตามตัวหน้า (13 + 2 = 15) หรือบวกเลขผิดเป็น 16 ครับ!"
+    },
+    {
+      "id": 139,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-42-PHP)",
+      "lessonId": 5,
+      "topic": "หลักรังนกพิราบ (Worst-Case เพื่อให้ได้สีที่ต้องการแน่นอน)",
+      "q": "ในกล่องทึบมีลูกปิงปองสีส้ม 5 ลูก สีขาว 4 ลูก และสีเขียว 3 ลูก ถ้าหลับตาหยิบออกมาทีละลูก ต้องหยิบอย่างน้อยกี่ลูกจึงจะมั่นใจว่าได้ 'ลูกปิงปองสีส้ม' อย่างน้อย 1 ลูกแน่นอน?",
+      "svg": "<svg viewBox=\"0 0 380 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"20\" y=\"16\" width=\"175\" height=\"74\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#475569\" stroke-width=\"2.5\"/>\n  <text x=\"107\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#0F172A\">กล่องทึบ (12 ลูก)</text>\n  <circle cx=\"52\" cy=\"64\" r=\"14\" fill=\"#F97316\"/><text x=\"52\" y=\"69\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"white\">5</text>\n  <circle cx=\"107\" cy=\"64\" r=\"14\" fill=\"white\" stroke=\"#64748B\" stroke-width=\"2\"/><text x=\"107\" y=\"69\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#334155\">4</text>\n  <circle cx=\"162\" cy=\"64\" r=\"14\" fill=\"#16A34A\"/><text x=\"162\" y=\"69\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"white\">3</text>\n  <rect x=\"212\" y=\"20\" width=\"152\" height=\"66\" rx=\"10\" fill=\"#FFF7ED\" stroke=\"#EA580C\" stroke-width=\"2\"/>\n  <text x=\"288\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#9A3412\">เป้าหมาย: สีส้ม ≥ 1 ลูก</text>\n  <text x=\"288\" y=\"68\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">ต้องหยิบอย่างน้อย ? ลูก</text>\n</svg>",
+      "options": [
+        "4 ลูก",
+        "7 ลูก",
+        "6 ลูก",
+        "8 ลูก"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. คิดกรณีโชคร้ายที่สุด (Worst-Case): หยิบได้แต่สีที่ไม่ใช่สีส้มจนหมดกล่องก่อน!",
+        "2. สีที่ไม่ใช่สีส้มทั้งหมด = สีขาว 4 ลูก + สีเขียว 3 ลูก = 7 ลูก",
+        "3. ดังนั้นลูกที่ 8 จะเหลือแต่สีส้มในกล่องแน่นอน จึงต้องหยิบอย่างน้อย 7 + 1 = 8 ลูก"
+      ],
+      "trap": "กับดัก! หลายคนจำแค่สูตร 'มี 3 สีให้หยิบ 3 + 1 = 4 ลูก' แต่นั่นสำหรับโจทย์ 'สีใดก็ได้ที่ซ้ำกัน' ข้อนี้เจาะจงต้องเป็น 'สีส้ม' จึงต้องหักสีอื่นออกให้หมดก่อนครับ!"
+    },
+    {
+      "id": 140,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Tiktok_Math (1EX-P1-48-GAM)",
+      "lessonId": 5,
+      "topic": "เกมกลยุทธ์หยิบหิน (Winning Strategy 1, 2, 3 ก้อน)",
+      "q": "บนโต๊ะมีก้อนหิน 10 ก้อน อเล็กซ์กับมีนาผลัดกันหยิบคนละ 1, 2 หรือ 3 ก้อน ใครหยิบก้อนสุดท้ายได้เป็นผู้ชนะ ถ้าอเล็กซ์ได้เริ่มหยิบก่อน อเล็กซ์ควรหยิบกี่ก้อนในตาแรกเพื่อให้ชนะแน่นอน?",
+      "svg": "<svg viewBox=\"0 0 380 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"16\" y=\"14\" width=\"348\" height=\"40\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <g fill=\"#64748B\">\n    <circle cx=\"42\" cy=\"34\" r=\"9\"/><circle cx=\"74\" cy=\"34\" r=\"9\"/><circle cx=\"106\" cy=\"34\" r=\"9\"/><circle cx=\"138\" cy=\"34\" r=\"9\"/><circle cx=\"170\" cy=\"34\" r=\"9\"/>\n    <circle cx=\"202\" cy=\"34\" r=\"9\"/><circle cx=\"234\" cy=\"34\" r=\"9\"/><circle cx=\"266\" cy=\"34\" r=\"9\"/><circle cx=\"298\" cy=\"34\" r=\"9\"/><circle cx=\"330\" cy=\"34\" r=\"9\"/>\n  </g>\n  <text x=\"190\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">หยิบได้ตาละ 1, 2 หรือ 3 ก้อน | ใครหยิบสุดท้ายชนะ</text>\n  <text x=\"190\" y=\"94\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">อเล็กซ์เริ่มก่อน: ตาแรกต้องหยิบให้เหลือจุดปลอดภัยเท่าไร?</text>\n</svg>",
+      "options": [
+        "หยิบ 1 ก้อน",
+        "หยิบ 3 ก้อน",
+        "หยิบ 2 ก้อน",
+        "หยิบกี่ก้อนก็แพ้"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. คิดย้อนกลับหา 'จุดปลอดภัย' ที่ส่งต่อให้อีกฝ่าย: ถ้าเหลือ 4 ก้อนในตาของมีนา ไม่ว่ามีนาหยิบ 1, 2 หรือ 3 อเล็กซ์จะเก็บที่เหลือทั้งหมดและชนะทันที!",
+        "2. จุดปลอดภัยก่อน 4 คือ 8 ก้อน (เพราะจาก 8 ก้อน ไม่ว่ามีนาหยิบเท่าไร อเล็กซ์จะหยิบให้ครบ 4 ก้อนต่อรอบ เพื่อบังคับให้เหลือ 4 ก้อน)",
+        "3. จาก 10 ก้อน อเล็กซ์ต้องหยิบ 10 - 8 = 2 ก้อนในตาแรกครับ!"
+      ],
+      "trap": "ระวังสับสนกับกติกาหยิบ 1–2 ก้อน (จุดปลอดภัย 3, 6, 9) ข้อนี้หยิบได้ถึง 3 ก้อน จุดปลอดภัยจึงเป็นเลขแม่ 4 (4, 8) ครับ!"
+    },
+    {
+      "id": 141,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "Kangaroo Math P1–2 (Bilingual)",
+      "lessonId": 4,
+      "topic": "Kangaroo Math: Windmill Rotation (Clockwise & Counter-Clockwise)",
+      "q": "A paper windmill has 4 colored blades as shown (Red at TOP, Blue at RIGHT, Green at BOTTOM, Yellow at LEFT). Alex turns it 1 quarter-turn CLOCKWISE, and then 2 quarter-turns COUNTER-CLOCKWISE. Which color is at the TOP now?\n(กังหันกระดาษมีใบพัด 4 สีตามภาพ หากหมุนตามเข็มนาฬิกา 1 ใน 4 รอบ แล้วหมุนทวนเข็มนาฬิกาอีก 2 ใน 4 รอบ ตอนนี้สีใดอยู่ด้านบนสุด?)",
+      "svg": "<svg viewBox=\"0 0 380 120\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle cx=\"105\" cy=\"60\" r=\"10\" fill=\"#334155\"/>\n  <rect x=\"92\" y=\"14\" width=\"26\" height=\"36\" rx=\"6\" fill=\"#EF4444\"/><text x=\"105\" y=\"36\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"white\">แดง</text>\n  <rect x=\"115\" y=\"47\" width=\"36\" height=\"26\" rx=\"6\" fill=\"#3B82F6\"/><text x=\"133\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"white\">ฟ้า</text>\n  <rect x=\"92\" y=\"70\" width=\"26\" height=\"36\" rx=\"6\" fill=\"#16A34A\"/><text x=\"105\" y=\"92\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"white\">เขียว</text>\n  <rect x=\"59\" y=\"47\" width=\"36\" height=\"26\" rx=\"6\" fill=\"#EAB308\"/><text x=\"77\" y=\"64\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"white\">เหลือง</text>\n  <rect x=\"186\" y=\"18\" width=\"178\" height=\"84\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <text x=\"275\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">1. ตามเข็ม (↻) 1 ครั้ง</text>\n  <text x=\"275\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#7C3AED\">2. ทวนเข็ม (↺) 2 ครั้ง</text>\n  <text x=\"275\" y=\"88\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">ด้านบนสุด = สีอะไร?</text>\n</svg>",
+      "options": [
+        "Yellow (สีเหลือง)",
+        "Blue (สีฟ้า)",
+        "Green (สีเขียว)",
+        "Red (สีแดง)"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. เริ่มต้นด้านบนคือ 'แดง' (ขวา=ฟ้า, ล่าง=เขียว, ซ้าย=เหลือง)",
+        "2. ขั้นที่ 1 หมุนตามเข็มนาฬิกา (↻) 1 ใน 4 รอบ: สีเหลืองด้านซ้ายจะเลื่อนขึ้นไปอยู่ด้านบน (บน=เหลือง, ขวา=แดง, ล่าง=ฟ้า, ซ้าย=เขียว)",
+        "3. ขั้นที่ 2 หมุนทวนเข็มนาฬิกา (↺) 2 ใน 4 รอบ (กลับด้าน 180°): สีที่อยู่ตรงข้ามด้านบนคือสีด้านล่าง ('ฟ้า') จะหมุนขึ้นไปอยู่ด้านบนสุด!"
+      ],
+      "trap": "ระวังตอบสีเหลือง (หยุดแค่ขั้นที่ 1) หรือสับสนทิศตามเข็ม-ทวนเข็มแล้วตอบสีเขียวครับ!"
+    },
+    {
+      "id": 142,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "ASMO Primary 1 (Bilingual)",
+      "lessonId": 1,
+      "topic": "ASMO: Addition Number Pyramid",
+      "q": "In this number pyramid, each block is the SUM of the two blocks directly below it. What is the number in block B?\n(ในพีระมิดตัวเลขนี้ แต่ละช่องมีค่าเท่ากับ 'ผลบวกของ 2 ช่องที่อยู่ติดกันด้านล่าง' จงหาตัวเลขในช่อง B)",
+      "svg": "<svg viewBox=\"0 0 380 122\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g stroke=\"#1E40AF\" stroke-width=\"2\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\">\n    <rect x=\"145\" y=\"10\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#2563EB\"/><text x=\"190\" y=\"32\" fill=\"white\">25</text>\n    <rect x=\"100\" y=\"45\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#93C5FD\"/><text x=\"145\" y=\"67\" fill=\"#1E3A8A\">11</text>\n    <rect x=\"190\" y=\"45\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#DBEAFE\"/><text x=\"235\" y=\"67\" fill=\"#64748B\">?</text>\n    <rect x=\"55\" y=\"80\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#93C5FD\"/><text x=\"100\" y=\"102\" fill=\"#1E3A8A\">5</text>\n    <rect x=\"145\" y=\"80\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#DBEAFE\"/><text x=\"190\" y=\"102\" fill=\"#64748B\">A</text>\n    <rect x=\"235\" y=\"80\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/><text x=\"280\" y=\"102\" fill=\"#DC2626\">B</text>\n  </g>\n</svg>",
+      "options": [
+        "8",
+        "14",
+        "6",
+        "9"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. หาช่อง ? แถวกลางด้านขวา: 11 + ? = 25 → ได้ ? = 25 - 11 = 14",
+        "2. หาช่อง A แถวล่างตรงกลาง: 5 + A = 11 → ได้ A = 11 - 5 = 6",
+        "3. หาช่อง B แถวล่างด้านขวา: A + B = 14 → 6 + B = 14 → ดังนั้น B = 14 - 6 = 8"
+      ],
+      "trap": "ระวังตอบ 6 (ค่าของช่อง A) หรือตอบ 14 (ค่าของช่อง ? ด้านบน) ต้องไล่หาทีละขั้นจนถึงช่อง B ครับ!"
+    },
+    {
+      "id": 143,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "TEDET / สสวท. ป.1–2 (Bilingual)",
+      "lessonId": 2,
+      "topic": "TEDET/สสวท.: 4-Animal Weight Logic",
+      "q": "Four toy animals (Bear, Dog, Rabbit, Cat) have different weights: (1) Rabbit is heavier than Cat. (2) Dog is NOT the heaviest, and Dog is heavier than Rabbit. Which animal is the SECOND LIGHTEST?\n(ตุ๊กตา 4 ตัวมีน้ำหนักต่างกัน: (1) กระต่ายหนักกว่าแมว (2) สุนัขไม่ใช่ตัวที่หนักที่สุด และสุนัขหนักกว่ากระต่าย ตัวใด 'เบาเป็นอันดับที่ 2'?)",
+      "svg": "<svg viewBox=\"0 0 380 110\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"14\" y=\"12\" width=\"352\" height=\"36\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"35\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">กระต่าย &gt; แมว | สุนัข &gt; กระต่าย | สุนัขไม่ใช่ตัวหนักสุด</text>\n  <g font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"60\" width=\"78\" height=\"34\" rx=\"6\" fill=\"#F1F5F9\" stroke=\"#64748B\" stroke-width=\"2\"/><text x=\"59\" y=\"82\" fill=\"#334155\">1 (เบาสุด)</text>\n    <rect x=\"108\" y=\"60\" width=\"78\" height=\"34\" rx=\"6\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2.5\"/><text x=\"147\" y=\"82\" fill=\"#DC2626\">2 (เบาที่ 2)</text>\n    <rect x=\"196\" y=\"60\" width=\"78\" height=\"34\" rx=\"6\" fill=\"#F1F5F9\" stroke=\"#64748B\" stroke-width=\"2\"/><text x=\"235\" y=\"82\" fill=\"#334155\">3</text>\n    <rect x=\"284\" y=\"60\" width=\"78\" height=\"34\" rx=\"6\" fill=\"#F1F5F9\" stroke=\"#64748B\" stroke-width=\"2\"/><text x=\"323\" y=\"82\" fill=\"#334155\">4 (หนักสุด)</text>\n  </g>\n</svg>",
+      "options": [
+        "Cat (แมว)",
+        "Bear (หมี)",
+        "Dog (สุนัข)",
+        "Rabbit (กระต่าย)"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. จากเงื่อนไขที่ (1) และ (2): แมว &lt; กระต่าย &lt; สุนัข",
+        "2. สุนัขไม่ใช่ตัวที่หนักที่สุด แสดงว่าตัวที่เหลือคือ 'หมี' ต้องหนักที่สุด!",
+        "3. เรียงจากเบาไปหนักได้เป็น: แมว (1) &lt; กระต่าย (2) &lt; สุนัข (3) &lt; หมี (4)",
+        "4. ดังนั้นตัวที่เบาเป็นอันดับที่ 2 คือ Rabbit (กระต่าย)"
+      ],
+      "trap": "ระวังตอบ Dog (หนักเป็นอันดับ 2) หรือตอบ Cat (เบาที่สุด) ต้องเช็กทั้งทิศทาง 'เบา' และอันดับ 'ที่ 2' ครับ!"
+    },
+    {
+      "id": 144,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "ASMOPSS Primary 1 (Bilingual)",
+      "lessonId": 3,
+      "topic": "ASMOPSS: Coin Payment Combinations (35 Baht)",
+      "q": "How many DIFFERENT ways can Alex pay EXACTLY 35 Baht using ONLY 10-Baht coins and/or 5-Baht coins?\n(อเล็กซ์จะจ่ายเงิน 35 บาทพอดี โดยใช้เฉพาะเหรียญ 10 บาท และ/หรือ เหรียญ 5 บาท ได้แตกต่างกันทั้งหมดกี่วิธี?)",
+      "svg": "<svg viewBox=\"0 0 380 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle cx=\"62\" cy=\"52\" r=\"28\" fill=\"#FDE047\" stroke=\"#CA8A04\" stroke-width=\"3\"/><text x=\"62\" y=\"58\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#854D0E\">10 บ.</text>\n  <text x=\"114\" y=\"58\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#475569\">+</text>\n  <circle cx=\"164\" cy=\"52\" r=\"24\" fill=\"#E2E8F0\" stroke=\"#64748B\" stroke-width=\"3\"/><text x=\"164\" y=\"57\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#334155\">5 บ.</text>\n  <rect x=\"214\" y=\"20\" width=\"150\" height=\"64\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <text x=\"289\" y=\"45\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#1E40AF\">รวมให้ได้ 35 บาท</text>\n  <text x=\"289\" y=\"68\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">จัดได้ = ? วิธี</text>\n</svg>",
+      "options": [
+        "3 ways (3 วิธี)",
+        "2 ways (2 วิธี)",
+        "4 ways (4 วิธี)",
+        "5 ways (5 วิธี)"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. แยกกรณีตามจำนวนเหรียญ 10 บาท อย่างเป็นระบบ (จากมากไปน้อย):",
+        "2. ใช้เหรียญ 10 บาท 3 เหรียญ (30 บ.) + เหรียญ 5 บาท 1 เหรียญ (5 บ.) = 35 บาท",
+        "3. ใช้เหรียญ 10 บาท 2 เหรียญ (20 บ.) + เหรียญ 5 บาท 3 เหรียญ (15 บ.) = 35 บาท",
+        "4. ใช้เหรียญ 10 บาท 1 เหรียญ (10 บ.) + เหรียญ 5 บาท 5 เหรียญ (25 บ.) = 35 บาท",
+        "5. ใช้เหรียญ 10 บาท 0 เหรียญ + เหรียญ 5 บาท 7 เหรียญ (35 บ.) = 35 บาท → รวม 4 วิธี!"
+      ],
+      "trap": "หลายคนลืมกรณีที่ใช้เหรียญ 5 บาทล้วน 7 เหรียญ (0 เหรียญ 10 บาท) จึงเผลอตอบ 3 วิธี คำว่า 'และ/หรือ' คือใช้เหรียญชนิดเดียวล้วนได้ด้วยครับ!"
+    },
+    {
+      "id": 145,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "Kangaroo Math P1–2 (Bilingual)",
+      "lessonId": 3,
+      "topic": "Kangaroo Math: Overlapping Paper Strips",
+      "q": "Alex glues three paper strips together, each 10 cm long, with a 2 cm overlap at each join as shown. What is the total length of the combined strip?\n(อเล็กซ์ติดกระดาษ 3 แผ่นยาวแผ่นละ 10 ซม. ต่อกันโดยซ้อนทับกันจุดละ 2 ซม. ดังภาพ แผ่นกระดาษรวมยาวทั้งหมดกี่เซนติเมตร?)",
+      "svg": "<svg viewBox=\"0 0 380 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"20\" y=\"24\" width=\"120\" height=\"24\" rx=\"4\" fill=\"#93C5FD\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"72\" y=\"40\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1E3A8A\">10 ซม.</text>\n  <rect x=\"116\" y=\"38\" width=\"120\" height=\"24\" rx=\"4\" fill=\"#86EFAC\" fill-opacity=\"0.85\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"176\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">10 ซม.</text>\n  <rect x=\"212\" y=\"24\" width=\"120\" height=\"24\" rx=\"4\" fill=\"#FDE047\" fill-opacity=\"0.85\" stroke=\"#CA8A04\" stroke-width=\"2\"/><text x=\"280\" y=\"40\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#854D0E\">10 ซม.</text>\n  <text x=\"128\" y=\"82\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#DC2626\">ซ้อน 2 ซม.</text>\n  <text x=\"224\" y=\"82\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#DC2626\">ซ้อน 2 ซม.</text>\n  <text x=\"355\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">= ? ซม.</text>\n</svg>",
+      "options": [
+        "30 cm (30 ซม.)",
+        "26 cm (26 ซม.)",
+        "28 cm (28 ซม.)",
+        "24 cm (24 ซม.)"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. ความยาวกระดาษทั้ง 3 แผ่นก่อนซ้อนทับ = 10 + 10 + 10 = 30 เซนติเมตร",
+        "2. กระดาษ 3 แผ่นต่อกันมีรอยต่อที่ซ้อนทับกัน 2 จุด (จุดละ 2 ซม.)",
+        "3. ส่วนที่ซ้อนทับจะหายไปรวม 2 + 2 = 4 เซนติเมตร → ยาวสุทธิ = 30 - 4 = 26 เซนติเมตร"
+      ],
+      "trap": "ระวังลบส่วนที่ซ้อนทับแค่ครั้งเดียว (30 - 2 = 28 ซม.) หรือเผลอลบตามจำนวนแผ่นเป็น 3 ครั้ง (30 - 6 = 24 ซม.) ครับ!"
+    },
+    {
+      "id": 146,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "ASMO / TMC Primary 1 (Bilingual)",
+      "lessonId": 2,
+      "topic": "ASMO/TMC: Digital Clock Digit Sum",
+      "q": "On a digital watch (10:00 to 10:59), how many times does the SUM of all 4 digits equal 9? (For example, 10:17 has 1+0+1+7 = 9)\n(บนนาฬิกาดิจิทัลตั้งแต่เวลา 10:00 ถึง 10:59 มีกี่เวลาที่ผลบวกของเลขโดดทั้ง 4 ตัวเท่ากับ 9?)",
+      "svg": "<svg viewBox=\"0 0 380 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"30\" y=\"18\" width=\"145\" height=\"68\" rx=\"12\" fill=\"#0F172A\" stroke=\"#2563EB\" stroke-width=\"3\"/>\n  <text x=\"102\" y=\"61\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"bold\" fill=\"#38BDF8\">10 : M₁M₂</text>\n  <rect x=\"195\" y=\"18\" width=\"168\" height=\"68\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <text x=\"279\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">1 + 0 + M₁ + M₂ = 9</text>\n  <text x=\"279\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">นาทีเป็นได้แค่ 00 ถึง 59!</text>\n</svg>",
+      "options": [
+        "6 times (6 ครั้ง)",
+        "9 times (9 ครั้ง)",
+        "5 times (5 ครั้ง)",
+        "8 times (8 ครั้ง)"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. สองหลักแรกคือ 1 และ 0 ซึ่งรวมกันได้ 1 + 0 = 1",
+        "2. ดังนั้นสองหลักท้าย (นาที) ต้องบวกกันได้ 9 - 1 = 8",
+        "3. ไล่คู่ตัวเลข 2 หลักที่บวกกันได้ 8 โดยหลักสิบของนาทีต้องไม่เกิน 5: 10:08, 10:17, 10:26, 10:35, 10:44, 10:53",
+        "4. นับได้ทั้งหมด 6 ครั้ง (10:62, 10:71, 10:80 ใช้ไม่ได้เพราะนาทีมีแค่ 00–59)"
+      ],
+      "trap": "กับดักระดับแข่งขัน! เด็กมักนับ 10:62, 10:71, 10:80 รวมเข้าไปด้วยจนตอบ 9 ครั้ง แต่ 1 ชั่วโมงมีแค่ 60 นาที (00–59) ครับ!"
+    },
+    {
+      "id": 147,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "TEDET / สสวท. ป.1–2 (Bilingual)",
+      "lessonId": 2,
+      "topic": "สสวท./TEDET: Round-Robin Games (การจับคู่แข่งขัน)",
+      "q": "Five friends (A, B, C, D, E) play chess. Each friend plays EXACTLY ONCE against every other friend. How many games are played in total?\n(เพื่อน 5 คนแข่งหมากรุกแบบพบกันหมด คนละ 1 ครั้งกับเพื่อนทุกคน จะมีการแข่งขันทั้งหมดกี่เกม?)",
+      "svg": "<svg viewBox=\"0 0 380 115\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle cx=\"110\" cy=\"22\" r=\"14\" fill=\"#2563EB\"/><text x=\"110\" y=\"27\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"white\">A</text>\n  <circle cx=\"164\" cy=\"52\" r=\"14\" fill=\"#16A34A\"/><text x=\"164\" y=\"57\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"white\">B</text>\n  <circle cx=\"144\" cy=\"96\" r=\"14\" fill=\"#D97706\"/><text x=\"144\" y=\"101\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"white\">C</text>\n  <circle cx=\"76\" cy=\"96\" r=\"14\" fill=\"#DB2777\"/><text x=\"76\" y=\"101\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"white\">D</text>\n  <circle cx=\"56\" cy=\"52\" r=\"14\" fill=\"#7C3AED\"/><text x=\"56\" y=\"57\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"white\">E</text>\n  <line x1=\"110\" y1=\"36\" x2=\"152\" y2=\"48\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"110\" y1=\"36\" x2=\"136\" y2=\"84\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"110\" y1=\"36\" x2=\"84\" y2=\"84\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"110\" y1=\"36\" x2=\"68\" y2=\"48\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"/>\n  <rect x=\"206\" y=\"20\" width=\"158\" height=\"74\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <text x=\"285\" y=\"45\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">จับคู่ 5 คนพบกันหมด</text>\n  <text x=\"285\" y=\"68\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">รวมกี่เกม? (ห้ามนับซ้ำ!)</text>\n</svg>",
+      "options": [
+        "20 games (20 เกม)",
+        "15 games (15 เกม)",
+        "5 games (5 เกม)",
+        "10 games (10 เกม)"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. นับทีละคนโดยไม่นับคู่ที่แข่งไปแล้วซ้ำ:",
+        "2. A แข่งกับ B, C, D, E = 4 เกม",
+        "3. B แข่งกับคนที่เหลือ C, D, E = 3 เกม (ไม่นับ A ซ้ำ)",
+        "4. C แข่งกับ D, E = 2 เกม | D แข่งกับ E = 1 เกม → รวม = 4 + 3 + 2 + 1 = 10 เกม"
+      ],
+      "trap": "ระวังเอา 5 × 4 = 20 เกม (นับซ้ำ A เจอ B กับ B เจอ A เป็น 2 เกม) หรือตอบ 5 เกมครับ!"
+    },
+    {
+      "id": 148,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "ASMO Primary 1 (Bilingual)",
+      "lessonId": 1,
+      "topic": "ASMO: Excess & Shortage (แจกสติกเกอร์เหลือ-ขาด)",
+      "q": "A teacher gives stickers to students. If each student gets 3 stickers, 2 stickers are left over. If each student gets 4 stickers, 2 MORE stickers are needed. How many students are there?\n(คุณครูแจกสติกเกอร์ให้นักเรียน ถ้าแจกคนละ 3 ดวง จะเหลือ 2 ดวง แต่ถ้าแจกคนละ 4 ดวง จะขาดอีก 2 ดวง มีนักเรียนกี่คน?)",
+      "svg": "<svg viewBox=\"0 0 380 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"16\" y=\"16\" width=\"166\" height=\"72\" rx=\"10\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/>\n  <text x=\"99\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#166534\">แบบที่ 1: คนละ 3 ดวง</text>\n  <text x=\"99\" y=\"68\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#15803D\">เหลือ +2 ดวง</text>\n  <rect x=\"198\" y=\"16\" width=\"166\" height=\"72\" rx=\"10\" fill=\"#FEE2E2\" stroke=\"#DC2626\" stroke-width=\"2\"/>\n  <text x=\"281\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#991B1B\">แบบที่ 2: คนละ 4 ดวง</text>\n  <text x=\"281\" y=\"68\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#DC2626\">ขาดอีก -2 ดวง</text>\n</svg>",
+      "options": [
+        "14 students (14 คน)",
+        "3 students (3 คน)",
+        "4 students (4 คน)",
+        "5 students (5 คน)"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. เปรียบเทียบ 2 แบบ: แบบที่ 2 แจกเพิ่มคนละ 1 ดวง (จาก 3 เป็น 4 ดวง)",
+        "2. ต้องใช้สติกเกอร์เพิ่มทั้งหมด = ส่วนที่เคยเหลือ 2 ดวง + ส่วนที่ขาดอีก 2 ดวง = 4 ดวง",
+        "3. แจกเพิ่มคนละ 1 ดวง ใช้ไป 4 ดวง → แสดงว่ามีนักเรียน 4 คน! (ตรวจ: 3×4 + 2 = 14 ดวง และ 4×4 - 2 = 14 ดวง)"
+      ],
+      "trap": "ระวังตอบ 14 (นั่นคือจำนวนสติกเกอร์ทั้งหมด ไม่ใช่จำนวนนักเรียน) หรือคิดว่า 2 - 2 = 0 ครับ!"
+    },
+    {
+      "id": 149,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "วิทย์พลังสิบระดับประเทศ (Bilingual STEM)",
+      "lessonId": 3,
+      "topic": "วิทย์พลังสิบ STEM: อัตราการเติบโตของพืช 2 ชนิด",
+      "q": "In a STEM experiment, Plant A starts at 4 cm tall and grows 3 cm each week. Plant B starts at 10 cm tall and grows 1 cm each week. After how many weeks will both plants have the SAME height?\n(ในการทดลองปลูกพืช ต้น A สูงเริ่มต้น 4 ซม. โตสัปดาห์ละ 3 ซม. ต้น B สูงเริ่มต้น 10 ซม. โตสัปดาห์ละ 1 ซม. ผ่านไปกี่สัปดาห์ต้นไม้ทั้งสองจึงจะสูงเท่ากัน?)",
+      "svg": "<svg viewBox=\"0 0 380 110\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"16\" y=\"12\" width=\"166\" height=\"62\" rx=\"10\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/>\n  <text x=\"99\" y=\"36\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#166534\">🌱 ต้น A</text>\n  <text x=\"99\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" fill=\"#15803D\">เริ่ม 4 ซม. (+3 ซม./สัปดาห์)</text>\n  <rect x=\"198\" y=\"12\" width=\"166\" height=\"62\" rx=\"10\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <text x=\"281\" y=\"36\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#1E40AF\">🌿 ต้น B</text>\n  <text x=\"281\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1D4ED8\">เริ่ม 10 ซม. (+1 ซม./สัปดาห์)</text>\n  <text x=\"190\" y=\"96\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">สูงเท่ากันเมื่อสัปดาห์ที่เท่าไร?</text>\n</svg>",
+      "options": [
+        "2 weeks (2 สัปดาห์)",
+        "3 weeks (3 สัปดาห์)",
+        "13 weeks (13 สัปดาห์)",
+        "4 weeks (4 สัปดาห์)"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. สร้างตารางเปรียบเทียบความสูงทีละสัปดาห์:",
+        "2. สัปดาห์ที่ 1: ต้น A = 4 + 3 = 7 ซม. | ต้น B = 10 + 1 = 11 ซม.",
+        "3. สัปดาห์ที่ 2: ต้น A = 7 + 3 = 10 ซม. | ต้น B = 11 + 1 = 12 ซม.",
+        "4. สัปดาห์ที่ 3: ต้น A = 10 + 3 = 13 ซม. | ต้น B = 12 + 1 = 13 ซม. → สูงเท่ากันที่สัปดาห์ที่ 3!"
+      ],
+      "trap": "ระวังตอบ 13 (ความสูง 13 ซม. ตอนเท่ากัน) แทนที่จะตอบจำนวนสัปดาห์ (3 สัปดาห์) ครับ!"
+    },
+    {
+      "id": 150,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "TEDET / Bebras Primary 1 (Bilingual)",
+      "lessonId": 4,
+      "topic": "TEDET/Bebras: Layered Stickers Overlap Order",
+      "q": "Alex sticks 4 colored square cards (Red, Blue, Green, Yellow) onto a board one by one, overlapping each other as shown. Which card was placed SECOND (2nd from the bottom)?\n(อเล็กซ์แปะแผ่นสี 4 แผ่นซ้อนทับกันทีละแผ่นดังภาพ แผ่นสีใดถูกวางลงไปเป็น 'ลำดับที่ 2' นับจากล่างสุด?)",
+      "svg": "<svg viewBox=\"0 0 380 120\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"45\" y=\"18\" width=\"76\" height=\"66\" rx=\"4\" fill=\"#EF4444\" stroke=\"#991B1B\" stroke-width=\"2\"/><text x=\"68\" y=\"42\" font-size=\"13\" font-weight=\"bold\" fill=\"white\">แดง</text>\n  <rect x=\"92\" y=\"42\" width=\"76\" height=\"66\" rx=\"4\" fill=\"#3B82F6\" stroke=\"#1E40AF\" stroke-width=\"2\"/><text x=\"115\" y=\"96\" font-size=\"13\" font-weight=\"bold\" fill=\"white\">ฟ้า</text>\n  <rect x=\"142\" y=\"24\" width=\"76\" height=\"66\" rx=\"4\" fill=\"#16A34A\" stroke=\"#14532D\" stroke-width=\"2\"/><text x=\"172\" y=\"48\" font-size=\"13\" font-weight=\"bold\" fill=\"white\">เขียว</text>\n  <rect x=\"122\" y=\"48\" width=\"66\" height=\"44\" rx=\"4\" fill=\"#FACC15\" stroke=\"#A16207\" stroke-width=\"2\"/><text x=\"155\" y=\"75\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#713F12\">เหลือง</text>\n  <rect x=\"244\" y=\"22\" width=\"120\" height=\"74\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/>\n  <text x=\"304\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">เรียงจากล่าง ➔ บน</text>\n  <text x=\"304\" y=\"72\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">แผ่นที่ 2 คือสีอะไร?</text>\n</svg>",
+      "options": [
+        "Blue (สีฟ้า)",
+        "Red (สีแดง)",
+        "Green (สีเขียว)",
+        "Yellow (สีเหลือง)"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. แผ่นที่อยู่บนสุด (ไม่ถูกแผ่นอื่นทับเลย) คือ 'สีเหลือง' → วางเป็นลำดับที่ 4 (สุดท้าย)",
+        "2. สีเหลืองทับอยู่บน 'สีเขียว' และ 'สีฟ้า' ส่วนสีเขียวทับอยู่บนสีฟ้า → ดังนั้น 'สีเขียว' วางลำดับที่ 3",
+        "3. 'สีฟ้า' ทับอยู่บน 'สีแดง' → ดังนั้น 'สีแดง' อยู่ล่างสุด (ลำดับที่ 1) และ 'สีฟ้า' วางเป็นลำดับที่ 2!"
+      ],
+      "trap": "ระวังเรียงย้อนกลับจากบนลงล่างแล้วตอบสีเขียว (ลำดับที่ 2 จากบน) โจทย์ถามลำดับที่ 2 จากล่างสุด (แผ่นที่ถูกวางเป็นใบที่ 2) ครับ!"
     }
   ],
   "1_sci": [
