@@ -32,7 +32,7 @@
         "hard": 45,
         "national": 30
       },
-      "last_updated": "2026-12-28 19:03:26",
+      "last_updated": "2026-12-29 07:03:10",
       "tier_targets": {
         "basic": 30,
         "medium": 45,
@@ -48,7 +48,7 @@
       "subject_th": "วิทยาศาสตร์",
       "data_file": "data/p1/sci.json",
       "target_questions": 125,
-      "current_questions": 25,
+      "current_questions": 50,
       "current_lessons": 4,
       "status": "in_progress",
       "source_hints": [
@@ -59,9 +59,11 @@
       ],
       "tier_counts": {
         "basic": 10,
-        "medium": 15
+        "medium": 15,
+        "hard": 15,
+        "national": 10
       },
-      "last_updated": "2026-12-28 19:03:26",
+      "last_updated": "2026-12-29 07:03:10",
       "tier_targets": {
         "basic": 25,
         "medium": 35,
@@ -88,7 +90,7 @@
         "medium": 1,
         "hard": 1
       },
-      "last_updated": "2026-12-28 19:03:26",
+      "last_updated": "2026-12-29 07:03:10",
       "tier_targets": {
         "basic": 20,
         "medium": 30,
@@ -114,7 +116,7 @@
       "tier_counts": {
         "medium": 1
       },
-      "last_updated": "2026-12-28 19:03:26",
+      "last_updated": "2026-12-29 07:03:10",
       "tier_targets": {
         "basic": 20,
         "medium": 30,
@@ -163,7 +165,7 @@
         "medium": 1,
         "basic": 1
       },
-      "last_updated": "2026-12-28 19:03:26",
+      "last_updated": "2026-12-29 07:03:10",
       "tier_targets": {
         "basic": 20,
         "medium": 30,
