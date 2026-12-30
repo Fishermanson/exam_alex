@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alex-tutor-20261230-070251';
+const CACHE_NAME = 'alex-tutor-20261230-190258';
 const PRECACHE_URLS = [
   './',
   './index.html',
