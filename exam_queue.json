@@ -32,7 +32,7 @@
         "hard": 45,
         "national": 30
       },
-      "last_updated": "2026-12-30 19:02:57",
+      "last_updated": "2026-12-31 07:03:01",
       "tier_targets": {
         "basic": 30,
         "medium": 45,
@@ -63,7 +63,7 @@
         "hard": 40,
         "national": 25
       },
-      "last_updated": "2026-12-30 19:02:57",
+      "last_updated": "2026-12-31 07:03:01",
       "tier_targets": {
         "basic": 25,
         "medium": 35,
@@ -79,18 +79,20 @@
       "subject_th": "ภาษาอังกฤษ",
       "data_file": "data/p1/eng.json",
       "target_questions": 100,
-      "current_questions": 2,
-      "current_lessons": 0,
+      "current_questions": 27,
+      "current_lessons": 5,
       "status": "in_progress",
       "source_hints": [
         "Asmopss_Asmo (English & ASMOPSS 300 Vocab)",
         "references/curriculum_p1_p3.md"
       ],
       "tier_counts": {
-        "medium": 1,
-        "hard": 1
+        "medium": 8,
+        "hard": 5,
+        "basic": 10,
+        "national": 4
       },
-      "last_updated": "2026-12-30 19:02:57",
+      "last_updated": "2026-12-31 07:03:01",
       "tier_targets": {
         "basic": 20,
         "medium": 30,
@@ -116,7 +118,7 @@
       "tier_counts": {
         "medium": 1
       },
-      "last_updated": "2026-12-30 19:02:57",
+      "last_updated": "2026-12-31 07:03:01",
       "tier_targets": {
         "basic": 20,
         "medium": 30,
@@ -165,7 +167,7 @@
         "medium": 1,
         "basic": 1
       },
-      "last_updated": "2026-12-30 19:02:57",
+      "last_updated": "2026-12-31 07:03:01",
       "tier_targets": {
         "basic": 20,
         "medium": 30,
