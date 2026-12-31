@@ -183,23 +183,36 @@ def sync_queue(all_stats: dict[tuple[int, str], dict]) -> None:
     with open(QUEUE_PATH, "r", encoding="utf-8") as f:
         queue = json.load(f)
     now_iso = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    any_changed = False
     for item in queue.get("items", []):
         key = (item["grade"], item["subject"])
         st = all_stats.get(key)
         if st:
-            item["current_questions"] = st["questions"]
-            item["current_lessons"] = st["lessons"]
-            item["tier_counts"] = st["tiers"]
             if st["questions"] >= item.get("target_questions", 100):
-                item["status"] = "done"
+                new_status = "done"
             elif st["questions"] > 0:
-                item["status"] = "in_progress"
+                new_status = "in_progress"
             else:
-                item["status"] = "pending"
-            item["last_updated"] = now_iso
-    with open(QUEUE_PATH, "w", encoding="utf-8") as f:
-        json.dump(queue, f, ensure_ascii=False, indent=2)
-    print(f"Synced {QUEUE_PATH} ({now_iso})")
+                new_status = "pending"
+            changed = (
+                item.get("current_questions") != st["questions"]
+                or item.get("current_lessons") != st["lessons"]
+                or item.get("tier_counts") != st["tiers"]
+                or item.get("status") != new_status
+            )
+            if changed or not item.get("last_updated"):
+                item["current_questions"] = st["questions"]
+                item["current_lessons"] = st["lessons"]
+                item["tier_counts"] = st["tiers"]
+                item["status"] = new_status
+                item["last_updated"] = now_iso
+                any_changed = True
+    if any_changed:
+        with open(QUEUE_PATH, "w", encoding="utf-8") as f:
+            json.dump(queue, f, ensure_ascii=False, indent=2)
+        print(f"Synced {QUEUE_PATH} ({now_iso})")
+    else:
+        print(f"Queue already in sync ({QUEUE_PATH})")
 
 
 def main():
