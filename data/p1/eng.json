@@ -1211,6 +1211,558 @@
         "2. ลูกชายของลุงหรืออา (Uncle Joe's son) คือ 'ลูกพี่ลูกน้อง' ของเรา → ภาษาอังกฤษเรียกว่า 'My cousin'"
       ],
       "trap": "หลายคนเห็นเป็นเด็กผู้ชายรุ่นเดียวกันเลยตอบ brother (พี่น้องแท้ๆ) แต่ลูกของลุง/อา ต้องใช้ 'cousin' ครับ!"
+    },
+    {
+      "id": 53,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Asmopss_Asmo (Alex_English_G1.html)",
+      "lessonId": 1,
+      "topic": "Articles (A / An) Contrast Trap",
+      "q": "Look at the picture: Maya has ___ green umbrella, not ___ orange umbrella.",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"18\" y=\"12\" width=\"152\" height=\"80\" rx=\"10\" fill=\"#ECFDF5\" stroke=\"#16A34A\" stroke-width=\"2\"/><path d=\"M52,54 Q94,16 136,54 Z\" fill=\"#22C55E\" stroke=\"#15803D\" stroke-width=\"2\"/><path d=\"M94,54 L94,74 Q94,82 86,82\" fill=\"none\" stroke=\"#78350F\" stroke-width=\"3\"/><text x=\"94\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">✓ ___ green umbrella</text><rect x=\"190\" y=\"12\" width=\"152\" height=\"80\" rx=\"10\" fill=\"#FFF7ED\" stroke=\"#EA580C\" stroke-width=\"2\"/><path d=\"M224,54 Q266,16 308,54 Z\" fill=\"#F97316\" stroke=\"#C2410C\" stroke-width=\"2\"/><path d=\"M266,54 L266,74 Q266,82 258,82\" fill=\"none\" stroke=\"#78350F\" stroke-width=\"3\"/><line x1=\"228\" y1=\"24\" x2=\"304\" y2=\"68\" stroke=\"#DC2626\" stroke-width=\"3\"/><text x=\"266\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#9A3412\">✗ ___ orange umbrella</text></svg>",
+      "options": [
+        "an / an",
+        "a / an",
+        "an / a",
+        "a / a"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. ช่องแรกคำที่อยู่ติดช่องว่างคือ 'green' ขึ้นต้นด้วยพยัญชนะ g จึงต้องใช้ 'a' (a green umbrella)",
+        "2. ช่องที่สองคำที่อยู่ติดช่องว่างคือ 'orange' ขึ้นต้นด้วยสระ o จึงต้องใช้ 'an' (an orange umbrella)"
+      ],
+      "trap": "คำนามข้างหลังคือ umbrella (ขึ้นต้นด้วย u) ทั้งคู่ แต่ห้ามตอบ an / an นะครับ ต้องดูตัวแรกของคำที่ติดช่องว่าง (green vs orange)!"
+    },
+    {
+      "id": 54,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Asmopss_Asmo (Alex_English_G1.html)",
+      "lessonId": 1,
+      "topic": "Verb to be (Singular Question with 'the sun')",
+      "q": "Look at the thermometer: ___ the sun very hot today?",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"18\" y=\"12\" width=\"324\" height=\"76\" rx=\"12\" fill=\"#FEFCE8\" stroke=\"#CA8A04\" stroke-width=\"2\"/><circle cx=\"74\" cy=\"50\" r=\"22\" fill=\"#FACC15\" stroke=\"#EA580C\" stroke-width=\"2.5\"/><text x=\"74\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#9A3412\">SUN</text><rect x=\"122\" y=\"28\" width=\"16\" height=\"44\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#64748B\" stroke-width=\"2\"/><rect x=\"126\" y=\"36\" width=\"8\" height=\"32\" rx=\"4\" fill=\"#EF4444\"/><text x=\"238\" y=\"44\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#854D0E\">___ the sun very hot?</text><text x=\"238\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#DC2626\">the sun มี 1 ดวง (เอกพจน์)</text></svg>",
+      "options": [
+        "Is",
+        "Am",
+        "Are",
+        "Be"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. หาประธานของประโยคคำถาม: ประธานคือ 'the sun' (ดวงอาทิตย์ 1 ดวง)",
+        "2. ประธานเอกพจน์ที่ไม่ใช่ I หรือ You ใช้ Verb to be คือ 'Is'"
+      ],
+      "trap": "อย่าเผลอใช้ Are หรือ Be นะครับ ประโยคคำถามที่มีเอกพจน์ 1 สิ่งต้องขึ้นต้นด้วย Is เสมอ"
+    },
+    {
+      "id": 55,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Asmopss_Asmo (Alex_English_G1.html)",
+      "lessonId": 1,
+      "topic": "Subject Pronouns (They for People Group)",
+      "q": "The teacher and the students are in the library. ___ are reading storybooks quietly.",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"14\" width=\"328\" height=\"72\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"42\" r=\"15\" fill=\"#FDE68A\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"66\" y=\"46\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#92400E\">Teacher</text><circle cx=\"116\" cy=\"46\" r=\"12\" fill=\"#BFDBFE\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><circle cx=\"148\" cy=\"46\" r=\"12\" fill=\"#BBF7D0\" stroke=\"#15803D\" stroke-width=\"2\"/><text x=\"107\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1E40AF\">Teacher + Students (หลายคน ไม่มี I)</text><rect x=\"216\" y=\"28\" width=\"112\" height=\"42\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"272\" y=\"54\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#1D4ED8\">___ are reading</text></svg>",
+      "options": [
+        "We",
+        "He",
+        "She",
+        "They"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. ประธานคือ 'The teacher and the students' (คุณครูและนักเรียนหลายคน)",
+        "2. กลุ่มคนที่มีหลายคนและไม่มีคำว่า 'I' หรือ 'You' รวมอยู่ด้วย ต้องใช้สรรพนามว่า 'They' (พวกเขา)"
+      ],
+      "trap": "หลายคนเห็นคำว่า The teacher เลยตอบ He/She หรือเห็นหลายคนเลยตอบ We แต่ไม่มีตัวเรา (I) จึงต้องตอบ They ครับ!"
+    },
+    {
+      "id": 56,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Asmopss_Asmo (Alex_English2_G1.html)",
+      "lessonId": 3,
+      "topic": "Prepositions of Place (on / on)",
+      "q": "Look at the monkey! It sits ___ the tree branch, and a yellow hat is ___ its head.",
+      "svg": "<svg viewBox=\"0 0 360 110\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"68\" width=\"180\" height=\"14\" rx=\"6\" fill=\"#92400E\"/><circle cx=\"110\" cy=\"48\" r=\"18\" fill=\"#B45309\"/><polygon points=\"92,32 128,32 122,18 98,18\" fill=\"#FACC15\" stroke=\"#CA8A04\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"44\" r=\"2\" fill=\"#FFFFFF\"/><circle cx=\"116\" cy=\"44\" r=\"2\" fill=\"#FFFFFF\"/><rect x=\"216\" y=\"20\" width=\"126\" height=\"70\" rx=\"10\" fill=\"#FEFCE8\" stroke=\"#CA8A04\" stroke-width=\"2\"/><text x=\"279\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#854D0E\">monkey ___ branch</text><text x=\"279\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#854D0E\">hat ___ head</text></svg>",
+      "options": [
+        "in / under",
+        "under / on",
+        "on / on",
+        "on / in"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. ลิงนั่งทับอยู่ด้านบนของกิ่งไม้ (touching the top of the branch) → ใช้ 'on'",
+        "2. หมวกสีเหลืองก็สวมวางอยู่ด้านบนของหัวลิง → ใช้ 'on' เช่นเดียวกัน"
+      ],
+      "trap": "อย่าลังเลที่จะตอบคำเดิมซ้ำกันนะครับ (on / on) เพราะทั้งลิงและหมวกต่างสัมผัสอยู่ 'ด้านบน' ทั้งคู่!"
+    },
+    {
+      "id": 57,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Asmopss_Asmo (Alex_English2_G1.html)",
+      "lessonId": 3,
+      "topic": "Prepositions of Place (in / on)",
+      "q": "Look at the kitchen: Put the red apples ___ the basket, and put the basket ___ the table.",
+      "svg": "<svg viewBox=\"0 0 360 110\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"78\" width=\"150\" height=\"12\" rx=\"3\" fill=\"#92400E\"/><rect x=\"60\" y=\"90\" width=\"10\" height=\"16\" fill=\"#78350F\"/><rect x=\"170\" y=\"90\" width=\"10\" height=\"16\" fill=\"#78350F\"/><path d=\"M85,48 L155,48 L145,78 L95,78 Z\" fill=\"#FDE68A\" stroke=\"#D97706\" stroke-width=\"2\"/><circle cx=\"108\" cy=\"46\" r=\"10\" fill=\"#EF4444\"/><circle cx=\"132\" cy=\"46\" r=\"10\" fill=\"#EF4444\"/><rect x=\"214\" y=\"22\" width=\"128\" height=\"66\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#DC2626\" stroke-width=\"2\"/><text x=\"278\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#991B1B\">apples ___ basket</text><text x=\"278\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#92400E\">basket ___ table</text></svg>",
+      "options": [
+        "on / in",
+        "in / on",
+        "under / on",
+        "in / under"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. ใส่แอปเปิลลงไป 'ข้างใน' ตะกร้า → ใช้ 'in'",
+        "2. วางตะกร้าไว้ 'ข้างบน' โต๊ะ → ใช้ 'on'"
+      ],
+      "trap": "เช็กลำดับให้ตรงกันนะครับ: แอปเปิลอยู่ในตะกร้า (in) และตะกร้าอยู่บนโต๊ะ (on) อย่าสลับเป็น on / in"
+    },
+    {
+      "id": 58,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Asmopss_Asmo (Alex_English_EDP_G1.html)",
+      "lessonId": 3,
+      "topic": "Polite Expressions & Apologies",
+      "q": "You are walking fast in the school hallway and accidentally step on your classmate's shoe. What should you say?",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"18\" y=\"14\" width=\"324\" height=\"72\" rx=\"12\" fill=\"#FFF1F2\" stroke=\"#E11D48\" stroke-width=\"2\"/><rect x=\"54\" y=\"48\" width=\"46\" height=\"22\" rx=\"8\" fill=\"#3B82F6\"/><rect x=\"84\" y=\"34\" width=\"36\" height=\"20\" rx=\"6\" fill=\"#EF4444\"/><text x=\"102\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">Oops!</text><text x=\"235\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#881337\">Stepped on a friend's shoe!</text><text x=\"235\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">What do you say politely?</text></svg>",
+      "options": [
+        "I am sorry.",
+        "You are welcome.",
+        "Thank you very much.",
+        "Nice to meet you."
+      ],
+      "answer": 0,
+      "steps": [
+        "1. เมื่อเราเดินไปเหยียบเท้าเพื่อนโดยไม่ได้ตั้งใจ (accidentally)",
+        "2. คำพูดสุภาพที่ใช้ขอโทษคือ 'I am sorry.' (ขอโทษนะ)"
+      ],
+      "trap": "จำให้แม่น! 'Thank you' = ขอบคุณ, 'You are welcome' = ด้วยความยินดี (ตอบรับคำขอบคุณ), ส่วน 'I am sorry' = ขอโทษ"
+    },
+    {
+      "id": 59,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Asmopss_Asmo (Alex_English_EDP_G1.html)",
+      "lessonId": 4,
+      "topic": "Yes/No Questions & Negative Response",
+      "q": "Look at the picture! Your friend points at the red fruit and asks: \"Is this a book?\"\nWhat is the correct answer?",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"90\" cy=\"58\" r=\"26\" fill=\"#EF4444\" stroke=\"#B91C1C\" stroke-width=\"2.5\"/><path d=\"M90,32 Q96,20 106,24 Q98,34 90,32 Z\" fill=\"#16A34A\"/><rect x=\"166\" y=\"18\" width=\"174\" height=\"68\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"253\" y=\"44\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#1E40AF\">\"Is this a book?\"</text><text x=\"253\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">ตอบตามภาพจริง!</text></svg>",
+      "options": [
+        "Yes, it is.",
+        "Yes, they are.",
+        "No, it is not. It is a pencil.",
+        "No, it is not. It is an apple."
+      ],
+      "answer": 3,
+      "steps": [
+        "1. ภาพที่ชี้คือ 'แอปเปิล' (apple) ไม่ใช่หนังสือ (book)",
+        "2. จึงต้องปฏิเสธด้วย 'No, it is not.' แล้วบอกสิ่งที่ถูกต้องว่า 'It is an apple.' (ใช้ an หน้า apple)"
+      ],
+      "trap": "ระวังตอบแค่ Yes/No สั้นๆ โดยไม่อ่านประโยคหลังนะครับ และคำตอบต้องตรงกับภาพจริง (apple)!"
+    },
+    {
+      "id": 60,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English_G1.html)",
+      "lessonId": 1,
+      "topic": "Plural Nouns (-es Rule Trap)",
+      "q": "Look at the toy shelf: There is 1 yellow bus on the top shelf, and 3 ___ on the bottom shelf.",
+      "svg": "<svg viewBox=\"0 0 360 110\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"12\" width=\"312\" height=\"86\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#64748B\" stroke-width=\"2\"/><line x1=\"24\" y1=\"54\" x2=\"336\" y2=\"54\" stroke=\"#64748B\" stroke-width=\"2\"/><rect x=\"48\" y=\"22\" width=\"46\" height=\"22\" rx=\"4\" fill=\"#FACC15\" stroke=\"#A16207\" stroke-width=\"1.5\"/><text x=\"180\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#0F172A\">Top: 1 bus</text><rect x=\"48\" y=\"64\" width=\"38\" height=\"20\" rx=\"4\" fill=\"#EF4444\"/><rect x=\"94\" y=\"64\" width=\"38\" height=\"20\" rx=\"4\" fill=\"#3B82F6\"/><rect x=\"140\" y=\"64\" width=\"38\" height=\"20\" rx=\"4\" fill=\"#22C55E\"/><text x=\"258\" y=\"78\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">Bottom: 3 ___</text></svg>",
+      "options": [
+        "bus",
+        "buss",
+        "buses",
+        "busies"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. มีรถบัส 3 คัน (มากกว่า 1) ต้องเปลี่ยนคำว่า bus เป็นรูปพหูพจน์",
+        "2. กฎการเติมพหูพจน์: คำนามที่ลงท้ายด้วย -s, -x, -ch, -sh ต้องเติม -es (ไม่ใช่ -s ตัวเดียว) → 'buses'"
+      ],
+      "trap": "กับดักตัวสะกด! คำว่า bus ลงท้ายด้วย s อยู่แล้ว ห้ามเติม -s เป็น buss หรือเปลี่ยนเป็น -ies เด็ดขาด ต้องเติม -es เป็น buses!"
+    },
+    {
+      "id": 61,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (ASMOPSS Primary 1)",
+      "lessonId": 1,
+      "topic": "Irregular Plural Nouns (tooth → teeth)",
+      "q": "Look at the dentist poster: \"One tooth is clean. Now brush ALL your ___ every night!\"",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"18\" y=\"14\" width=\"138\" height=\"76\" rx=\"10\" fill=\"#ECFEFF\" stroke=\"#0891B2\" stroke-width=\"2\"/><rect x=\"69\" y=\"30\" width=\"34\" height=\"34\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#0E7490\" stroke-width=\"2\"/><text x=\"86\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#155E75\">1 = tooth</text><text x=\"176\" y=\"56\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#2563EB\">➔</text><rect x=\"196\" y=\"14\" width=\"146\" height=\"76\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><rect x=\"216\" y=\"34\" width=\"20\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#1D4ED8\" stroke-width=\"1.5\"/><rect x=\"242\" y=\"34\" width=\"20\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#1D4ED8\" stroke-width=\"1.5\"/><rect x=\"268\" y=\"34\" width=\"20\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#1D4ED8\" stroke-width=\"1.5\"/><rect x=\"294\" y=\"34\" width=\"20\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#1D4ED8\" stroke-width=\"1.5\"/><text x=\"269\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">Many = ???</text></svg>",
+      "options": [
+        "tooths",
+        "teeth",
+        "toothes",
+        "teeths"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. ฟัน 1 ซี่ใช้คำว่า 'tooth' แต่เมื่อแปรงฟันทุกซี่ (ALL) ต้องใช้รูปพหูพจน์",
+        "2. 'tooth' เป็นคำนามพหูพจน์เปลี่ยนรูปพิเศษ ไม่เติม -s แต่เปลี่ยน 'oo' เป็น 'ee' → 'teeth'"
+      ],
+      "trap": "ข้อสอบแข่งขันชอบออกคำนามเปลี่ยนรูปมาก! ห้ามตอบ tooths, toothes หรือ teeths เพราะ teeth เป็นพหูพจน์อยู่แล้ว!"
+    },
+    {
+      "id": 62,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English_G1.html)",
+      "lessonId": 5,
+      "topic": "Head Noun Agreement Trap (of phrase)",
+      "q": "The basket of five red apples ___ on the kitchen table.",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"14\" width=\"328\" height=\"72\" rx=\"12\" fill=\"#FFF7ED\" stroke=\"#EA580C\" stroke-width=\"2\"/><rect x=\"26\" y=\"28\" width=\"92\" height=\"44\" rx=\"8\" fill=\"#FFEDD5\" stroke=\"#C2410C\" stroke-width=\"2\"/><text x=\"72\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#9A3412\">The basket (1)</text><rect x=\"126\" y=\"28\" width=\"110\" height=\"44\" rx=\"8\" fill=\"#E2E8F0\" stroke=\"#64748B\" stroke-width=\"1.5\"/><text x=\"181\" y=\"55\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">of 5 red apples</text><rect x=\"244\" y=\"28\" width=\"88\" height=\"44\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#DC2626\" stroke-width=\"2\"/><text x=\"288\" y=\"55\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">___ on table</text></svg>",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. แยกส่วนขยายหลังคำว่า 'of' ออกไปก่อน ('of five red apples' แค่บอกว่าในตะกร้ามีอะไร)",
+        "2. ประธานตัวจริงหน้าคำว่า of คือ 'The basket' (ตะกร้า 1 ใบ = เอกพจน์) จึงต้องใช้ 'is'"
+      ],
+      "trap": "กับดักคลาสสิก! เด็กส่วนใหญ่เห็น 'five red apples' อยู่ติดช่องว่างเลยรีบตอบ are แต่สิ่งที่วางอยู่บนโต๊ะมีแค่ 1 ตะกร้าครับ!"
+    },
+    {
+      "id": 63,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "ASMO / ASMOPSS Primary 1",
+      "lessonId": 5,
+      "topic": "Subject-Verb Agreement (Every + Singular)",
+      "q": "Look at the classroom rule: \"Every student in Class 1/4 ___ a green science notebook.\"",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"14\" width=\"328\" height=\"72\" rx=\"12\" fill=\"#F5F3FF\" stroke=\"#7C3AED\" stroke-width=\"2\"/><rect x=\"28\" y=\"26\" width=\"126\" height=\"48\" rx=\"8\" fill=\"#EDE9FE\" stroke=\"#6D28D9\" stroke-width=\"2\"/><text x=\"91\" y=\"48\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#5B21B6\">Every student</text><text x=\"91\" y=\"65\" text-anchor=\"middle\" font-size=\"11\" fill=\"#DC2626\">Every = นับทีละ 1 คน!</text><text x=\"180\" y=\"56\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#475569\">➔</text><rect x=\"204\" y=\"26\" width=\"128\" height=\"48\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"268\" y=\"55\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#15803D\">___ a notebook</text></svg>",
+      "options": [
+        "have",
+        "are",
+        "having",
+        "has"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. คำว่า 'Every' (ทุกๆ) แม้ฟังดูเหมือนมีหลายคน แต่ทางไวยากรณ์ถือเป็นเอกพจน์ (นับทีละ 1 คน: student ไม่มี -s)",
+        "2. ประธานเอกพจน์เมื่อแปลว่า 'มี' ต้องใช้กริยา 'has'"
+      ],
+      "trap": "กับดักคำแปล! น้องๆ แปลว่า 'นักเรียนทุกคน' เลยคิดว่าหลายคนต้องใช้ have แต่ Every + เอกพจน์ ต้องใช้ has เสมอ!"
+    },
+    {
+      "id": 64,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "ASMO / ASMOPSS Primary 1",
+      "lessonId": 2,
+      "topic": "Phonics: Odd-One-Out Vowel Sound",
+      "q": "Look at the four words with letter 'a': cat, hat, map, car. Which word does NOT have the short 'a' sound (เสียง แอะ)?",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"16\" width=\"76\" height=\"68\" rx=\"10\" fill=\"#FEE2E2\" stroke=\"#DC2626\" stroke-width=\"2\"/><text x=\"52\" y=\"48\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#991B1B\">cat</text><text x=\"52\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7F1D1D\">แคท (แอะ)</text><rect x=\"99\" y=\"16\" width=\"76\" height=\"68\" rx=\"10\" fill=\"#FEE2E2\" stroke=\"#DC2626\" stroke-width=\"2\"/><text x=\"137\" y=\"48\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#991B1B\">hat</text><text x=\"137\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7F1D1D\">แฮท (แอะ)</text><rect x=\"184\" y=\"16\" width=\"76\" height=\"68\" rx=\"10\" fill=\"#FEE2E2\" stroke=\"#DC2626\" stroke-width=\"2\"/><text x=\"222\" y=\"48\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#991B1B\">map</text><text x=\"222\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7F1D1D\">แมพ (แอะ)</text><rect x=\"269\" y=\"16\" width=\"76\" height=\"68\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"307\" y=\"48\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#92400E\">car</text><text x=\"307\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" fill=\"#B45309\">คาร์ (อา)</text></svg>",
+      "options": [
+        "cat",
+        "hat",
+        "car",
+        "map"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. อ่านออกเสียงทีละคำ: cat (แคท), hat (แฮท), map (แมพ) ใช้สระเสียงสั้น 'แอะ'",
+        "2. คำว่า car มีตัว r ตามหลังตัว a (r-controlled vowel) ออกเสียงว่า 'คาร์' (สระ อา) จึงต่างจากพวก"
+      ],
+      "trap": "ข้อสอบ Phonics ระดับยากหลอกด้วยตัวอักษรเหมือนกัน (มีตัว a ทั้ง 4 คำ) ต้องออกเสียงฟังสระจริงไม่ใช่ดูแค่ตัวสะกด!"
+    },
+    {
+      "id": 65,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "ASMO / ASMOPSS Primary 1",
+      "lessonId": 2,
+      "topic": "Phonics: Digraph 'th' & Rhyming Riddle",
+      "q": "Solve the 3-clue riddle:\n1) It rhymes with 'tree'.\n2) It is a number between 2 and 4.\n3) It starts with 'th'.\nWhat word is it?",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"14\" width=\"328\" height=\"72\" rx=\"12\" fill=\"#F0FDF4\" stroke=\"#16A34A\" stroke-width=\"2\"/><rect x=\"30\" y=\"26\" width=\"96\" height=\"48\" rx=\"8\" fill=\"#DCFCE7\" stroke=\"#15803D\" stroke-width=\"1.5\"/><text x=\"78\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#166534\">2 &lt; ? &lt; 4</text><text x=\"78\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" fill=\"#15803D\">คล้องจอง tree</text><text x=\"150\" y=\"56\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#16A34A\">+</text><rect x=\"172\" y=\"26\" width=\"156\" height=\"48\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#7C3AED\" stroke-width=\"2\"/><text x=\"250\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#5B21B6\">Starts with 'th'</text><text x=\"250\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" fill=\"#6D28D9\">th + r + ee = ?</text></svg>",
+      "options": [
+        "tree",
+        "three",
+        "free",
+        "ten"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. ตัวเลขที่อยู่ระหว่าง 2 กับ 4 คือเลข 3",
+        "2. คำว่าเลข 3 สะกดขึ้นต้นด้วย 'th' และออกเสียงคล้องจองกับ tree คือ 'three'"
+      ],
+      "trap": "ระวังสับสนระหว่าง 'tree' (ต้นไม้) กับ 'three' (เลข 3) และ 'free' (ฟรี/อิสระ) นะครับ ต้องเช็กให้ครบทั้ง 3 เงื่อนไข!"
+    },
+    {
+      "id": 66,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English_EDP_G1.html)",
+      "lessonId": 3,
+      "topic": "Negative Imperatives (Classroom Rules)",
+      "q": "Your friend is drawing on the wooden desk with a marker. Point to the rule sign and tell him: \"___ draw on the desk! Use your paper.\"",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"14\" width=\"120\" height=\"72\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#DC2626\" stroke-width=\"2.5\"/><circle cx=\"80\" cy=\"50\" r=\"24\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"4\"/><line x1=\"63\" y1=\"67\" x2=\"97\" y2=\"33\" stroke=\"#DC2626\" stroke-width=\"4\"/><text x=\"80\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1E293B\">DESK</text><rect x=\"164\" y=\"18\" width=\"176\" height=\"64\" rx=\"10\" fill=\"#FFF7ED\" stroke=\"#EA580C\" stroke-width=\"2\"/><text x=\"252\" y=\"46\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#9A3412\">\"___ draw on the desk!\"</text><text x=\"252\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" fill=\"#C2410C\">ประโยคคำสั่งห้ามทำ (Imperative)</text></svg>",
+      "options": [
+        "Don't",
+        "No",
+        "Not",
+        "Isn't"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. ประโยคนี้เป็นประโยคคำสั่ง 'ห้ามทำ' (Negative Imperative) มีคำกริยาคือ 'draw' (วาด)",
+        "2. หน้าคำกริยาในประโยคคำสั่งห้าม ต้องใช้คำว่า 'Don't' (Do not) เสมอ → 'Don't draw on the desk!'"
+      ],
+      "trap": "ห้ามใช้ 'No draw' หรือ 'Not draw' เด็ดขาดนะครับ ถ้าตามด้วยกริยา (draw, run, eat) ต้องใช้ 'Don't'!"
+    },
+    {
+      "id": 67,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English2_G1.html)",
+      "lessonId": 3,
+      "topic": "3-Step Spatial & Preposition Deduction",
+      "q": "Look at the 3-shelf rack (Top, Middle, Bottom): The green plant is ON the top shelf. The red cup is UNDER the plant (on the middle shelf). The blue book is NOT on the top or middle shelf. Where is the blue book?",
+      "svg": "<svg viewBox=\"0 0 360 115\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"36\" y=\"10\" width=\"130\" height=\"96\" rx=\"6\" fill=\"#F8FAFC\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"36\" y1=\"42\" x2=\"166\" y2=\"42\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"36\" y1=\"74\" x2=\"166\" y2=\"74\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"101\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#16A34A\">Top: Green Plant</text><text x=\"101\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">Middle: Red Cup</text><text x=\"101\" y=\"94\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563EB\">Bottom: ???</text><rect x=\"190\" y=\"20\" width=\"150\" height=\"74\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"265\" y=\"48\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">Blue Book:</text><text x=\"265\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" fill=\"#DC2626\">✗ NOT Top | ✗ NOT Middle</text></svg>",
+      "options": [
+        "On the top shelf",
+        "On the middle shelf",
+        "Inside the red cup",
+        "On the bottom shelf"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. ชั้นบน (Top) มีต้นไม้สีเขียววางอยู่แล้ว",
+        "2. ชั้นกลาง (Middle) มีแก้วสีแดงวางอยู่ใต้ต้นไม้",
+        "3. หนังสือสีน้ำเงินไม่ได้อยู่ชั้นบนหรือชั้นกลาง จึงเหลือเพียง 'On the bottom shelf' (ชั้นล่างสุด)"
+      ],
+      "trap": "อ่านคำว่า under และ NOT ให้ดีนะครับ แล้วตัดชั้นที่มีของอื่นวางอยู่แล้วออกทีละชั้น"
+    },
+    {
+      "id": 68,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English2_G1.html)",
+      "lessonId": 4,
+      "topic": "Reading Inference (Weather & Location)",
+      "q": "Read: \"It is a sunny 35°C day, NOT cold. Sara packs her swimsuit, sunglasses, and a sun hat. She leaves her winter coat at home.\"\nWhere is Sara most likely going?",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"18\" y=\"12\" width=\"324\" height=\"76\" rx=\"12\" fill=\"#FEFCE8\" stroke=\"#CA8A04\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"42\" r=\"18\" fill=\"#FACC15\" stroke=\"#EA580C\" stroke-width=\"2\"/><text x=\"66\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">35°C Sunny</text><text x=\"226\" y=\"40\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#0369A1\">✓ Swimsuit + Sunglasses + Hat</text><text x=\"226\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">✗ NO Winter Coat</text></svg>",
+      "options": [
+        "To build a snowman",
+        "To sleep in bed",
+        "To the beach",
+        "To an ice-skating rink"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. อากาศร้อนแดดจัด (sunny 35°C) และไม่ได้หนาว (NOT cold)",
+        "2. Sara เตรียมชุดว่ายน้ำ (swimsuit) แว่นกันแดด และหมวกกันแดด ดังนั้นสถานที่ที่เหมาะที่สุดคือ 'To the beach' (ไปชายหาด/ทะเล)"
+      ],
+      "trap": "อ่านคำว่า winter coat ให้จบประโยคนะครับ โจทย์บอกว่า 'leaves at home' (ทิ้งไว้ที่บ้าน ไม่ได้เอาไป) อย่าหลงไปตอบเรื่องหิมะ!"
+    },
+    {
+      "id": 69,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English2_G1.html)",
+      "lessonId": 4,
+      "topic": "Reading + Math Inference (Selective Counting)",
+      "q": "Read carefully: \"Ben puts 4 bananas and 3 oranges in a basket. Then he eats 1 orange and puts 2 more bananas in.\"\nHow many BANANAS are in the basket now?",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"18\" y=\"14\" width=\"324\" height=\"76\" rx=\"12\" fill=\"#FEFCE8\" stroke=\"#CA8A04\" stroke-width=\"2\"/><text x=\"180\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#854D0E\">Start: 4 bananas + 3 oranges</text><text x=\"180\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" fill=\"#DC2626\">Action: eats 1 orange | adds 2 bananas</text><text x=\"180\" y=\"78\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#16A34A\">Question: How many BANANAS now?</text></svg>",
+      "options": [
+        "5 bananas",
+        "6 bananas",
+        "8 bananas",
+        "4 bananas"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. โจทย์ถามเฉพาะจำนวน 'กล้วย' (BANANAS) ไม่ได้ถามผลไม้ทั้งหมด",
+        "2. เดิมมีกล้วย 4 ลูก → กินส้มไป 1 ลูก (ไม่เกี่ยวกับกล้วย!) → ใส่กล้วยเพิ่มอีก 2 ลูก",
+        "3. จำนวนกล้วยในตะกร้าตอนนี้ = 4 + 2 = 6 bananas"
+      ],
+      "trap": "กับดัก 2 ชั้น! อย่าเอา -1 จากการกินส้มมาลบกล้วย (4-1+2=5) และอย่านับส้มที่เหลือ (2 ลูก) มารวมเป็น 8 นะครับ!"
+    },
+    {
+      "id": 70,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "ASMO / ASMOPSS Primary 1",
+      "lessonId": 4,
+      "topic": "Science Riddle Inference (Traits & Negation)",
+      "q": "Read the clues: \"I have 6 legs and 2 wings. I am NOT a bird. I make sweet honey in a hive.\"\nWhat am I?",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"14\" width=\"328\" height=\"72\" rx=\"12\" fill=\"#FEF9C3\" stroke=\"#CA8A04\" stroke-width=\"2\"/><circle cx=\"74\" cy=\"50\" r=\"22\" fill=\"#FDE047\" stroke=\"#A16207\" stroke-width=\"2\"/><text x=\"74\" y=\"56\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#854D0E\">?</text><text x=\"222\" y=\"36\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#713F12\">✓ 6 legs + 2 wings</text><text x=\"222\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">✗ NOT a bird</text><text x=\"222\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#B45309\">✓ Makes honey in a hive</text></svg>",
+      "options": [
+        "A bee",
+        "A spider",
+        "An ant",
+        "A bird"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. ตัดตัวเลือก: Bird มี 2 ขา และโจทย์บอกว่า NOT a bird | Spider มี 8 ขาและไม่มีปีก | Ant มี 6 ขาแต่ไม่ทำน้ำผึ้ง",
+        "2. สัตว์ที่มี 6 ขา มีปีก และผลิตน้ำผึ้ง (honey) ในรังคือ 'A bee' (ผึ้ง)"
+      ],
+      "trap": "เห็นคำว่า 'wings' (ปีก) แล้วอย่ารีบตอบ bird นะครับ เพราะนกมี 2 ขา ไม่ใช่ 6 ขา!"
+    },
+    {
+      "id": 71,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English2_G1.html)",
+      "lessonId": 4,
+      "topic": "Body Parts & Senses Inference",
+      "q": "Read the riddle: \"You have two of these on the sides of your head. Without them, you cannot hear the school bell or your teacher.\"\nWhat are they?",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"105\" cy=\"50\" r=\"28\" fill=\"#FDE68A\" stroke=\"#D97706\" stroke-width=\"2\"/><ellipse cx=\"73\" cy=\"50\" rx=\"7\" ry=\"12\" fill=\"#FCA5A5\" stroke=\"#DC2626\" stroke-width=\"2\"/><ellipse cx=\"137\" cy=\"50\" rx=\"7\" ry=\"12\" fill=\"#FCA5A5\" stroke=\"#DC2626\" stroke-width=\"2\"/><circle cx=\"95\" cy=\"46\" r=\"2.5\" fill=\"#1E293B\"/><circle cx=\"115\" cy=\"46\" r=\"2.5\" fill=\"#1E293B\"/><path d=\"M95,60 Q105,67 115,60\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2\"/><rect x=\"176\" y=\"20\" width=\"164\" height=\"60\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"258\" y=\"46\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">2 on sides of head</text><text x=\"258\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1D4ED8\">Help you HEAR sound</text></svg>",
+      "options": [
+        "Eyes",
+        "Toes",
+        "Hands",
+        "Ears"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. มีอยู่ 2 ข้างด้านข้างของศีรษะ (sides of your head)",
+        "2. หน้าที่คือใช้ฟังเสียง (hear the school bell) → คือ 'Ears' (หู)"
+      ],
+      "trap": "ระวังจำสลับระหว่าง 'Eyes' (ตา ใช้ดู) กับ 'Ears' (หู ใช้ฟัง) และต้องเป็นรูปพหูพจน์เติม -s เพราะมี 2 ข้างครับ!"
+    },
+    {
+      "id": 72,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English2_G1.html)",
+      "lessonId": 4,
+      "topic": "Pronoun Reference & Health Context",
+      "q": "Read carefully: \"If you eat too much sweet candy and do not brush them every night, they will hurt.\"\nWhat does 'them / they' refer to?",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"18\" y=\"14\" width=\"324\" height=\"72\" rx=\"12\" fill=\"#FEF2F2\" stroke=\"#DC2626\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"50\" r=\"20\" fill=\"#F472B6\" stroke=\"#BE185D\" stroke-width=\"2\"/><text x=\"66\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#FFFFFF\">Candy</text><text x=\"112\" y=\"56\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#DC2626\">➔</text><text x=\"226\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#991B1B\">Do NOT brush ___</text><text x=\"226\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">What will hurt? (ใช้รูปพหูพจน์)</text></svg>",
+      "options": [
+        "Your toes",
+        "Your ears",
+        "Your teeth",
+        "Your shoes"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. อ่านบริบท: กินลูกอมหวานๆ แล้วไม่ยอมแปรง (brush them)",
+        "2. สิ่งที่ต้องแปรงก่อนนอนและจะปวดได้ถ้าไม่แปรงคือ 'Your teeth' (ฟันของคุณ)"
+      ],
+      "trap": "แม้ในประโยคจะไม่มีคำว่า teeth เขียนไว้ตรงๆ แต่คำว่า 'candy' + 'brush them' + 'hurt' เป็นคำใบ้เชื่อมโยงไปหา teeth ครับ"
+    },
+    {
+      "id": 73,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English_EDP_G1.html)",
+      "lessonId": 5,
+      "topic": "Science / EDP English (Sink vs Float)",
+      "q": "In science class, Alex drops a metal key and a wooden ruler into a tub of water. The key goes to the bottom, and the ruler stays on top. Which sentence is TRUE?",
+      "svg": "<svg viewBox=\"0 0 360 110\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"20\" width=\"170\" height=\"76\" rx=\"6\" fill=\"#BAE6FD\" stroke=\"#0284C7\" stroke-width=\"2.5\"/><rect x=\"48\" y=\"16\" width=\"64\" height=\"10\" rx=\"2\" fill=\"#F59E0B\" stroke=\"#92400E\" stroke-width=\"1.5\"/><text x=\"80\" y=\"40\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#92400E\">Wooden ruler</text><circle cx=\"156\" cy=\"80\" r=\"8\" fill=\"#64748B\"/><rect x=\"152\" y=\"76\" width=\"24\" height=\"6\" fill=\"#64748B\"/><text x=\"156\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1E293B\">Metal key</text><rect x=\"216\" y=\"22\" width=\"126\" height=\"68\" rx=\"10\" fill=\"#F0F9FF\" stroke=\"#0284C7\" stroke-width=\"2\"/><text x=\"279\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0369A1\">Top = FLOAT</text><text x=\"279\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E293B\">Bottom = SINK</text></svg>",
+      "options": [
+        "The metal key floats and the ruler sinks.",
+        "The metal key sinks and the wooden ruler floats.",
+        "Both objects sink to the bottom.",
+        "Both objects float on top."
+      ],
+      "answer": 1,
+      "steps": [
+        "1. แปลศัพท์วิทยาศาสตร์ (EDP): 'goes to the bottom' (จมลงก้นอ่าง) = sinks | 'stays on top' (อยู่บนผิวน้ำ) = floats",
+        "2. ดังนั้น กุญแจโลหะจม (metal key sinks) และไม้บรรทัดไม้ลอย (wooden ruler floats)"
+      ],
+      "trap": "ระวังจำสลับคำศัพท์ระหว่าง 'sink' (จม) กับ 'float' (ลอย) นะครับ!"
+    },
+    {
+      "id": 74,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "ASMO / ASMOPSS Primary 1",
+      "lessonId": 5,
+      "topic": "Error Identification (Number + Plural)",
+      "q": "Find the mistake in this sentence: \"My two sister are playing in the garden.\" Which correction makes the sentence right?",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"16\" width=\"332\" height=\"68\" rx=\"12\" fill=\"#FEF2F2\" stroke=\"#DC2626\" stroke-width=\"2\"/><text x=\"180\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#1E293B\">My [two] [sister] [are] [playing] in the garden.</text><text x=\"180\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">มีคำบอกจำนวน two (2 คน) ต้องแก้อะไร?</text></svg>",
+      "options": [
+        "Change 'sister' to 'sisters'",
+        "Change 'are' to 'is'",
+        "Change 'playing' to 'play'",
+        "Change 'My' to 'I'"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. อ่านคำบอกจำนวนหน้าคำนาม: คำว่า 'two' แปลว่า 2 คน (พหูพจน์)",
+        "2. คำว่า 'sister' ต้องเติม -s เป็น 'sisters' เพื่อให้สอดคล้องกับ two และ are"
+      ],
+      "trap": "อย่าไปแก้ 'are' เป็น 'is' ตามคำว่า sister นะครับ เพราะมีเลข 'two' บอกอยู่ชัดเจนว่ามี 2 คน!"
+    },
+    {
+      "id": 75,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English_EDP_G1.html)",
+      "lessonId": 4,
+      "topic": "Question Word Order (Scrambled Cards)",
+      "q": "Look at the 5 word cards: [favorite] [is] [color?] [your] [What]. Put them in the right order to make a correct English question.",
+      "svg": "<svg viewBox=\"0 0 360 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"24\" width=\"68\" height=\"44\" rx=\"8\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"46\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#92400E\">favorite</text><rect x=\"86\" y=\"24\" width=\"42\" height=\"44\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"107\" y=\"51\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">is</text><rect x=\"134\" y=\"24\" width=\"62\" height=\"44\" rx=\"8\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"165\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#15803D\">color?</text><rect x=\"202\" y=\"24\" width=\"58\" height=\"44\" rx=\"8\" fill=\"#FCE7F3\" stroke=\"#DB2777\" stroke-width=\"2\"/><text x=\"231\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#9D174D\">your</text><rect x=\"266\" y=\"24\" width=\"80\" height=\"44\" rx=\"8\" fill=\"#EDE9FE\" stroke=\"#7C3AED\" stroke-width=\"2\"/><text x=\"306\" y=\"51\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#5B21B6\">What</text></svg>",
+      "options": [
+        "What your favorite color is?",
+        "Is what your favorite color?",
+        "Your favorite color is what?",
+        "What is your favorite color?"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. ประโยคคำถาม Wh-Question ต้องขึ้นต้นด้วย 'What' (ตัวพิมพ์ใหญ่)",
+        "2. ตามด้วยกริยา 'is' แล้วค่อยตามด้วยคำนาม 'your favorite color?' → 'What is your favorite color?'"
+      ],
+      "trap": "ระวังเรียงตามภาษาไทยว่า 'What your favorite color is?' นะครับ ในประโยคคำถามภาษาอังกฤษ 'is' ต้องวางหน้า 'your favorite color'!"
+    },
+    {
+      "id": 76,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English_EDP_G1.html)",
+      "lessonId": 5,
+      "topic": "Calendar & School Schedule Logic",
+      "q": "At the end of school today, the teacher smiles and says: \"Have a nice weekend! See you on Monday.\"\nWhat day of the school week is it most likely today?",
+      "svg": "<svg viewBox=\"0 0 360 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"18\" width=\"62\" height=\"54\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#64748B\" stroke-width=\"1.5\"/><text x=\"45\" y=\"49\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">Thu</text><rect x=\"84\" y=\"18\" width=\"72\" height=\"54\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"120\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">Today?</text><text x=\"120\" y=\"62\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1D4ED8\">(School)</text><rect x=\"164\" y=\"18\" width=\"104\" height=\"54\" rx=\"8\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"216\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#92400E\">Sat + Sun</text><text x=\"216\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" fill=\"#B45309\">Weekend!</text><rect x=\"276\" y=\"18\" width=\"70\" height=\"54\" rx=\"8\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"1.5\"/><text x=\"311\" y=\"49\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#15803D\">Monday</text></svg>",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Friday",
+        "Sunday"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. คำว่า 'weekend' (สุดสัปดาห์) คือวันเสาร์และวันอาทิตย์ (Saturday & Sunday)",
+        "2. วันเรียนวันสุดท้ายก่อนเข้าสู่สุดสัปดาห์และก่อนจะเจอกันใหม่วันจันทร์ คือวันศุกร์ ('Friday')"
+      ],
+      "trap": "อ่านโจทย์ให้ครบว่าพูดที่โรงเรียน (At the end of school) และอวยพรให้เที่ยววันหยุดสุดสัปดาห์ จึงต้องเป็นวันศุกร์ ไม่ใช่วันอาทิตย์หรือวันจันทร์ครับ!"
+    },
+    {
+      "id": 77,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English2_G1.html)",
+      "lessonId": 5,
+      "topic": "English Number Pattern & Age Comparison",
+      "q": "Look at the number pattern: Two, Four, Six, ___, Ten.\nAlso, Anna is 6 years old and Leo is 2 years older than Anna.\nWhich English word completes the pattern AND equals Leo's age?",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"14\" width=\"332\" height=\"36\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"180\" y=\"37\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#1E40AF\">Two → Four → Six → [ ??? ] → Ten</text><rect x=\"14\" y=\"58\" width=\"332\" height=\"34\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"180\" y=\"80\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#15803D\">Anna = 6 years | Leo = Anna + 2 years</text></svg>",
+      "options": [
+        "Seven",
+        "Eight",
+        "Nine",
+        "Twelve"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. แบบรูปนับเพิ่มทีละ 2 (Two=2, Four=4, Six=6, ___ , Ten=10) ตัวที่หายไปคือ 8",
+        "2. ตรวจกับอายุ Leo: Anna อายุ 6 ขวบ, Leo แก่กว่า 2 ปี = 6 + 2 = 8 ขวบตรงกันพอดี → ตอบ 'Eight'"
+      ],
+      "trap": "ระวังสับสนคำว่า 'older than' (แก่กว่า = บวกเพิ่ม) กับ 'younger than' และสะกดคำว่า Eight (8) ให้ถูกด้วยนะครับ"
     }
   ]
 }
