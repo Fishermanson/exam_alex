@@ -1763,6 +1763,518 @@
         "2. ตรวจกับอายุ Leo: Anna อายุ 6 ขวบ, Leo แก่กว่า 2 ปี = 6 + 2 = 8 ขวบตรงกันพอดี → ตอบ 'Eight'"
       ],
       "trap": "ระวังสับสนคำว่า 'older than' (แก่กว่า = บวกเพิ่ม) กับ 'younger than' และสะกดคำว่า Eight (8) ให้ถูกด้วยนะครับ"
+    },
+    {
+      "id": 78,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English_G1.html)",
+      "lessonId": 1,
+      "topic": "There is / There are Proximity Trap",
+      "q": "Look at the pencil box: There ___ one ruler and three pencils inside.",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"18\" y=\"14\" width=\"176\" height=\"76\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><rect x=\"32\" y=\"26\" width=\"148\" height=\"16\" rx=\"3\" fill=\"#38BDF8\" stroke=\"#0284C7\" stroke-width=\"1.5\"/><text x=\"106\" y=\"38\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#0C4A6E\">1 Ruler</text><rect x=\"32\" y=\"50\" width=\"110\" height=\"8\" rx=\"2\" fill=\"#F59E0B\"/><rect x=\"32\" y=\"62\" width=\"110\" height=\"8\" rx=\"2\" fill=\"#EF4444\"/><rect x=\"32\" y=\"74\" width=\"110\" height=\"8\" rx=\"2\" fill=\"#22C55E\"/><text x=\"162\" y=\"71\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#92400E\">3 pencils</text><rect x=\"208\" y=\"20\" width=\"134\" height=\"64\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"275\" y=\"46\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">There ___ 1 ruler</text><text x=\"275\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" fill=\"#DC2626\">ดูคำนามตัวแรกหลังช่องว่าง!</text></svg>",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. ในประโยค 'There ___ A and B' กริยา is หรือ are จะผันตามคำนามตัวแรกที่อยู่ติดกับช่องว่าง",
+        "2. คำนามตัวแรกคือ 'one ruler' (ไม้บรรทัด 1 อัน = เอกพจน์) จึงต้องใช้ 'is'"
+      ],
+      "trap": "กับดัก! หลายคนนับรวมของทั้งหมดเป็น 4 ชิ้น (1+3=4) แล้วรีบตอบ are แต่กฎของ There is/are ต้องดูคำนามตัวแรก (one ruler) ครับ!"
+    },
+    {
+      "id": 79,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "ASMO / ASMOPSS Primary 1",
+      "lessonId": 2,
+      "topic": "Phonics: Sound Substitution (CVC)",
+      "q": "Phonics Puzzle: Start with the word 'cat'. Change the first sound /k/ to /f/ (like fish), and change the middle vowel 'a' to short 'i'. What is the new word?",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"18\" y=\"20\" width=\"86\" height=\"64\" rx=\"10\" fill=\"#FEE2E2\" stroke=\"#DC2626\" stroke-width=\"2\"/><text x=\"61\" y=\"52\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"bold\" fill=\"#991B1B\">c a t</text><text x=\"61\" y=\"73\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7F1D1D\">Start word</text><text x=\"126\" y=\"58\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#475569\">➔</text><rect x=\"148\" y=\"16\" width=\"104\" height=\"72\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"200\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#92400E\">c ➔ f (fish)</text><text x=\"200\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#92400E\">a ➔ i (short i)</text><text x=\"200\" y=\"80\" text-anchor=\"middle\" font-size=\"10\" fill=\"#B45309\">keep 't' at the end</text><text x=\"272\" y=\"58\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#475569\">=</text><rect x=\"290\" y=\"24\" width=\"54\" height=\"56\" rx=\"10\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"317\" y=\"59\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#15803D\">???</text></svg>",
+      "options": [
+        "fat",
+        "fin",
+        "sit",
+        "fit"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. เริ่มจากคำว่า 'cat' (c - a - t)",
+        "2. เปลี่ยนพยัญชนะต้น c เป็น f จะได้ f - a - t (fat)",
+        "3. เปลี่ยนสระตรงกลางจาก a เป็น i โดยยังคงตัวท้าย t ไว้ จะได้ f - i - t = 'fit'"
+      ],
+      "trap": "อ่านให้ครบทั้ง 2 ขั้นตอนนะครับ อย่าเปลี่ยนแค่ตัวหน้า (fat) หรือเผลอเปลี่ยนตัวท้าย t เป็น n (fin)!"
+    },
+    {
+      "id": 80,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English2_G1.html)",
+      "lessonId": 3,
+      "topic": "Prepositions & Facing Direction Logic",
+      "q": "Look at the picture: Three students stand in a line FACING the whiteboard on the left (Alex → Ben → Pim). Who is standing IN FRONT OF Ben?",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"16\" width=\"24\" height=\"72\" rx=\"4\" fill=\"#E2E8F0\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"26\" y=\"56\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#1E293B\">Board</text><circle cx=\"96\" cy=\"46\" r=\"16\" fill=\"#3B82F6\"/><polygon points=\"74,46 82,40 82,52\" fill=\"#1D4ED8\"/><text x=\"96\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1D4ED8\">Alex</text><circle cx=\"186\" cy=\"46\" r=\"16\" fill=\"#22C55E\"/><polygon points=\"164,46 172,40 172,52\" fill=\"#15803D\"/><text x=\"186\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#15803D\">Ben</text><circle cx=\"276\" cy=\"46\" r=\"16\" fill=\"#F59E0B\"/><polygon points=\"254,46 262,40 262,52\" fill=\"#B45309\"/><text x=\"276\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#B45309\">Pim</text><text x=\"186\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#DC2626\">ทุกคนหันหน้าไปทางซ้าย (มองกระดาน)</text></svg>",
+      "options": [
+        "The whiteboard only",
+        "Pim",
+        "Alex",
+        "No one"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. สังเกตทิศทางที่ทุกคนหันหน้า (ลูกศรชี้ไปทางซ้ายเข้าหากระดาน)",
+        "2. คนที่อยู่ 'ข้างหน้า' (in front of) ของ Ben คือคนที่อยู่ฝั่งที่ Ben มองไป ซึ่งก็คือ 'Alex'"
+      ],
+      "trap": "ระวังสับสนระหว่าง 'in front of' (ข้างหน้า) กับ 'behind' (ข้างหลัง = Pim) นะครับ ต้องดูทิศที่หน้าหันไปเสมอ!"
+    },
+    {
+      "id": 81,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English_EDP_G1.html)",
+      "lessonId": 5,
+      "topic": "Science / EDP English (Waterproof Material)",
+      "q": "In an Engineering Design (EDP) project, Alex wants to build a toy boat that stays dry and does NOT soak up water. Based on the test table, which material should Alex choose?",
+      "svg": "<svg viewBox=\"0 0 360 110\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"12\" width=\"328\" height=\"86\" rx=\"10\" fill=\"#F0F9FF\" stroke=\"#0284C7\" stroke-width=\"2\"/><text x=\"180\" y=\"31\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0369A1\">EDP Material Water Test</text><line x1=\"16\" y1=\"38\" x2=\"344\" y2=\"38\" stroke=\"#BAE6FD\" stroke-width=\"1.5\"/><text x=\"100\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">Paper: Absorbs water</text><text x=\"260\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">Cotton: Absorbs water</text><text x=\"100\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" fill=\"#334155\">Sponge: Absorbs water</text><text x=\"260\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#16A34A\">Plastic: Waterproof!</text></svg>",
+      "options": [
+        "Paper",
+        "Plastic",
+        "Cotton",
+        "Sponge"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. เรือของเล่นต้องไม่ดูดซับน้ำ (does NOT soak up water / absorbs water)",
+        "2. จากตารางทดลอง วัสดุที่กันน้ำได้ (waterproof) คือ 'Plastic' (พลาสติก)"
+      ],
+      "trap": "จำศัพท์วิทยาศาสตร์สำคัญให้แม่น! 'absorb' = ดูดซับน้ำ (กระดาษ/ผ้าฝ้าย/ฟองน้ำ) ส่วน 'waterproof' = กันน้ำ (พลาสติก) ครับ"
+    },
+    {
+      "id": 82,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Asmopss_Asmo (Alex_English_EDP_G1.html)",
+      "lessonId": 4,
+      "topic": "Reading Inference (Time & School Meals)",
+      "q": "Look at the clock (12:00 PM noon) at school. Tom did NOT bring a sandwich today, so he buys rice and soup in the canteen. What is Tom doing right now?",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"12\" width=\"328\" height=\"80\" rx=\"12\" fill=\"#FEFCE8\" stroke=\"#CA8A04\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"52\" r=\"26\" fill=\"#FFFFFF\" stroke=\"#854D0E\" stroke-width=\"2.5\"/><line x1=\"70\" y1=\"52\" x2=\"70\" y2=\"32\" stroke=\"#DC2626\" stroke-width=\"3\"/><line x1=\"70\" y1=\"52\" x2=\"70\" y2=\"36\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"226\" y=\"40\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#854D0E\">12:00 PM (Noon)</text><text x=\"226\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">At school canteen: rice &amp; soup</text><text x=\"226\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#16A34A\">Which meal is this?</text></svg>",
+      "options": [
+        "Eating lunch",
+        "Eating breakfast",
+        "Eating dinner",
+        "Going to bed"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. เวลา 12:00 PM (noon) คือตอนเที่ยงวัน ที่โรงอาหารของโรงเรียน",
+        "2. มื้ออาหารตอนเที่ยงเรียกว่า 'lunch' (อาหารกลางวัน) → ตอบ 'Eating lunch'"
+      ],
+      "trap": "แยก 3 มื้อให้แม่น: เช้า = breakfast, เที่ยง (noon/12:00 PM) = lunch, เย็น = dinner นะครับ!"
+    },
+    {
+      "id": 83,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "ASMO / ASMOPSS Primary 1",
+      "lessonId": 5,
+      "topic": "Modals (can / can't) & Verb 'has'",
+      "q": "Look at the animal chart and complete BOTH blanks: \"A fish can swim, but it ___ walk on land. A bird can fly, and it ___ two legs.\"",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"14\" width=\"160\" height=\"76\" rx=\"10\" fill=\"#E0F2FE\" stroke=\"#0284C7\" stroke-width=\"2\"/><text x=\"94\" y=\"36\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#0369A1\">Fish (1 ตัว)</text><text x=\"94\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" fill=\"#16A34A\">✓ swim</text><text x=\"94\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#DC2626\">✗ ___ walk</text><rect x=\"186\" y=\"14\" width=\"160\" height=\"76\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"266\" y=\"36\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#92400E\">Bird (1 ตัว)</text><text x=\"266\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" fill=\"#16A34A\">✓ fly</text><text x=\"266\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563EB\">it ___ 2 legs</text></svg>",
+      "options": [
+        "isn't / has",
+        "can / have",
+        "can't / have",
+        "can't / has"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. ช่องแรกมีคำว่า 'but' (แต่) ปลาว่ายน้ำได้ แต่เดินบนบก 'ไม่ได้' → ใช้ 'can't' (หน้ากริยา walk ไม่ใช้ isn't)",
+        "2. ช่องที่สองประธานคือ 'it' (นก 1 ตัว = เอกพจน์) คำว่า 'มี' จึงต้องใช้ 'has' (ไม่ใช่ have)"
+      ],
+      "trap": "กับดัก 2 จุด! หน้ากริยา walk ต้องใช้ can't (ห้ามใช้ isn't) และหลัง it ต้องใช้ has (ห้ามใช้ have แม้ข้างหลังจะเป็น two legs)!"
+    },
+    {
+      "id": 84,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "ASMO / ASMOPSS Primary 1",
+      "lessonId": 1,
+      "topic": "Demonstratives (this / that / these / those)",
+      "q": "Look at the picture: Alex is holding ___ red apple right here in his hand, and far away down the road are ___ two yellow buses.",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"14\" width=\"136\" height=\"76\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#DC2626\" stroke-width=\"2\"/><circle cx=\"82\" cy=\"44\" r=\"16\" fill=\"#EF4444\"/><text x=\"82\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#991B1B\">Near (1 apple)</text><line x1=\"158\" y1=\"52\" x2=\"198\" y2=\"52\" stroke=\"#64748B\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><polygon points=\"198,47 206,52 198,57\" fill=\"#64748B\"/><rect x=\"210\" y=\"14\" width=\"136\" height=\"76\" rx=\"10\" fill=\"#FEFCE8\" stroke=\"#CA8A04\" stroke-width=\"2\"/><rect x=\"228\" y=\"32\" width=\"44\" height=\"22\" rx=\"4\" fill=\"#FACC15\" stroke=\"#A16207\" stroke-width=\"1.5\"/><rect x=\"282\" y=\"32\" width=\"44\" height=\"22\" rx=\"4\" fill=\"#FACC15\" stroke=\"#A16207\" stroke-width=\"1.5\"/><text x=\"278\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#854D0E\">Far (2 buses)</text></svg>",
+      "options": [
+        "that / these",
+        "this / these",
+        "this / those",
+        "these / those"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. แอปเปิลอยู่ใกล้ในมือ (right here) และมี 1 ลูก (เอกพจน์) → ใช้ 'this'",
+        "2. รถบัสอยู่ไกลออกไป (far away) และมี 2 คัน (พหูพจน์) → ใช้ 'those'"
+      ],
+      "trap": "จำตารางนี้ให้แม่น: ใกล้ 1 = this, ใกล้หลาย = these | ไกล 1 = that, ไกลหลาย = those!"
+    },
+    {
+      "id": 85,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "Asmopss_Asmo (Alex_English2_G1.html)",
+      "lessonId": 5,
+      "topic": "ASMO Color Mixing Logic (Blue + Yellow)",
+      "q": "In art class, you mix the color of a clear daytime sky and the color of a ripe banana. What new color do you get?",
+      "svg": "<svg viewBox=\"0 0 360 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"65\" cy=\"46\" r=\"24\" fill=\"#3B82F6\" stroke=\"#1D4ED8\" stroke-width=\"2\"/><text x=\"65\" y=\"85\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1D4ED8\">Sky (Blue)</text><text x=\"115\" y=\"53\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#475569\">+</text><circle cx=\"165\" cy=\"46\" r=\"24\" fill=\"#FACC15\" stroke=\"#CA8A04\" stroke-width=\"2\"/><text x=\"165\" y=\"85\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#A16207\">Banana (Yellow)</text><text x=\"218\" y=\"53\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#475569\">=</text><circle cx=\"280\" cy=\"46\" r=\"26\" fill=\"#F1F5F9\" stroke=\"#64748B\" stroke-width=\"2.5\" stroke-dasharray=\"5 3\"/><text x=\"280\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#334155\">?</text></svg>",
+      "options": [
+        "Purple",
+        "Green",
+        "Orange",
+        "Brown"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. แปลงสิ่งของเป็นสีก่อน: ท้องฟ้ากลางวัน = Blue (น้ำเงิน/ฟ้า) | กล้วยสุก = Yellow (เหลือง)",
+        "2. ผสมสีน้ำเงิน + สีเหลือง (Blue + Yellow) จะได้สีเขียว = 'Green'"
+      ],
+      "trap": "จำแม่สี 3 คู่ของ ASMO ให้แม่น: Red+Yellow=Orange, Blue+Yellow=Green, Red+Blue=Purple!"
+    },
+    {
+      "id": 86,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "Asmopss_Asmo (Alex_English2_G1.html)",
+      "lessonId": 5,
+      "topic": "ASMO Color Mixing Logic (Black + White)",
+      "q": "Mix the color of a dark bat in a night cave and the color of fresh milk in a glass. What color do you get?",
+      "svg": "<svg viewBox=\"0 0 360 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"65\" cy=\"46\" r=\"24\" fill=\"#111827\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"65\" y=\"85\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E293B\">Bat (Black)</text><text x=\"115\" y=\"53\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#475569\">+</text><circle cx=\"165\" cy=\"46\" r=\"24\" fill=\"#FFFFFF\" stroke=\"#94A3B8\" stroke-width=\"2\"/><text x=\"165\" y=\"85\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">Milk (White)</text><text x=\"218\" y=\"53\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#475569\">=</text><circle cx=\"280\" cy=\"46\" r=\"26\" fill=\"#E2E8F0\" stroke=\"#64748B\" stroke-width=\"2.5\" stroke-dasharray=\"5 3\"/><text x=\"280\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#334155\">?</text></svg>",
+      "options": [
+        "Gray",
+        "Pink",
+        "Orange",
+        "Blue"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. ค้างคาวในถ้ำมืดมีสีดำ (Black) และนมสดมีสีขาว (White)",
+        "2. ผสมสีดำ + สีขาว (Black + White) จะได้สีเทา = 'Gray' (หรือ Grey)"
+      ],
+      "trap": "ระวังสับสนระหว่าง 'Pink' (เกิดจากสีแดง + สีขาว) กับ 'Gray' (เกิดจากสีดำ + สีขาว) นะครับ!"
+    },
+    {
+      "id": 87,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "ASMOPSS Primary 1",
+      "lessonId": 5,
+      "topic": "ASMOPSS Animal Riddle & Multi-step Counting",
+      "q": "Read the riddle carefully: \"I have 4 legs and a long tail. I catch mice and say 'meow'.\"\nHow many legs do THREE of these animals have in total?",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"14\" width=\"176\" height=\"72\" rx=\"10\" fill=\"#FFF7ED\" stroke=\"#EA580C\" stroke-width=\"2\"/><text x=\"104\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#9A3412\">4 legs + long tail</text><text x=\"104\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Catches mice, says 'meow'</text><text x=\"104\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">1 animal = ? legs</text><rect x=\"206\" y=\"14\" width=\"138\" height=\"72\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"275\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">3 animals</text><text x=\"275\" y=\"68\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">Total legs = ???</text></svg>",
+      "options": [
+        "4 legs",
+        "8 legs",
+        "7 legs",
+        "12 legs"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. ถอดรหัสปริศนา: สัตว์ที่จับหนูและร้องเหมียวๆ คือแมว (cat) ซึ่ง 1 ตัวมี 4 ขา",
+        "2. โจทย์ถามจำนวนขาทั้งหมดของสัตว์นี้ 3 ตัว (THREE of these animals) = 4 + 4 + 4 = 12 legs"
+      ],
+      "trap": "กับดักยอดฮิตของข้อสอบแข่งขัน! อ่านคำถามบรรทัดสุดท้ายให้จบนะครับ เขาไม่ได้ถามว่ามีกี่ขาต่อ 1 ตัว (4) หรือจับ 3 + 4 = 7!"
+    },
+    {
+      "id": 88,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "Asmopss_Asmo (Alex_English_EDP_G1.html)",
+      "lessonId": 4,
+      "topic": "ASMOPSS Action Verb Deduction",
+      "q": "Read the 3 clues: \"Tom is NOT standing on the floor. He is NOT lying down sleeping. He is on a wooden chair reading a book.\"\nWhat is Tom doing?",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"14\" width=\"328\" height=\"72\" rx=\"12\" fill=\"#F5F3FF\" stroke=\"#7C3AED\" stroke-width=\"2\"/><text x=\"102\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">✗ NOT standing</text><text x=\"102\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">✗ NOT sleeping</text><rect x=\"196\" y=\"24\" width=\"134\" height=\"52\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"263\" y=\"47\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#15803D\">✓ On a chair</text><text x=\"263\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#166534\">What is he doing?</text></svg>",
+      "options": [
+        "Running",
+        "Swimming",
+        "Sitting",
+        "Jumping"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. ตัดสิ่งที่ไม่ได้ทำ: ไม่ได้ยืน (NOT standing) และไม่ได้นอน (NOT sleeping)",
+        "2. การอยู่บนเก้าอี้ (on a chair) เพื่ออ่านหนังสือคือการ 'นั่ง' = 'Sitting'"
+      ],
+      "trap": "ระวังจำสลับระหว่าง 'standing' (ยืน) กับ 'sitting' (นั่ง) นะครับ"
+    },
+    {
+      "id": 89,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "ASMO English Primary 1",
+      "lessonId": 4,
+      "topic": "ASMO Antonyms (Opposite Pairs) in Context",
+      "q": "Read the comparison: \"An elephant is HUGE, so a small ant is the opposite of huge. A turtle is SLOW, so a cheetah is the opposite of slow.\"\nWhich pair describes the ant and the cheetah?",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"14\" width=\"158\" height=\"76\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"95\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">Elephant = HUGE</text><text x=\"95\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" fill=\"#64748B\">opposite ➔</text><text x=\"95\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">Ant = ???</text><rect x=\"186\" y=\"14\" width=\"158\" height=\"76\" rx=\"10\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"265\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#15803D\">Turtle = SLOW</text><text x=\"265\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" fill=\"#64748B\">opposite ➔</text><text x=\"265\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">Cheetah = ???</text></svg>",
+      "options": [
+        "big / fast",
+        "tiny / fast",
+        "tiny / heavy",
+        "tall / quiet"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. หาคำตรงข้าม (opposite) ของคำว่า HUGE (ใหญ่มหึมา) → คือ 'tiny' (เล็กจิ๋ว)",
+        "2. หาคำตรงข้ามของคำว่า SLOW (ช้า) → คือ 'fast' (เร็ว) → ตอบ 'tiny / fast'"
+      ],
+      "trap": "เช็กความหมายทั้ง 2 คำ! 'big' มีความหมายใกล้เคียง huge ไม่ใช่คำตรงข้าม ส่วน 'tiny' แปลว่าเล็กมากๆ ครับ"
+    },
+    {
+      "id": 90,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "Asmopss_Asmo (Alex_English2_G1.html)",
+      "lessonId": 5,
+      "topic": "ASMOPSS Word-Math & Condition Trap",
+      "q": "You have 10 fingers on your hands and 10 toes on your feet. If you put on thick socks that cover ALL your toes, how many fingers and toes can you still SEE?",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"14\" width=\"154\" height=\"76\" rx=\"10\" fill=\"#ECFDF5\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"93\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#15803D\">Hands: 10 fingers</text><text x=\"93\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#166534\">✓ Visible (มองเห็น)</text><rect x=\"190\" y=\"14\" width=\"154\" height=\"76\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#DC2626\" stroke-width=\"2\"/><text x=\"267\" y=\"42\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#991B1B\">Feet: 10 toes</text><text x=\"267\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">✗ Covered by socks!</text></svg>",
+      "options": [
+        "Ten",
+        "Twenty",
+        "Zero",
+        "Fifteen"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. ทั้งหมดมีนิ้วมือ 10 นิ้ว + นิ้วเท้า 10 นิ้ว = 20 นิ้ว",
+        "2. แต่โจทย์บอกว่าใส่ถุงเท้าปิดนิ้วเท้าทั้งหมด (cover ALL your toes) จึงมองไม่เห็นนิ้วเท้า",
+        "3. นิ้วที่ยังมองเห็นได้ (can still SEE) จึงมีแค่นิ้วมือ = 10 นิ้ว ('Ten')"
+      ],
+      "trap": "กับดักของ ASMOPSS! เห็น 10 fingers + 10 toes แล้วอย่ารีบตอบ Twenty (20) นะครับ เพราะถุงเท้าปิดนิ้วเท้าไว้หมดแล้ว!"
+    },
+    {
+      "id": 91,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "ASMO / Kangaroo English Primary 1",
+      "lessonId": 4,
+      "topic": "Ordinal Numbers & Line Position Logic",
+      "q": "Five animals stand in a race line from 1st to 5th: 1st = Rabbit, 2nd = Duck, 3rd = Frog, 4th = Cat, 5th = Turtle. Which animal is RIGHT AFTER the 2nd animal and RIGHT BEFORE the 4th animal?",
+      "svg": "<svg viewBox=\"0 0 360 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"20\" width=\"62\" height=\"54\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#64748B\" stroke-width=\"1.5\"/><text x=\"43\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1st</text><text x=\"43\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1E293B\">Rabbit</text><rect x=\"80\" y=\"20\" width=\"62\" height=\"54\" rx=\"8\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"111\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#92400E\">2nd</text><text x=\"111\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" fill=\"#78350F\">Duck</text><rect x=\"148\" y=\"20\" width=\"64\" height=\"54\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"180\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1E40AF\">3rd</text><text x=\"180\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">???</text><rect x=\"218\" y=\"20\" width=\"62\" height=\"54\" rx=\"8\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"249\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#92400E\">4th</text><text x=\"249\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" fill=\"#78350F\">Cat</text><rect x=\"286\" y=\"20\" width=\"62\" height=\"54\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#64748B\" stroke-width=\"1.5\"/><text x=\"317\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">5th</text><text x=\"317\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1E293B\">Turtle</text></svg>",
+      "options": [
+        "Duck",
+        "Rabbit",
+        "Cat",
+        "Frog"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. ลำดับที่ 2 (2nd) คือ Duck และลำดับที่ 4 (4th) คือ Cat",
+        "2. ตัวที่อยู่ถัดจากคนที่ 2 (right after 2nd) และอยู่ก่อนหน้าคนที่ 4 (right before 4th) คือลำดับที่ 3 (3rd) = 'Frog'"
+      ],
+      "trap": "เช็กศัพท์ลำดับที่ (Ordinal Numbers): 1st (first), 2nd (second), 3rd (third), 4th (fourth), 5th (fifth) ให้แม่นนะครับ!"
+    },
+    {
+      "id": 92,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "Asmopss_Asmo (Alex_English_EDP_G1.html)",
+      "lessonId": 3,
+      "topic": "ASMOPSS Social Etiquette Dialogue",
+      "q": "Your classmate sneezes loudly in class: \"Achoo!\" What is the polite English phrase you say to him, and what does he reply?",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"18\" y=\"16\" width=\"130\" height=\"68\" rx=\"12\" fill=\"#FEF2F2\" stroke=\"#DC2626\" stroke-width=\"2\"/><text x=\"83\" y=\"46\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#991B1B\">\"Achoo!\"</text><text x=\"83\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" fill=\"#7F1D1D\">(Friend sneezes)</text><text x=\"168\" y=\"56\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#64748B\">➔</text><rect x=\"188\" y=\"16\" width=\"154\" height=\"68\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"265\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E40AF\">You: \"___!\"</text><text x=\"265\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#15803D\">Friend: \"___!\"</text></svg>",
+      "options": [
+        "\"Good night!\" / \"See you!\"",
+        "\"I am sorry!\" / \"Goodbye!\"",
+        "\"Bless you!\" / \"Thank you!\"",
+        "\"You are welcome!\" / \"Hello!\""
+      ],
+      "answer": 2,
+      "steps": [
+        "1. เมื่อมีคนจาม (sneeze) มารยาทสากลในภาษาอังกฤษจะพูดอวยพรว่า 'Bless you!' (ขอให้สุขภาพดี)",
+        "2. คนที่ได้รับคำอวยพรก็จะตอบกลับอย่างสุภาพว่า 'Thank you!'"
+      ],
+      "trap": "จำสำนวนเฉพาะสถานการณ์นี้ให้แม่นนะครับ เวลาเพื่อนจามไม่พูดว่า 'I am sorry' แต่เพื่อนรอบข้างจะพูด 'Bless you!' ครับ"
+    },
+    {
+      "id": 93,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "ASMO English Primary 1",
+      "lessonId": 5,
+      "topic": "ASMO Multi-Step Calendar Deduction",
+      "q": "Read carefully: \"Yesterday was Sunday. Tomorrow will be Tuesday.\" What day will it be TWO days AFTER tomorrow?",
+      "svg": "<svg viewBox=\"0 0 360 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"20\" width=\"64\" height=\"52\" rx=\"8\" fill=\"#FEE2E2\" stroke=\"#DC2626\" stroke-width=\"1.5\"/><text x=\"44\" y=\"42\" text-anchor=\"middle\" font-size=\"10\" fill=\"#991B1B\">Yesterday</text><text x=\"44\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#7F1D1D\">Sun</text><rect x=\"84\" y=\"20\" width=\"64\" height=\"52\" rx=\"8\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"2\"/><text x=\"116\" y=\"42\" text-anchor=\"middle\" font-size=\"10\" fill=\"#854D0E\">Today</text><text x=\"116\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#713F12\">Mon</text><rect x=\"156\" y=\"20\" width=\"64\" height=\"52\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"188\" y=\"42\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1E40AF\">Tomorrow</text><text x=\"188\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1D4ED8\">Tue</text><rect x=\"228\" y=\"20\" width=\"54\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#94A3B8\" stroke-width=\"1.5\"/><text x=\"255\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">+1</text><rect x=\"290\" y=\"20\" width=\"58\" height=\"52\" rx=\"8\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"319\" y=\"42\" text-anchor=\"middle\" font-size=\"10\" fill=\"#166534\">+2</text><text x=\"319\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#DC2626\">???</text></svg>",
+      "options": [
+        "Tuesday",
+        "Thursday",
+        "Wednesday",
+        "Friday"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. เมื่อวาน (Yesterday) = Sunday, พรุ่งนี้ (Tomorrow) = Tuesday → แสดงว่าวันนี้ (Today) คือ Monday",
+        "2. โจทย์ถาม '2 วันหลังวันพรุ่งนี้' (TWO days AFTER tomorrow) จึงเริ่มนับจาก Tuesday",
+        "3. +1 วันจาก Tuesday คือ Wednesday, +2 วันคือ 'Thursday' (วันพฤหัสบดี)"
+      ],
+      "trap": "กับดัก 2 ชั้น! อย่าเผลอนับ +2 วันจาก 'วันนี้' (Monday → Wednesday) นะครับ โจทย์ถาม +2 วันจาก 'tomorrow' (วันพรุ่งนี้ = Tuesday)!"
+    },
+    {
+      "id": 94,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "ASMOPSS 300 Vocabulary Primary",
+      "lessonId": 2,
+      "topic": "Homophones in Context (sea / see)",
+      "q": "Complete the two sentences with the right homophones:\n1) Fish swim in the deep blue ___.\n2) We use our eyes to ___ bright stars at night.",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"14\" width=\"156\" height=\"72\" rx=\"10\" fill=\"#E0F2FE\" stroke=\"#0284C7\" stroke-width=\"2\"/><path d=\"M36,52 Q56,42 76,52 T116,52 T152,52\" fill=\"none\" stroke=\"#0284C7\" stroke-width=\"3\"/><text x=\"94\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0369A1\">1) Deep blue ___</text><text x=\"94\" y=\"76\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0C4A6E\">(ทะเล)</text><rect x=\"188\" y=\"14\" width=\"156\" height=\"72\" rx=\"10\" fill=\"#1E293B\" stroke=\"#7C3AED\" stroke-width=\"2\"/><ellipse cx=\"266\" cy=\"54\" rx=\"22\" ry=\"12\" fill=\"#FFFFFF\"/><circle cx=\"266\" cy=\"54\" r=\"6\" fill=\"#1E293B\"/><text x=\"266\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#FDE047\">2) Eyes ___ stars</text><text x=\"266\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" fill=\"#CBD5E1\">(มองเห็น)</text></svg>",
+      "options": [
+        "sea / see",
+        "see / sea",
+        "see / see",
+        "sea / sea"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. ช่องแรกหมายถึง 'ทะเลสีฟ้าลึก' → คำนามคือ 'sea' (s-e-a)",
+        "2. ช่องที่สองหมายถึง 'ใช้ตามองเห็นดาว' → คำกริยาคือ 'see' (s-e-e)"
+      ],
+      "trap": "คำพ้องเสียงออกเสียง 'ซี' เหมือนกัน! จำง่ายๆ ว่า 'sea' (มีตัว a) = ทะเล (คล้ายคำว่า beach/water), 'see' (ee สองตัวเหมือนตา 2 ข้าง) = มองเห็น!"
+    },
+    {
+      "id": 95,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "Asmopss_Asmo (นามนับไม่ได้.pdf)",
+      "lessonId": 1,
+      "topic": "Countable vs Uncountable Nouns Trap",
+      "q": "Look at the snack table: \"I am thirsty and hungry! Can I have ___ water and ___ orange, please?\"",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"14\" width=\"154\" height=\"72\" rx=\"10\" fill=\"#E0F2FE\" stroke=\"#0284C7\" stroke-width=\"2\"/><polygon points=\"75,26 111,26 105,64 81,64\" fill=\"#38BDF8\" stroke=\"#0369A1\" stroke-width=\"2\"/><text x=\"93\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#0369A1\">___ water (นับไม่ได้)</text><rect x=\"190\" y=\"14\" width=\"154\" height=\"72\" rx=\"10\" fill=\"#FFF7ED\" stroke=\"#EA580C\" stroke-width=\"2\"/><circle cx=\"267\" cy=\"44\" r=\"18\" fill=\"#F97316\" stroke=\"#C2410C\" stroke-width=\"2\"/><text x=\"267\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#9A3412\">___ orange (1 ลูก)</text></svg>",
+      "options": [
+        "a / an",
+        "many / an",
+        "an / a",
+        "some / an"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. 'water' (น้ำ) เป็นคำนามนับไม่ได้ (uncountable noun) จึงห้ามใช้ a/an หรือ many ต้องใช้ 'some' (น้ำจำนวนหนึ่ง)",
+        "2. 'orange' (ส้ม 1 ผล) นับได้และขึ้นต้นด้วยสระ o จึงต้องใช้ 'an'"
+      ],
+      "trap": "กับดักข้อสอบ ASMOPSS! ห้ามตอบ 'a water' หรือ 'many water' เพราะน้ำเป็นของเหลว นับไม่ได้เป็น 1 น้ำ 2 น้ำ ต้องใช้ some water ครับ!"
+    },
+    {
+      "id": 96,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "ASMOPSS Primary 1",
+      "lessonId": 4,
+      "topic": "Schedule Reading & Exclusion Logic",
+      "q": "Look at Alex's Monday school timetable: [8:30 English] [9:30 Math] [10:30 P.E. (Sports)]. Which item is NOT needed in Alex's backpack for Monday?",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"14\" width=\"332\" height=\"72\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"180\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0F172A\">Monday Timetable</text><rect x=\"28\" y=\"44\" width=\"94\" height=\"32\" rx=\"6\" fill=\"#EDE9FE\" stroke=\"#7C3AED\" stroke-width=\"1.5\"/><text x=\"75\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#5B21B6\">8:30 English</text><rect x=\"133\" y=\"44\" width=\"94\" height=\"32\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"1.5\"/><text x=\"180\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1E40AF\">9:30 Math</text><rect x=\"238\" y=\"44\" width=\"94\" height=\"32\" rx=\"6\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"1.5\"/><text x=\"285\" y=\"64\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#15803D\">10:30 P.E.</text></svg>",
+      "options": [
+        "An English storybook",
+        "A ruler for shapes",
+        "A paintbrush and watercolor",
+        "Running shoes"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. วันจันทร์เรียน 3 วิชา: English (ใช้นิทานภาษาอังกฤษ), Math (ใช้ไม้บรรทัด), P.E. พลศึกษา (ใช้รองเท้ากีฬา)",
+        "2. วันจันทร์ 'ไม่มี' วิชาศิลปะ (Art) ดังนั้นสิ่งที่ไม่ต้องเตรียมไปคือ 'A paintbrush and watercolor' (พู่กันและสีน้ำ)"
+      ],
+      "trap": "อ่านคำว่า 'NOT needed' (ไม่จำเป็นต้องใช้) ให้ชัดนะครับ และรู้จักคำย่อ P.E. (Physical Education = วิชาพลศึกษา) ด้วย!"
+    },
+    {
+      "id": 97,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "ASMO / Kangaroo English Primary 1",
+      "lessonId": 5,
+      "topic": "3x3 Logic Grid Deduction (Pets)",
+      "q": "Three friends (Ann, Ben, Dan) each have 1 different pet: a dog, a bird, or a fish.\n1) Ann's pet has wings and can fly.\n2) Ben's pet swims in water and has no legs.\nWhich pet does Dan have?",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"12\" width=\"320\" height=\"82\" rx=\"10\" fill=\"#F5F3FF\" stroke=\"#7C3AED\" stroke-width=\"2\"/><text x=\"95\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#5B21B6\">Ann ➔ wings / fly</text><text x=\"95\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">Ben ➔ swims / water</text><text x=\"95\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">Dan ➔ ???</text><rect x=\"205\" y=\"22\" width=\"120\" height=\"62\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><text x=\"265\" y=\"42\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">Pets Available:</text><text x=\"265\" y=\"60\" text-anchor=\"middle\" font-size=\"11\" fill=\"#475569\">dog | bird | fish</text><text x=\"265\" y=\"76\" text-anchor=\"middle\" font-size=\"10\" fill=\"#16A34A\">(1 each, no repeats)</text></svg>",
+      "options": [
+        "A bird",
+        "A dog",
+        "A fish",
+        "A duck"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. สัตว์ของ Ann มีปีกและบินได้ → Ann เลี้ยงนก (bird)",
+        "2. สัตว์ของ Ben ว่ายน้ำและไม่มีขา → Ben เลี้ยงปลา (fish)",
+        "3. สัตว์ที่เหลือเพียงชนิดเดียวสำหรับ Dan คือ 'A dog' (สุนัข)"
+      ],
+      "trap": "ห้ามตอบ A duck เพราะในตัวเลือกสัตว์เลี้ยงของโจทย์มีแค่ dog, bird, fish 3 ชนิดเท่านั้น!"
+    },
+    {
+      "id": 98,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "Cambridge Starters / ASMOPSS",
+      "lessonId": 3,
+      "topic": "Visual Preposition & Selective Counting",
+      "q": "Look carefully at the picture! Add together: (Red balls UNDER the table) + (Blue balls ON the chair). What is the total?",
+      "svg": "<svg viewBox=\"0 0 360 115\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"52\" width=\"140\" height=\"12\" rx=\"2\" fill=\"#B45309\"/><rect x=\"34\" y=\"64\" width=\"10\" height=\"40\" fill=\"#78350F\"/><rect x=\"144\" y=\"64\" width=\"10\" height=\"40\" fill=\"#78350F\"/><circle cx=\"94\" cy=\"40\" r=\"10\" fill=\"#EF4444\" stroke=\"#991B1B\" stroke-width=\"1.5\"/><circle cx=\"70\" cy=\"92\" r=\"10\" fill=\"#EF4444\" stroke=\"#991B1B\" stroke-width=\"1.5\"/><circle cx=\"114\" cy=\"92\" r=\"10\" fill=\"#EF4444\" stroke=\"#991B1B\" stroke-width=\"1.5\"/><text x=\"94\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#92400E\">Table</text><rect x=\"226\" y=\"24\" width=\"10\" height=\"44\" fill=\"#475569\"/><rect x=\"226\" y=\"60\" width=\"76\" height=\"10\" rx=\"2\" fill=\"#64748B\"/><rect x=\"292\" y=\"70\" width=\"10\" height=\"34\" fill=\"#475569\"/><rect x=\"226\" y=\"70\" width=\"10\" height=\"34\" fill=\"#475569\"/><circle cx=\"246\" cy=\"48\" r=\"9\" fill=\"#3B82F6\" stroke=\"#1D4ED8\" stroke-width=\"1.5\"/><circle cx=\"268\" cy=\"48\" r=\"9\" fill=\"#3B82F6\" stroke=\"#1D4ED8\" stroke-width=\"1.5\"/><circle cx=\"290\" cy=\"48\" r=\"9\" fill=\"#3B82F6\" stroke=\"#1D4ED8\" stroke-width=\"1.5\"/><circle cx=\"264\" cy=\"92\" r=\"9\" fill=\"#3B82F6\" stroke=\"#1D4ED8\" stroke-width=\"1.5\"/><text x=\"264\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">Chair</text></svg>",
+      "options": [
+        "Five",
+        "Four",
+        "Six",
+        "Seven"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. นับลูกบอลสีแดง 'ใต้' โต๊ะ (UNDER the table) = 2 ลูก (ไม่นับลูกสีแดงที่อยู่บนโต๊ะ)",
+        "2. นับลูกบอลสีฟ้า 'บน' เก้าอี้ (ON the chair) = 3 ลูก (ไม่นับลูกสีฟ้าที่อยู่ใต้เก้าอี้)",
+        "3. รวมกันได้ 2 + 3 = 5 ลูก ('Five')"
+      ],
+      "trap": "กับดักภาพ! ในภาพมีบอลแดงทั้งหมด 3 ลูก และบอลฟ้าทั้งหมด 4 ลูก (รวม 7) ต้องคัดเฉพาะตำแหน่ง UNDER table และ ON chair เท่านั้น!"
+    },
+    {
+      "id": 99,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "Asmopss_Asmo (Alex_English_EDP_G1.html)",
+      "lessonId": 5,
+      "topic": "Weather Condition & Double Negation",
+      "q": "Read the weather forecast: \"Today is NOT sunny and NOT snowy. Heavy rain is falling from dark gray clouds.\" Which TWO items should Alex wear outside?",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"16\" y=\"12\" width=\"328\" height=\"80\" rx=\"12\" fill=\"#E2E8F0\" stroke=\"#475569\" stroke-width=\"2\"/><path d=\"M52,46 Q68,26 88,36 Q106,24 124,46 L52,46 Z\" fill=\"#64748B\"/><line x1=\"64\" y1=\"54\" x2=\"58\" y2=\"72\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><line x1=\"86\" y1=\"54\" x2=\"80\" y2=\"72\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><line x1=\"108\" y1=\"54\" x2=\"102\" y2=\"72\" stroke=\"#2563EB\" stroke-width=\"2.5\"/><text x=\"226\" y=\"40\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#DC2626\">✗ NOT sunny | ✗ NOT snowy</text><text x=\"226\" y=\"64\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1D4ED8\">✓ Heavy rain falling!</text></svg>",
+      "options": [
+        "Sunglasses and shorts",
+        "Winter scarf and mittens",
+        "Swimsuit and flip-flops",
+        "Raincoat and rubber boots"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. ตัดสภาพอากาศที่ไม่ใช่: ไม่แดดจ้า (NOT sunny -> ไม่ใช้แว่นกันแดด) และไม่มีหิมะ (NOT snowy -> ไม่ใช้ถุงมือกันหิมะ)",
+        "2. ฝนตกหนัก (heavy rain) จึงต้องสวมเสื้อกันฝนและรองเท้าบูทกันน้ำ = 'Raincoat and rubber boots'"
+      ],
+      "trap": "จำศัพท์อากาศและเครื่องแต่งกาย: rainy -> raincoat & boots, sunny -> sunglasses & hat, snowy -> scarf & mittens!"
+    },
+    {
+      "id": 100,
+      "tier": "national",
+      "tierLabel": "แข่งขันระดับประเทศ",
+      "source": "Asmopss_Asmo (STEM Bilingual P1)",
+      "lessonId": 5,
+      "topic": "STEM Bilingual Reading (Plant Growth)",
+      "q": "Read the science note: \"Green plants need BOTH water and sunlight to grow well. Seed A gets water and sunlight. Seed B gets sunlight, NO water. Seed C gets water, NO sunlight (inside a dark box).\" Which seed grows into the healthiest green plant after 2 weeks?",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"14\" width=\"104\" height=\"76\" rx=\"10\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"66\" y=\"36\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#15803D\">Pot A</text><text x=\"66\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" fill=\"#166534\">✓ Water</text><text x=\"66\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" fill=\"#166534\">✓ Sunlight</text><rect x=\"128\" y=\"14\" width=\"104\" height=\"76\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"180\" y=\"36\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#92400E\">Pot B</text><text x=\"180\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" fill=\"#DC2626\">✗ NO Water</text><text x=\"180\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" fill=\"#92400E\">✓ Sunlight</text><rect x=\"242\" y=\"14\" width=\"104\" height=\"76\" rx=\"10\" fill=\"#E2E8F0\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"294\" y=\"36\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#1E293B\">Pot C</text><text x=\"294\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" fill=\"#16A34A\">✓ Water</text><text x=\"294\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" fill=\"#DC2626\">✗ Dark Box</text></svg>",
+      "options": [
+        "Seed C",
+        "Seed B",
+        "Seed A",
+        "Seeds B and C"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. อ่านเงื่อนไขทางวิทยาศาสตร์: พืชสีเขียวต้องการทั้งน้ำ (water) และแสงแดด (sunlight)",
+        "2. กระถาง B ขาดน้ำ, กระถาง C ขาดแสงแดด (อยู่ในกล่องมืด)",
+        "3. มีเพียง 'Seed A' ที่ได้รับครบทั้งน้ำและแสงแดด จึงเติบโตแข็งแรงและมีใบสีเขียวที่สุด"
+      ],
+      "trap": "คำว่า 'BOTH' (ทั้งสองอย่าง) สำคัญมาก! ขาดอย่างใดอย่างหนึ่ง (B หรือ C) ต้นไม้จะไม่แข็งแรงเท่ากระถาง A ครับ"
     }
   ]
 }

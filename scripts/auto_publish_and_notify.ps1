@@ -1,4 +1,4 @@
-$WorkDir = "d:\Antigravity_project\alex-gifted-tutor"
+﻿$WorkDir = "d:\Antigravity_project\alex-gifted-tutor"
 $LogFile = Join-Path $WorkDir "auto_publish.log"
 $PythonExe = "python"
 

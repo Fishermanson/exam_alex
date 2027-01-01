@@ -79,20 +79,20 @@
       "subject_th": "ภาษาอังกฤษ",
       "data_file": "data/p1/eng.json",
       "target_questions": 100,
-      "current_questions": 77,
+      "current_questions": 100,
       "current_lessons": 5,
-      "status": "in_progress",
+      "status": "done",
       "source_hints": [
         "Asmopss_Asmo (English & ASMOPSS 300 Vocab)",
         "references/curriculum_p1_p3.md"
       ],
       "tier_counts": {
         "medium": 30,
-        "hard": 23,
+        "hard": 30,
         "basic": 20,
-        "national": 4
+        "national": 20
       },
-      "last_updated": "2027-01-01 07:02:29",
+      "last_updated": "2027-01-01 19:02:37",
       "tier_targets": {
         "basic": 20,
         "medium": 30,
