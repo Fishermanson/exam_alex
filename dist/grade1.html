@@ -1034,7 +1034,7 @@
            ========================================================= */
         const DEFAULT_GRADE = 1;
         const BUILD_MODE = "split";
-        const GRADE_COUNTS = {"1_eng": 100, "1_history": 2, "1_math": 150, "1_sci": 125, "1_thai": 26};
+        const GRADE_COUNTS = {"1_eng": 100, "1_history": 2, "1_math": 150, "1_sci": 125, "1_thai": 51};
         const GRADE_TARGETS = {"1_math": 150, "1_sci": 125, "1_eng": 100, "1_thai": 100, "1_social": 100, "1_history": 100, "1_career": 100, "1_health": 100, "1_chinese": 100, "2_math": 150, "2_sci": 125, "2_eng": 100, "2_thai": 100, "2_social": 100, "2_history": 100, "2_career": 100, "2_health": 100, "2_chinese": 100, "3_math": 150, "3_sci": 150, "3_eng": 100, "3_thai": 100, "3_social": 100, "3_history": 100, "3_career": 100, "3_health": 100, "3_chinese": 100, "4_math": 125, "4_sci": 125, "4_eng": 100, "4_thai": 100, "4_social": 100, "4_history": 100, "4_career": 100, "4_health": 100, "4_chinese": 100, "5_math": 125, "5_sci": 150, "5_eng": 100, "5_thai": 100, "5_social": 100, "5_history": 100, "5_career": 100, "5_health": 100, "5_chinese": 100, "6_math": 150, "6_sci": 150, "6_eng": 100, "6_thai": 100, "6_social": 100, "6_history": 100, "6_career": 100, "6_health": 100, "6_chinese": 100};
 
         const GRADES = [
@@ -10380,6 +10380,564 @@
         "3. ตอนจบ: ลูกหมีแบ่งน้ำผึ้งให้กระรอก (ก) → ลำดับคือ (ข) → (ค) → (ง) → (ก)"
       ],
       "trap": "สังเกตคำเชื่อม 'แต่...' ใน (ค) ต้องตามหลังการเจอโถน้ำผึ้ง (ข) และคำว่า 'จึงแบ่ง...' ใน (ก) ต้องอยู่หลังเปิดโถได้แล้ว (ง) ครับ"
+    },
+    {
+      "id": 27,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai Logic",
+      "lessonId": 1,
+      "topic": "จับคู่เสียงวรรณยุกต์เดียวกันต่างรูป",
+      "q": "ดูบัตรคำทั้ง 4 ใบในภาพ แม้แต่ละใบจะมีรูปไม้เอก-ไม้โทต่างกัน แต่มีอยู่ 1 คู่ที่ออกเสียงวรรณยุกต์เป็น 'เสียงโท' เหมือนกันทั้งคู่ คือคู่ใด?",
+      "svg": "<svg viewBox=\"0 0 360 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"16\" width=\"76\" height=\"62\" rx=\"10\" fill=\"#FFF1F2\" stroke=\"#E11D48\" stroke-width=\"2\"/><text x=\"50\" y=\"35\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#E11D48\">A</text><text x=\"50\" y=\"62\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#9F1239\">พ่อ</text><rect x=\"98\" y=\"16\" width=\"76\" height=\"62\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"136\" y=\"35\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563EB\">B</text><text x=\"136\" y=\"62\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#1E3A8A\">ปู่</text><rect x=\"184\" y=\"16\" width=\"76\" height=\"62\" rx=\"10\" fill=\"#FFF1F2\" stroke=\"#E11D48\" stroke-width=\"2\"/><text x=\"222\" y=\"35\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#E11D48\">C</text><text x=\"222\" y=\"62\" text-anchor=\"middle\" font-size=\"21\" font-weight=\"bold\" fill=\"#9F1239\">แก้ว</text><rect x=\"270\" y=\"16\" width=\"78\" height=\"62\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"309\" y=\"35\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#D97706\">D</text><text x=\"309\" y=\"62\" text-anchor=\"middle\" font-size=\"21\" font-weight=\"bold\" fill=\"#92400E\">ช้าง</text></svg>",
+      "options": [
+        "B (ปู่) และ D (ช้าง)",
+        "A (พ่อ) และ B (ปู่)",
+        "C (แก้ว) และ D (ช้าง)",
+        "A (พ่อ) และ C (แก้ว)"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. แยกหมู่พยัญชนะต้น: พ (พ่อ) และ ช (ช้าง) เป็นอักษรต่ำ ส่วน ป (ปู่) และ ก (แก้ว) เป็นอักษรกลาง",
+        "2. 'พ่อ' (อักษรต่ำ + ไม้เอก) ออกเสียงโท ส่วน 'แก้ว' (อักษรกลาง + ไม้โท) ก็ออกเสียงโทเหมือนกัน!",
+        "3. ส่วน 'ปู่' ออกเสียงเอก และ 'ช้าง' (อักษรต่ำ + ไม้โท) ออกเสียงตรี"
+      ],
+      "trap": "ข้อสอบมักลวงให้จับคู่คำที่มีรูปวรรณยุกต์เหมือนกัน (พ่อ-ปู่ หรือ แก้ว-ช้าง) แต่ความจริงเสียงของอักษรต่ำจะเลื่อนสูงขึ้น 1 ขั้นครับ"
+    },
+    {
+      "id": 28,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai P1",
+      "lessonId": 1,
+      "topic": "ตารางผันวรรณยุกต์อักษรสูง",
+      "q": "ดูตารางผันวรรณยุกต์ 5 ช่องในภาพ คำใดควรเติมลงในช่อง '?' (เสียงจัตวา) ของแถวอักษรสูงได้ถูกต้องตามหลักภาษาไทย?",
+      "svg": "<svg viewBox=\"0 0 360 110\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"340\" height=\"90\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"10\" y=\"10\" width=\"340\" height=\"28\" rx=\"10\" fill=\"#E2E8F0\"/><text x=\"58\" y=\"29\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1E293B\">สามัญ</text><text x=\"122\" y=\"29\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1E293B\">เอก</text><text x=\"186\" y=\"29\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1E293B\">โท</text><text x=\"250\" y=\"29\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1E293B\">ตรี</text><text x=\"314\" y=\"29\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#E11D48\">จัตวา</text><text x=\"58\" y=\"59\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#2563EB\">กา</text><text x=\"122\" y=\"59\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#2563EB\">ก่า</text><text x=\"186\" y=\"59\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#2563EB\">ก้า</text><text x=\"250\" y=\"59\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#2563EB\">ก๊า</text><text x=\"314\" y=\"59\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#2563EB\">ก๋า</text><line x1=\"20\" y1=\"69\" x2=\"340\" y2=\"69\" stroke=\"#CBD5E1\" stroke-width=\"1\"/><text x=\"58\" y=\"89\" text-anchor=\"middle\" font-size=\"15\" fill=\"#94A3B8\">—</text><text x=\"122\" y=\"89\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#B45309\">ข่า</text><text x=\"186\" y=\"89\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\" fill=\"#B45309\">ข้า</text><text x=\"250\" y=\"89\" text-anchor=\"middle\" font-size=\"15\" fill=\"#94A3B8\">—</text><rect x=\"288\" y=\"72\" width=\"52\" height=\"23\" rx=\"6\" fill=\"#FFE4E6\" stroke=\"#E11D48\" stroke-width=\"1.5\"/><text x=\"314\" y=\"89\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#BE123C\">?</text></svg>",
+      "options": [
+        "คา",
+        "ข๋า",
+        "ขา",
+        "ข่า"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. พยัญชนะ 'ข' เป็นอักษรสูง ซึ่งมีพื้นเสียงเป็น 'เสียงจัตวา' อยู่แล้วตั้งแต่ยังไม่ได้ใส่วรรณยุกต์",
+        "2. ดังนั้นคำว่า 'ขา' จึงอยู่ในช่องเสียงจัตวาได้เลย โดยไม่ต้องเติมไม้จัตวา (-๋)"
+      ],
+      "trap": "ห้ามเผลอเลือก 'ข๋า' ตามรูปของ 'ก๋า' เพราะอักษรสูงไม่ใช้ไม้ตรีและไม้จัตวาครับ"
+    },
+    {
+      "id": 29,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai Logic",
+      "lessonId": 1,
+      "topic": "วิเคราะห์คำตามเงื่อนไขไตรยางศ์และมาตรา",
+      "q": "คำปริศนา 1 พยางค์ในกล่องลับต้องตรงตามเงื่อนไข 2 ข้อคือ (1) พยัญชนะต้นเป็น 'อักษรสูง' และไม่มีรูปวรรณยุกต์แต่เป็นเสียงจัตวา (2) สะกดด้วยมาตรา 'แม่กน' คำใดคือคำตอบ?",
+      "svg": null,
+      "options": [
+        "ฝัก",
+        "ฝัน",
+        "มัน",
+        "กัน"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. ตรวจพยัญชนะต้นอักษรสูง (ผี ฝาก ถุง ข้าว สาร ให้ ฉัน): เหลือ 'ฝัน' และ 'ฝัก' (ตัด 'มัน'=ต่ำ และ 'กัน'=กลาง)",
+        "2. ตรวจมาตราตัวสะกดและเสียง: 'ฝัน' สะกดด้วย น (แม่กน, คำเป็น) จึงออกเสียงจัตวาตรงเงื่อนไขครบทั้ง 2 ข้อ ส่วน 'ฝัก' สะกดด้วย ก (แม่กก, คำตาย)"
+      ],
+      "trap": "คำว่า 'ฝัก' ก็ขึ้นต้นด้วยอักษรสูงและไม่มีรูปวรรณยุกต์เช่นกัน แต่เป็นคำตายเสียงเอกและอยู่แม่กกครับ"
+    },
+    {
+      "id": 30,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai P1",
+      "lessonId": 1,
+      "topic": "จำแนกอักษรกลางในคำ 2 พยางค์",
+      "q": "ดูป้ายชื่อสัตว์ทั้ง 4 ป้ายในภาพ ป้ายใดที่มีพยัญชนะต้นเป็น 'อักษรกลาง' (ไก่ จิก เด็ก ตาย บน ปาก โอ่ง) ทั้งสองพยางค์?",
+      "svg": "<svg viewBox=\"0 0 360 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"16\" width=\"80\" height=\"62\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"50\" y=\"54\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1E40AF\">ปูม้า</text><rect x=\"96\" y=\"16\" width=\"80\" height=\"62\" rx=\"10\" fill=\"#ECFDF5\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"136\" y=\"54\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#15803D\">ไก่แจ้</text><rect x=\"182\" y=\"16\" width=\"82\" height=\"62\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"223\" y=\"54\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#92400E\">ไก่ขาว</text><rect x=\"270\" y=\"16\" width=\"80\" height=\"62\" rx=\"10\" fill=\"#FFF1F2\" stroke=\"#E11D48\" stroke-width=\"2\"/><text x=\"310\" y=\"54\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#BE123C\">เต่าทอง</text></svg>",
+      "options": [
+        "ไก่แจ้",
+        "ปูม้า",
+        "ไก่ขาว",
+        "เต่าทอง"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. ตรวจพยัญชนะต้นทั้ง 2 พยางค์ของ 'ไก่แจ้': ก (ไก่) = อักษรกลาง และ จ (แจ้) = อักษรกลาง ถูกทั้งคู่!",
+        "2. ปูม้า (ม = อักษรต่ำ), ไก่ขาว (ข = อักษรสูง), เต่าทอง (ท = อักษรต่ำ) มีอักษรหมู่อื่นปนอยู่"
+      ],
+      "trap": "อย่าดูแค่พยางค์แรกแล้วรีบตอบ เพราะทุกป้ายในข้อนี้ล้วนขึ้นต้นพยางค์แรกด้วยอักษรกลางทั้งสิ้นครับ"
+    },
+    {
+      "id": 31,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai Logic",
+      "lessonId": 1,
+      "topic": "วิเคราะห์เสียงวรรณยุกต์ตามลำดับในประโยค",
+      "q": "อ่านประโยคของน้อง Alex: 'ฉันปู**เสื่อ**ใต้ต้นไม้ สวม**เสื้อ**สีเขียว และวาดรูป**เสือ**' เสียงวรรณยุกต์ของคำที่ขีดเน้นทั้ง 3 คำเรียงตามลำดับคือข้อใด?",
+      "svg": null,
+      "options": [
+        "เสียงสามัญ → เสียงเอก → เสียงโท",
+        "เสียงเอก → เสียงโท → เสียงสามัญ",
+        "เสียงโท → เสียงตรี → เสียงจัตวา",
+        "เสียงเอก → เสียงโท → เสียงจัตวา"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. ทั้ง 3 คำขึ้นต้นด้วย 'ส' ซึ่งเป็นอักษรสูง",
+        "2. 'เสื่อ' (อักษรสูง + ไม้เอก) = เสียงเอก, 'เสื้อ' (อักษรสูง + ไม้โท) = เสียงโท",
+        "3. 'เสือ' (อักษรสูง ไม่มีรูปวรรณยุกต์) = เสียงจัตวา จึงเรียงเป็น เอก → โท → จัตวา"
+      ],
+      "trap": "กับดักอยู่ที่คำว่า 'เสือ' ที่ไม่มีไม้ใด ๆ แต่เพราะ ส เป็นอักษรสูง เสียงจึงเป็นจัตวา ไม่ใช่เสียงสามัญครับ"
+    },
+    {
+      "id": 32,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai P1",
+      "lessonId": 2,
+      "topic": "สระ เ-อ เปลี่ยนรูปเมื่อมีตัวสะกด",
+      "q": "ดูเครื่องแปลงคำในภาพ เมื่อนำพยัญชนะต้น 'ด' ประสมกับสระ 'เ-อ' แล้วเติมตัวสะกด 'น' ตามหลัง สระ 'เ-อ' จะเปลี่ยนรูปเป็นคำใด?",
+      "svg": "<svg viewBox=\"0 0 360 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"18\" width=\"56\" height=\"56\" rx=\"10\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"40\" y=\"54\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"bold\" fill=\"#1E40AF\">ด</text><text x=\"82\" y=\"52\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#64748B\">+</text><rect x=\"96\" y=\"18\" width=\"66\" height=\"56\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"129\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#B45309\">เ-อ</text><text x=\"176\" y=\"52\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#64748B\">+</text><rect x=\"190\" y=\"18\" width=\"56\" height=\"56\" rx=\"10\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"218\" y=\"54\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"bold\" fill=\"#15803D\">น</text><text x=\"260\" y=\"52\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"bold\" fill=\"#64748B\">=</text><rect x=\"274\" y=\"18\" width=\"74\" height=\"56\" rx=\"10\" fill=\"#FFE4E6\" stroke=\"#E11D48\" stroke-width=\"2\"/><text x=\"311\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#BE123C\">?</text></svg>",
+      "options": [
+        "เดืน (เปลี่ยน อ เป็นสระ -ื)",
+        "เดอน (คงตัว อ ไว้)",
+        "เดิน (เปลี่ยน อ เป็นสระ -ิ)",
+        "เด็น (เปลี่ยนเป็นไม้ไต่คู้)"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. กฎของสระ 'เ-อ' เมื่อมีตัวสะกด (ยกเว้น ย) ตัว 'อ' ด้านหลังจะกระโดดขึ้นไปเปลี่ยนรูปเป็นสระอิ (-ิ)",
+        "2. ดังนั้น ด + เ-อ + น จึงเขียนเป็น 'เดิน' อ่านว่า เดิน"
+      ],
+      "trap": "อย่าเผลอใส่สระอือ (-ื) หรือคงตัว 'อ' ไว้เป็น 'เดอน' เพราะไม่มีในระบบสะกดคำมาตรฐานครับ"
+    },
+    {
+      "id": 33,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai Logic",
+      "lessonId": 2,
+      "topic": "แยกสระลดรูป (โ-ะ) กับสระคงรูป (โ-)",
+      "q": "ดูบัตรคำทั้ง 4 ใบในภาพ มีอยู่ 3 คำที่ใช้ 'สระโอะ (โ-ะ) ลดรูป' หายตัวไปเมื่อมีตัวสะกด ส่วนคำใด **ไม่ใช่** สระโอะลดรูป?",
+      "svg": "<svg viewBox=\"0 0 360 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"16\" width=\"76\" height=\"62\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"50\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#1E293B\">ฝน</text><rect x=\"98\" y=\"16\" width=\"76\" height=\"62\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"136\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#1E293B\">มด</text><rect x=\"184\" y=\"16\" width=\"76\" height=\"62\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"222\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#1E293B\">รถ</text><rect x=\"270\" y=\"16\" width=\"78\" height=\"62\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"309\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"bold\" fill=\"#1E40AF\">โคม</text></svg>",
+      "options": [
+        "ฝน",
+        "โคม",
+        "รถ",
+        "มด"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. แยกสระแต่ละคำ: ฝน (ฝ+โ-ะ+น), มด (ม+โ-ะ+ด), รถ (ร+โ-ะ+ถ) ล้วนใช้สระโอะเสียงสั้นที่ลดรูปหายไปทั้งหมด",
+        "2. ส่วน 'โคม' ประสมด้วย ค + โ- + ม เป็นสระโอเสียงยาวที่คงรูปสระโอไว้หน้าคำ"
+      ],
+      "trap": "หลายคนเห็น 'รถ' ไม่มีสระปรากฏเลยและไม่ลงท้ายด้วย ด เลยสับสน แต่จริง ๆ 'รถ' อ่านว่า รด ใช้สระ โ-ะ ลดรูปครับ"
+    },
+    {
+      "id": 34,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai P1",
+      "lessonId": 2,
+      "topic": "จำแนกคู่คำสระเปลี่ยนรูป",
+      "q": "คุณครูให้หานักเรียนถือป้ายคู่คำที่ใช้ 'สระเสียงสั้นเปลี่ยนรูป' เหมือนกันทั้งสองคำ ข้อใดถูกต้อง?",
+      "svg": null,
+      "options": [
+        "กัด - เป็ด",
+        "นก - มด",
+        "โคม - ดาว",
+        "ปีน - เปียก"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. 'กัด' เปลี่ยนสระ '-ะ' เป็นไม้หันอากาศ (-ั) และ 'เป็ด' เปลี่ยนสระ 'เ-ะ' เป็น 'เ-็' ทั้งคู่เป็นสระเปลี่ยนรูป!",
+        "2. 'นก - มด' เป็นสระลดรูป (หายไปเลย), ส่วน 'โคม - ดาว' และ 'ปีน - เปียก' เป็นสระเสียงยาวคงรูป"
+      ],
+      "trap": "ต้องแยก 'สระเปลี่ยนรูป' (กัด, เป็ด) ออกจาก 'สระลดรูป' (นก, มด) ให้ชัดเจนครับ"
+    },
+    {
+      "id": 35,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai Logic",
+      "lessonId": 2,
+      "topic": "แยกคำควบกล้ำแท้ vs ควบไม่แท้และอักษรนำ",
+      "q": "ดูขบวนรถไฟ 4 ตู้ในภาพ ตู้ใดบ้างที่เป็น 'คำควบกล้ำแท้' (ต้องออกเสียงพยัญชนะต้น 2 ตัวพร้อมกัน)?",
+      "svg": "<svg viewBox=\"0 0 360 90\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"16\" width=\"76\" height=\"54\" rx=\"8\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"48\" y=\"49\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"bold\" fill=\"#15803D\">ปลา</text><line x1=\"86\" y1=\"43\" x2=\"98\" y2=\"43\" stroke=\"#64748B\" stroke-width=\"3\"/><rect x=\"98\" y=\"16\" width=\"76\" height=\"54\" rx=\"8\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"136\" y=\"49\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"bold\" fill=\"#15803D\">กรอง</text><line x1=\"174\" y1=\"43\" x2=\"186\" y2=\"43\" stroke=\"#64748B\" stroke-width=\"3\"/><rect x=\"186\" y=\"16\" width=\"76\" height=\"54\" rx=\"8\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"224\" y=\"49\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"bold\" fill=\"#92400E\">ทราย</text><line x1=\"262\" y1=\"43\" x2=\"274\" y2=\"43\" stroke=\"#64748B\" stroke-width=\"3\"/><rect x=\"274\" y=\"16\" width=\"76\" height=\"54\" rx=\"8\" fill=\"#FFE4E6\" stroke=\"#E11D48\" stroke-width=\"2\"/><text x=\"312\" y=\"49\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"bold\" fill=\"#BE123C\">หมา</text></svg>",
+      "options": [
+        "ทราย และ หมา",
+        "กรอง และ ทราย",
+        "ปลา และ หมา",
+        "ปลา และ กรอง"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. 'ปลา' (ปล) และ 'กรอง' (กร) ออกเสียงพยัญชนะต้น 2 ตัวกล้ำพร้อมกัน จึงเป็นคำควบกล้ำแท้ทั้งคู่",
+        "2. 'ทราย' เป็นคำควบไม่แท้ (ทร ออกเสียง ซ), ส่วน 'หมา' เป็นอักษรนำ (ห นำ ม) ไม่ใช่คำควบกล้ำ"
+      ],
+      "trap": "ระวัง 'หมา' ที่ดูเหมือนมีพยัญชนะต้น 2 ตัวติดกัน แต่ 'ห นำ' ไม่นับเป็นคำควบกล้ำครับ"
+    },
+    {
+      "id": 36,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai P1",
+      "lessonId": 2,
+      "topic": "สระอัวลดรูปเมื่อมีตัวสะกด",
+      "q": "คำว่า 'บวก' และ 'สวน' เมื่อยังไม่มีตัวสะกดด้านหลัง เดิมประสมด้วยสระใดที่พอมีตัวสะกดแล้วไม้หันอากาศ (-ั) จะหายไปเหลือเพียงตัว 'ว'?",
+      "svg": null,
+      "options": [
+        "สระโอ (โ-)",
+        "สระออ (-อ)",
+        "สระอัว (-ัว)",
+        "สระเอา (เ-า)"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. แยกเสียงคำว่า 'บวก' = บ + -ัว + ก และ 'สวน' = ส + -ัว + น",
+        "2. สระอัว (-ัว) เมื่อมีตัวสะกดตามท้าย จะลดรูปไม้หันอากาศ (-ั) ด้านบนออก เหลือแค่ตัว ว ตรงกลาง"
+      ],
+      "trap": "อย่าสับสนคิดว่าตัว 'ว' ในคำว่า 'บวก/สวน' เป็นพยัญชนะสะกดแม่เกอว เพราะตัวสะกดจริงคือ ก และ น ที่อยู่ท้ายสุดครับ"
+    },
+    {
+      "id": 37,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai P1",
+      "lessonId": 3,
+      "topic": "แยกตัวสะกดตรงมาตราและไม่ตรงมาตรา",
+      "q": "ดูกล่องคัดแยกคำ 2 กล่องในภาพ หากต้องนำคำจากด้านบน 4 คำมาหย่อนใส่กล่อง 'ตัวสะกดตรงมาตรา' จะหย่อนคำใดได้เพียงคำเดียว?",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"10\" width=\"76\" height=\"36\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"50\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1E293B\">เมฆ</text><rect x=\"96\" y=\"10\" width=\"76\" height=\"36\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"134\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1E293B\">ตำรวจ</text><rect x=\"180\" y=\"10\" width=\"76\" height=\"36\" rx=\"8\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"218\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#15803D\">ช้าง</text><rect x=\"264\" y=\"10\" width=\"84\" height=\"36\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"306\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1E293B\">ยีราฟ</text><rect x=\"20\" y=\"58\" width=\"150\" height=\"36\" rx=\"8\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"95\" y=\"81\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#15803D\">ตรงมาตรา (?)</text><rect x=\"190\" y=\"58\" width=\"150\" height=\"36\" rx=\"8\" fill=\"#FFE4E6\" stroke=\"#E11D48\" stroke-width=\"2\"/><text x=\"265\" y=\"81\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#BE123C\">ไม่ตรงมาตรา</text></svg>",
+      "options": [
+        "เมฆ",
+        "ช้าง",
+        "ตำรวจ",
+        "ยีราฟ"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. 'ช้าง' สะกดด้วยตัว 'ง' ซึ่งเป็นตัวสะกดตรงตัวของมาตราแม่กง",
+        "2. ส่วน เมฆ (ฆ=แม่กก), ตำรวจ (จ=แม่กด), ยีราฟ (ฟ=แม่กบ) ล้วนเป็นตัวสะกดไม่ตรงมาตราทั้งสิ้น"
+      ],
+      "trap": "แม้คำว่า 'ช้าง' จะมีไม้โทอยู่บนคำ แต่ไม้โทคือวรรณยุกต์ ไม่เกี่ยวกับการเป็นตัวสะกดตรงมาตราครับ"
+    },
+    {
+      "id": 38,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai Logic",
+      "lessonId": 3,
+      "topic": "ตัวสะกดไม่ตรงมาตรา (แม่กน: ร, ล)",
+      "q": "ในประโยค 'น้อง Alex ชอบกิน**อาหาร**และ**ผล**ไม้' พยางค์ว่า 'หาร' (สะกดด้วย ร) และ 'ผล' (สะกดด้วย ล) ต่างก็ออกเสียงอยู่ในมาตราตัวสะกดเดียวกับคำใด?",
+      "svg": null,
+      "options": [
+        "บ้าน",
+        "ดาว",
+        "เมฆ",
+        "ภาพ"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. ลองอ่านออกเสียง 'หาร' (หาน) และ 'ผล' (ผน) จะลงท้ายด้วยเสียง 'น' เหมือนกัน",
+        "2. จึงจัดอยู่ในมาตรา 'แม่กน' เช่นเดียวกับคำว่า 'บ้าน'"
+      ],
+      "trap": "คำว่า 'ผล' เป็นสระโอะลดรูปและสะกดด้วย ล ซึ่งออกเสียงเหมือน น (แม่กน) ไม่ใช่แม่ ก กา ครับ"
+    },
+    {
+      "id": 39,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai Logic",
+      "lessonId": 3,
+      "topic": "กับดักสระเอีย-อัว ในคำ 2 พยางค์",
+      "q": "ดูบัตรคำ 2 พยางค์ทั้ง 4 ใบในภาพ หากต้องการเลือกคำที่อยู่ใน 'มาตราแม่ ก กา' (ไม่มีตัวสะกดเลยทั้งสองพยางค์) ควรหยิบใบใด?",
+      "svg": "<svg viewBox=\"0 0 360 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"16\" width=\"80\" height=\"62\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"50\" y=\"53\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#92400E\">ใบเตย</text><rect x=\"96\" y=\"16\" width=\"80\" height=\"62\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"136\" y=\"53\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1E40AF\">เปียโน</text><rect x=\"182\" y=\"16\" width=\"84\" height=\"62\" rx=\"10\" fill=\"#FFF1F2\" stroke=\"#E11D48\" stroke-width=\"2\"/><text x=\"224\" y=\"53\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#BE123C\">ถั่วเขียว</text><rect x=\"272\" y=\"16\" width=\"78\" height=\"62\" rx=\"10\" fill=\"#ECFDF5\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"311\" y=\"53\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#15803D\">กลัวแมว</text></svg>",
+      "options": [
+        "ใบเตย",
+        "กลัวแมว",
+        "ถั่วเขียว",
+        "เปียโน"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. ตรวจ 'เปียโน': พยางค์แรก 'เปีย' ใช้สระเอีย (เ-ีย) ซึ่งตัว ย เป็นส่วนของสระ จึงไม่มีตัวสะกด! และ 'โน' ก็ไม่มีตัวสะกด จึงเป็นแม่ ก กา ทั้งคำ",
+        "2. ส่วน ใบเตย (เตย = แม่เกย), ถั่วเขียว (เขียว = แม่เกอว), กลัวแมว (แมว = แม่เกอว) ล้วนมีพยางค์ที่มีตัวสะกด"
+      ],
+      "trap": "ข้อสอบตั้งใจหลอกให้เห็น 'ย' ในคำว่า 'เปียโน' แล้วนึกว่าเป็นแม่เกย แต่จริง ๆ 'เปีย' คือสระเอียครับ!"
+    },
+    {
+      "id": 40,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai Logic",
+      "lessonId": 3,
+      "topic": "รหัสคำ 2 พยางค์ (แม่กก + แม่กด)",
+      "q": "ตามหาคำ 2 พยางค์ที่มีเงื่อนไขครบทั้ง 2 ข้อ: (1) พยางค์แรกออกเสียงใน 'มาตราแม่กก' (2) พยางค์ที่สองออกเสียงใน 'มาตราแม่กด' คำใดถูกต้อง?",
+      "svg": null,
+      "options": [
+        "รถไฟ",
+        "นกแก้ว",
+        "เลขเด็ด",
+        "เมฆฝน"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. ตรวจ 'เลขเด็ด': 'เลข' สะกดด้วย ข (ออกเสียง ก = แม่กก) และ 'เด็ด' สะกดด้วย ด (แม่กด) ตรงครบ 2 ข้อ!",
+        "2. นกแก้ว (กก + เกอว), รถไฟ (กด + ก กา), เมฆฝน (กก + กน) ไม่ตรงเงื่อนไข"
+      ],
+      "trap": "ระวังคำว่า 'เลข' ที่มีตัว ข สะกด ซึ่งเวลาอ่านออกเสียงจัดเป็นแม่กกครับ"
+    },
+    {
+      "id": 41,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai P1",
+      "lessonId": 3,
+      "topic": "จับคู่คำในมาตราแม่กบจากภาพ",
+      "q": "จากบัตรคำ 4 ใบในภาพ หากต้องการหยิบคำที่ออกเสียงตัวสะกดใน 'มาตราแม่กบ' ทั้งคู่ ต้องหยิบคู่ใด?",
+      "svg": "<svg viewBox=\"0 0 360 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"16\" width=\"76\" height=\"62\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"50\" y=\"54\" text-anchor=\"middle\" font-size=\"21\" font-weight=\"bold\" fill=\"#1E40AF\">ดาบ</text><rect x=\"98\" y=\"16\" width=\"76\" height=\"62\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"136\" y=\"54\" text-anchor=\"middle\" font-size=\"21\" font-weight=\"bold\" fill=\"#92400E\">เป็ด</text><rect x=\"184\" y=\"16\" width=\"76\" height=\"62\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"222\" y=\"54\" text-anchor=\"middle\" font-size=\"21\" font-weight=\"bold\" fill=\"#1E40AF\">ธูป</text><rect x=\"270\" y=\"16\" width=\"78\" height=\"62\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"309\" y=\"54\" text-anchor=\"middle\" font-size=\"21\" font-weight=\"bold\" fill=\"#92400E\">รถ</text></svg>",
+      "options": [
+        "ดาบ และ เป็ด",
+        "ดาบ และ ธูป",
+        "ธูป และ รถ",
+        "เป็ด และ รถ"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. 'ดาบ' สะกดด้วย บ (แม่กบตรงมาตรา) และ 'ธูป' สะกดด้วย ป (ออกเสียง บ = แม่กบไม่ตรงมาตรา)",
+        "2. ส่วน 'เป็ด' และ 'รถ' ออกเสียงท้ายด้วย ด (แม่กด)"
+      ],
+      "trap": "ตัว 'ป' ในคำว่า 'ธูป' ออกเสียงปิดท้ายเหมือนตัว 'บ' (แม่กบ) ไม่ใช่แม่กดครับ"
+    },
+    {
+      "id": 42,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai Logic",
+      "lessonId": 4,
+      "topic": "ต่อขบวนคำคล้องจอง 2 รอยต่อ",
+      "q": "ดูขบวนคำคล้องจอง 3 ตู้ในภาพ คำตรงกลาง (?) ต้องคล้องจองทั้งพยางค์ท้ายของ 'ปูนา' และพยางค์หน้าของ 'สีแดง' ควรเติมคำใด?",
+      "svg": "<svg viewBox=\"0 0 360 90\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"18\" width=\"98\" height=\"52\" rx=\"10\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"59\" y=\"50\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1E40AF\">ปูนา</text><path d=\"M112,44 L126,44\" stroke=\"#64748B\" stroke-width=\"3\"/><rect x=\"130\" y=\"18\" width=\"100\" height=\"52\" rx=\"10\" fill=\"#FFE4E6\" stroke=\"#E11D48\" stroke-width=\"2\"/><text x=\"180\" y=\"50\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#BE123C\">?</text><path d=\"M234,44 L248,44\" stroke=\"#64748B\" stroke-width=\"3\"/><rect x=\"252\" y=\"18\" width=\"98\" height=\"52\" rx=\"10\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"2\"/><text x=\"301\" y=\"50\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#15803D\">สีแดง</text></svg>",
+      "options": [
+        "ตาดี",
+        "ดาวตก",
+        "ตามา",
+        "มีนา"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. รอยต่อแรก: 'นา' (สระอา + แม่ ก กา) ต้องคล้องจองกับพยางค์แรกของตู้กลาง → 'ตา' (สระอา + แม่ ก กา)",
+        "2. รอยต่อที่สอง: พยางค์ท้ายของตู้กลางต้องคล้องจองกับ 'สี' (สระอี + แม่ ก กา) → 'ดี' (สระอี + แม่ ก กา)",
+        "3. คำที่เชื่อมได้ครบทั้ง 2 ด้านคือ 'ตาดี' (ปูนา → ตาดี → สีแดง)"
+      ],
+      "trap": "คำว่า 'ตามา' เชื่อมด้านหน้าได้แต่ด้านหลัง 'มา' ไม่คล้องจองกับ 'สี' จึงต้องตรวจทั้งหัวและท้ายครับ"
+    },
+    {
+      "id": 43,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai P1",
+      "lessonId": 4,
+      "topic": "คำลักษณนาม 3 สิ่งต่างชนิด",
+      "q": "ดูภาพสิ่งของและสัตว์ 3 อย่าง หากต้องการเรียกจำนวนอย่างถูกต้องว่า 'กล้วย 1 ___, ร่ม 1 ___, และช้างบ้าน 1 ___' ควรเติมคำใดตามลำดับ?",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"108\" height=\"80\" rx=\"10\" fill=\"#FEF9C3\" stroke=\"#CA8A04\" stroke-width=\"2\"/><path d=\"M38,44 Q64,26 90,44 Q64,38 38,44 Z\" fill=\"#FACC15\" stroke=\"#A16207\" stroke-width=\"1.5\"/><path d=\"M44,52 Q66,36 86,52 Q66,46 44,52 Z\" fill=\"#FACC15\" stroke=\"#A16207\" stroke-width=\"1.5\"/><text x=\"64\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#854D0E\">กล้วยเป็นพวง 1 ???</text><rect x=\"126\" y=\"10\" width=\"108\" height=\"80\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><path d=\"M150,46 A30,22 0 0,1 210,46 Z\" fill=\"#60A5FA\" stroke=\"#1D4ED8\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"46\" x2=\"180\" y2=\"62\" stroke=\"#1E40AF\" stroke-width=\"2\"/><text x=\"180\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#1E40AF\">ร่ม 1 ???</text><rect x=\"242\" y=\"10\" width=\"108\" height=\"80\" rx=\"10\" fill=\"#ECFDF5\" stroke=\"#16A34A\" stroke-width=\"2\"/><ellipse cx=\"294\" cy=\"45\" rx=\"22\" ry=\"14\" fill=\"#94A3B8\" stroke=\"#475569\" stroke-width=\"1.5\"/><circle cx=\"316\" cy=\"41\" r=\"9\" fill=\"#94A3B8\" stroke=\"#475569\" stroke-width=\"1.5\"/><path d=\"M324,44 Q332,54 326,58\" fill=\"none\" stroke=\"#475569\" stroke-width=\"3\"/><text x=\"296\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#15803D\">ช้างบ้าน 1 ???</text></svg>",
+      "options": [
+        "ชิ้น, ใบ, เชือก",
+        "ผล, อัน, ตัว",
+        "ลูก, ด้าม, ตัว",
+        "หวี, คัน, เชือก"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. กล้วยที่ติดกันเป็นพวงใช้ลักษณนามว่า 'หวี'",
+        "2. ร่มใช้ลักษณนามว่า 'คัน' (เหมือนรถ, ช้อน, ส้อม)",
+        "3. ช้างบ้านใช้ลักษณนามว่า 'เชือก' (ต่างจากช้างป่าที่ใช้ 'ตัว')"
+      ],
+      "trap": "เด็ก ๆ มักเผลอใช้ 'ผล/อัน/ตัว' กับทุกอย่าง แต่ภาษาไทยมาตรฐานแยก หวี, คัน, และเชือกไว้อย่างชัดเจนครับ"
+    },
+    {
+      "id": 44,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai Logic",
+      "lessonId": 4,
+      "topic": "เรียงประโยคที่มีคำขยายและคำบอกเวลา",
+      "q": "ดูบัตรคำ 5 ใบที่สลับที่กันในภาพ เมื่อนำมาเรียงให้เป็นประโยคที่สมบูรณ์และวางคำขยายถูกตำแหน่ง จะได้ประโยคใด?",
+      "svg": "<svg viewBox=\"0 0 360 95\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"12\" width=\"106\" height=\"32\" rx=\"7\" fill=\"#DBEAFE\" stroke=\"#2563EB\" stroke-width=\"1.5\"/><text x=\"63\" y=\"33\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#1E40AF\">คุณยาย</text><rect x=\"126\" y=\"12\" width=\"106\" height=\"32\" rx=\"7\" fill=\"#DCFCE7\" stroke=\"#16A34A\" stroke-width=\"1.5\"/><text x=\"179\" y=\"33\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#15803D\">รดน้ำ</text><rect x=\"242\" y=\"12\" width=\"108\" height=\"32\" rx=\"7\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.5\"/><text x=\"296\" y=\"33\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#92400E\">ทุกเช้า</text><rect x=\"48\" y=\"54\" width=\"122\" height=\"32\" rx=\"7\" fill=\"#F3E8FF\" stroke=\"#9333EA\" stroke-width=\"1.5\"/><text x=\"109\" y=\"75\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#6B21A8\">ต้นมะลิ</text><rect x=\"188\" y=\"54\" width=\"122\" height=\"32\" rx=\"7\" fill=\"#FFE4E6\" stroke=\"#E11D48\" stroke-width=\"1.5\"/><text x=\"249\" y=\"75\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#BE123C\">ใจดี</text></svg>",
+      "options": [
+        "ต้นมะลิใจดีรดน้ำคุณยายทุกเช้า",
+        "คุณยายรดน้ำใจดีต้นมะลิทุกเช้า",
+        "คุณยายใจดีรดน้ำต้นมะลิทุกเช้า",
+        "ทุกเช้ารดน้ำคุณยายต้นมะลิใจดี"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. จับคู่ประธานกับคำขยาย: 'คุณยาย' + 'ใจดี'",
+        "2. ตามด้วยกริยา 'รดน้ำ', กรรม 'ต้นมะลิ', และคำบอกเวลาท้ายประโยค 'ทุกเช้า'",
+        "3. รวมเป็น: 'คุณยายใจดีรดน้ำต้นมะลิทุกเช้า'"
+      ],
+      "trap": "คำขยาย 'ใจดี' ต้องอยู่ติดหลังคำนาม 'คุณยาย' เสมอ ไม่นำไปวางหลังกริยาหรือหลังชื่อต้นไม้ครับ"
+    },
+    {
+      "id": 45,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai P1",
+      "lessonId": 4,
+      "topic": "วิเคราะห์คำตรงข้าม 2 คู่ในสถานการณ์",
+      "q": "อ่านข้อความ: 'ช่วงเช้าถนนในตลาดทั้ง**กว้าง**และ**สะอาด** แต่พอตกเย็นมีรถเข็นมาตั้งเต็มไปหมดจนทางเดินมีลักษณะตรงข้ามกับตอนเช้า คือทั้ง___และ___' ควรเติมคำคู่ใด?",
+      "svg": null,
+      "options": [
+        "แคบ และ เรียบร้อย",
+        "แคบ และ สกปรก",
+        "ใหญ่ และ สกปรก",
+        "ยาว และ สวยงาม"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. หาคำตรงข้ามของ 'กว้าง' → 'แคบ'",
+        "2. หาคำตรงข้ามของ 'สะอาด' → 'สกปรก'",
+        "3. จึงเติมได้เป็น 'แคบ และ สกปรก'"
+      ],
+      "trap": "ต้องเปลี่ยนเป็นคำตรงข้ามให้ครบทั้ง 2 คำ ไม่เปลี่ยนแค่คำแรกแล้วคงคำที่สองไว้เป็น 'เรียบร้อย' ครับ"
+    },
+    {
+      "id": 46,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai Logic",
+      "lessonId": 4,
+      "topic": "จับผิดคำลักษณนามจากป้ายสิ่งของ",
+      "q": "ดูป้ายรายการสิ่งของบนโต๊ะของ Alex ทั้ง 4 รายการ มีอยู่ 1 ป้ายที่ใช้คำลักษณนาม **ผิด** คือป้ายใด?",
+      "svg": "<svg viewBox=\"0 0 360 100\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"12\" width=\"162\" height=\"34\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#16A34A\" stroke-width=\"1.5\"/><text x=\"93\" y=\"34\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#15803D\">1) ดินสอ 2 แท่ง</text><rect x=\"186\" y=\"12\" width=\"162\" height=\"34\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#16A34A\" stroke-width=\"1.5\"/><text x=\"267\" y=\"34\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#15803D\">2) กรรไกร 1 เล่ม</text><rect x=\"12\" y=\"54\" width=\"162\" height=\"34\" rx=\"8\" fill=\"#FFF1F2\" stroke=\"#E11D48\" stroke-width=\"2\"/><text x=\"93\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#BE123C\">3) นาฬิกาข้อมือ 1 อัน</text><rect x=\"186\" y=\"54\" width=\"162\" height=\"34\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#16A34A\" stroke-width=\"1.5\"/><text x=\"267\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#15803D\">4) สมุด 3 เล่ม</text></svg>",
+      "options": [
+        "นาฬิกาข้อมือ 1 อัน",
+        "กรรไกร 1 เล่ม",
+        "ดินสอ 2 แท่ง",
+        "สมุด 3 เล่ม"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. ดินสอ (แท่ง), กรรไกร (เล่ม), และสมุด (เล่ม) ใช้ลักษณนามถูกต้องแล้ว",
+        "2. นาฬิกาข้อมือต้องใช้ลักษณนามว่า 'เรือน' ไม่ใช่ 'อัน'"
+      ],
+      "trap": "กรรไกร มีด และเข็ม ต่างก็ใช้ 'เล่ม' เหมือนสมุด ส่วนนาฬิกาต้องใช้ 'เรือน' ครับ"
+    },
+    {
+      "id": 47,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai Logic",
+      "lessonId": 5,
+      "topic": "อ่านป้ายราคาและเงื่อนไขส่วนสูง (ไทยเชื่อมคณิต)",
+      "q": "ดูป้ายค่าเข้าชมสวนสัตว์ในภาพ หากคุณแม่ (ผู้ใหญ่) พาน้อง Alex (สูง 118 ซม.) และน้องสาว (สูง 95 ซม.) เข้าชมสวนสัตว์ จะต้องจ่ายเงินรวมทั้งหมดกี่บาท?",
+      "svg": "<svg viewBox=\"0 0 360 105\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"10\" width=\"332\" height=\"85\" rx=\"10\" fill=\"#FFFBEB\" stroke=\"#D97706\" stroke-width=\"2\"/><text x=\"180\" y=\"31\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#92400E\">ป้ายอัตราค่าเข้าสวนสัตว์</text><text x=\"34\" y=\"52\" font-size=\"12\" fill=\"#15803D\" font-weight=\"bold\">• เด็กสูงไม่เกิน 100 ซม. : เข้าฟรี!</text><text x=\"34\" y=\"69\" font-size=\"12\" fill=\"#1E40AF\" font-weight=\"bold\">• เด็กสูง 101 – 140 ซม. : คนละ 40 บาท</text><text x=\"34\" y=\"86\" font-size=\"12\" fill=\"#9F1239\" font-weight=\"bold\">• ผู้ใหญ่ : คนละ 100 บาท</text></svg>",
+      "options": [
+        "240 บาท",
+        "180 บาท",
+        "100 บาท",
+        "140 บาท"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. คุณแม่ (ผู้ใหญ่) = 100 บาท",
+        "2. น้อง Alex สูง 118 ซม. (อยู่ในช่วง 101–140 ซม.) = 40 บาท",
+        "3. น้องสาวสูง 95 ซม. (ไม่เกิน 100 ซม.) = เข้าฟรี (0 บาท) → รวม 100 + 40 + 0 = 140 บาท"
+      ],
+      "trap": "อย่าลืมเช็กเงื่อนไขความสูงของน้องสาว (95 ซม. เข้าฟรี) หากเผลอคิด 40 บาทให้เด็กทุกคนจะได้ 180 บาทซึ่งผิดครับ"
+    },
+    {
+      "id": 48,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai P1",
+      "lessonId": 5,
+      "topic": "อ่านจับใจความและแยกข้อเท็จจริงที่ผิด",
+      "q": "อ่านเรื่องสั้น: 'วันอาทิตย์ท้องฟ้าแจ่มใส ฝนไม่ตก คุณพ่อจึงชวนแก้วตาไปปั่นจักรยานที่สวนสาธารณะ แต่พอไปถึงลานจอดรถ ยางจักรยานของแก้วตาแบนเพราะเหยียบตะปู คุณพ่อเลยพาไปร้านซ่อมใกล้สวน แล้วจึงกลับมาปั่นจักรยานด้วยกันจนเย็น' จากเรื่อง ข้อใด **ไม่เป็นความจริง**?",
+      "svg": null,
+      "options": [
+        "ยางจักรยานแบนเพราะเหยียบตะปู",
+        "วันอาทิตย์อากาศแจ่มใส ฝนไม่ตก",
+        "แก้วตาไม่ได้ปั่นจักรยานเลยตลอดทั้งวัน",
+        "คุณพ่อพาแก้วตาไปร้านซ่อมใกล้สวน"
+      ],
+      "answer": 2,
+      "steps": [
+        "1. อ่านตอนท้ายของเรื่อง: 'คุณพ่อเลยพาไปร้านซ่อมใกล้สวน แล้วจึงกลับมาปั่นจักรยานด้วยกันจนเย็น'",
+        "2. ดังนั้นคำกล่าวว่า 'แก้วตาไม่ได้ปั่นจักรยานเลยตลอดทั้งวัน' จึงไม่เป็นความจริง"
+      ],
+      "trap": "หลายคนอ่านถึงแค่ตอน 'ยางแบน' แล้วหยุดคิดไปเองว่าคงอดปั่น แต่ต้องอ่านให้จบทั้งย่อหน้าครับ"
+    },
+    {
+      "id": 49,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai Logic",
+      "lessonId": 5,
+      "topic": "ตีความข้อมูลจากตารางสถิติการอ่าน",
+      "q": "ดูตารางบันทึกการอ่านนิทานใน 1 สัปดาห์และกติกาในภาพ ข้อใดสรุปได้ถูกต้องที่สุด?",
+      "svg": "<svg viewBox=\"0 0 360 110\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"10\" width=\"336\" height=\"90\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#2563EB\" stroke-width=\"2\"/><text x=\"180\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#1E40AF\">สถิติอ่านนิทาน (กติกา: ตั้งแต่ 5 เล่มขึ้นไป ได้เข็มกลัด)</text><text x=\"32\" y=\"51\" font-size=\"12\" fill=\"#1E293B\">• Alex : อ่านได้ 5 เล่ม</text><text x=\"32\" y=\"67\" font-size=\"12\" fill=\"#1E293B\">• ต้นกล้า : อ่านได้ 3 เล่ม</text><text x=\"200\" y=\"51\" font-size=\"12\" fill=\"#1E293B\">• ใบบัว : อ่านได้ 6 เล่ม</text><text x=\"200\" y=\"67\" font-size=\"12\" fill=\"#1E293B\">• มีนา : อ่านได้ 3 เล่ม</text><text x=\"180\" y=\"89\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#BE123C\">เช็กคำว่า \"ตั้งแต่ 5 เล่มขึ้นไป\" ให้ดี!</text></svg>",
+      "options": [
+        "ใบบัวได้เข็มกลัดเพียงคนเดียว",
+        "มีนักเรียนได้เข็มกลัด 2 คน คือ Alex และใบบัว",
+        "ต้นกล้าอ่านได้มากกว่า Alex",
+        "มีนาอ่านได้น้อยกว่าต้นกล้า"
+      ],
+      "answer": 1,
+      "steps": [
+        "1. กติกาคือ 'ตั้งแต่ 5 เล่มขึ้นไป' แปลว่า 5 เล่มก็ผ่านเกณฑ์ด้วย!",
+        "2. ดังนั้น Alex (5 เล่ม) และ ใบบัว (6 เล่ม) ได้เข็มกลัดทั้งคู่ รวมเป็น 2 คน"
+      ],
+      "trap": "คำว่า 'ตั้งแต่ 5 เล่มขึ้นไป' นับรวมเลข 5 ด้วย ต่างจาก 'มากกว่า 5 เล่ม' ที่ต้องเริ่มจาก 6 ครับ"
+    },
+    {
+      "id": 50,
+      "tier": "medium",
+      "tierLabel": "ปานกลาง",
+      "source": "Gifted Thai P1",
+      "lessonId": 5,
+      "topic": "เลือกสำนวนไทยให้ตรงกับสถานการณ์",
+      "q": "ปูนปั้นลืมล็อกประตูกรงกระต่ายเป็นประจำ จนเช้าวันหนึ่งกระต่ายกระโดดหนีหายไปหมดแล้ว ปูนปั้นจึงรีบวิ่งไปซื้อแม่กุญแจมาคล้องประตูกรง เหตุการณ์นี้ตรงกับสำนวนใด?",
+      "svg": null,
+      "options": [
+        "วัวหายล้อมคอก",
+        "ฝนทั่งให้เป็นเข็ม",
+        "ขี่ช้างจับตั๊กแตน",
+        "ตำน้ำพริกละลายแม่น้ำ"
+      ],
+      "answer": 0,
+      "steps": [
+        "1. ปูนปั้นเพิ่งมาคิดป้องกัน (ซื้อแม่กุญแจมาล็อก) หลังจากที่เกิดความเสียหาย (กระต่ายหายหมด) ไปแล้ว",
+        "2. ตรงกับสำนวน 'วัวหายล้อมคอก' ที่หมายถึงเกิดเรื่องเสียหายแล้วจึงคิดป้องกัน"
+      ],
+      "trap": "อย่าสับสนกับ 'ฝนทั่งให้เป็นเข็ม' (ความเพียรพยายาม) หรือ 'ขี่ช้างจับตั๊กแตน' (ลงทุนมากแต่ได้ผลน้อย) ครับ"
+    },
+    {
+      "id": 51,
+      "tier": "hard",
+      "tierLabel": "ยากมาก",
+      "source": "Gifted Thai P1 Challenge",
+      "lessonId": 1,
+      "topic": "ถอดรหัสคำ 3 เงื่อนไขซ้อน (ไตรยางศ์ + มาตรา + ลักษณนาม)",
+      "q": "ดูแม่กุญแจรหัส 3 ดอกหน้าประตูห้องสมุด Gifted ในภาพ คำตอบ 2 พยางค์คำใดที่ปลดล็อกกุญแจได้ครบทั้ง 3 ดอก?",
+      "svg": "<svg viewBox=\"0 0 360 115\" class=\"w-full max-w-md h-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"10\" width=\"336\" height=\"95\" rx=\"12\" fill=\"#FAF5FF\" stroke=\"#9333EA\" stroke-width=\"2\"/><text x=\"180\" y=\"31\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#6B21A8\">รหัสปลดล็อก 3 เงื่อนไข (คำ 2 พยางค์)</text><text x=\"28\" y=\"53\" font-size=\"12\" fill=\"#1E293B\">1) พยางค์แรกขึ้นต้นด้วย \"อักษรกลาง\" และอยู่ \"แม่ ก กา\"</text><text x=\"28\" y=\"72\" font-size=\"12\" fill=\"#1E293B\">2) พยางค์ที่สองมีรูป \"ไม้โท\" แต่ออกเสียงเป็น \"เสียงตรี\"</text><text x=\"28\" y=\"91\" font-size=\"12\" fill=\"#1E293B\">3) เป็นชื่อสัตว์ที่ใช้ลักษณนามว่า \"ตัว\"</text></svg>",
+      "options": [
+        "ปูนา",
+        "ไก่แจ้",
+        "ม้าน้ำ",
+        "ปูม้า"
+      ],
+      "answer": 3,
+      "steps": [
+        "1. เช็กเงื่อนไข 1 (พยางค์แรกอักษรกลาง + แม่ ก กา): ปู (ป กลาง, ก กา) และ ไก่ (ก กลาง, ก กา) ผ่าน ส่วน ม้าน้ำ (ม ต่ำ) ตกรอบ",
+        "2. เช็กเงื่อนไข 2 (พยางค์สองรูปไม้โท เสียงตรี): ต้องเป็นอักษรต่ำใส่ไม้โท! 'ม้า' (ม ต่ำ + ้ = เสียงตรี ✅) ส่วน 'แจ้' (จ กลาง + ้ = เสียงโท ❌) และ 'นา' ไม่มีไม้โท ❌",
+        "3. เช็กเงื่อนไข 3: 'ปูม้า' เป็นสัตว์ที่ใช้ลักษณนามว่า 'ตัว' → ครบทั้ง 3 เงื่อนไข!"
+      ],
+      "trap": "ตัวลวงสุดโหดคือ 'ไก่แจ้' ที่ผ่านเงื่อนไข 1 และ 3 แต่มักพลาดเงื่อนไข 2 เพราะ จ เป็นอักษรกลาง รูปโทจึงออกเสียงโท ไม่ใช่เสียงตรีครับ"
     }
   ]
 };
