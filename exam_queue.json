@@ -108,17 +108,18 @@
       "subject_th": "ภาษาไทย",
       "data_file": "data/p1/thai.json",
       "target_questions": 100,
-      "current_questions": 1,
-      "current_lessons": 0,
+      "current_questions": 26,
+      "current_lessons": 5,
       "status": "in_progress",
       "source_hints": [
         "references/curriculum_p1_p3.md",
         "references/exam_difficulty_blueprint.md"
       ],
       "tier_counts": {
-        "medium": 1
+        "medium": 6,
+        "basic": 20
       },
-      "last_updated": "2026-12-31 07:03:01",
+      "last_updated": "2027-01-02 07:02:26",
       "tier_targets": {
         "basic": 20,
         "medium": 30,
